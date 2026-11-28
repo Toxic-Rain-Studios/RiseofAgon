@@ -13462,6 +13462,11 @@ msgstr "Conquest Markers"
 msgid "map_marker_control_points"
 msgstr "Villages"
 
+# Map: the Crafter's Boards on the maps (r_Marker Crafters Board): the city boards like the mailboxes, a holding's
+# board once built (2026-11-27).
+msgid "map_marker_crafters_board"
+msgstr "Crafter's Board"
+
 msgid "map_marker_destination"
 msgstr "%1 Exit"
 
@@ -13903,6 +13908,9 @@ msgid "map_tooltip_prefix_conquest"
 msgstr "%1"
 
 msgid "map_tooltip_prefix_control_points"
+msgstr "%1"
+
+msgid "map_tooltip_prefix_crafters_board"
 msgstr "%1"
 
 msgid "map_tooltip_prefix_distance"
