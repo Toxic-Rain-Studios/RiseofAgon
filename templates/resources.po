@@ -14357,6 +14357,21 @@ msgstr "Press Use button to access the portal."
 msgid "desc_r_Portal Vortex"
 msgstr "Press Use button to access the portal."
 
+msgid "desc_r_Portal Warden Alfar"
+msgstr ""
+"Keeper of the council portal. Speak with him to learn what wakes it and what "
+"it is doing now."
+
+msgid "desc_r_Portal Warden Human"
+msgstr ""
+"Keeper of the council portal. Speak with him to learn what wakes it and what "
+"it is doing now."
+
+msgid "desc_r_Portal Warden Wolf"
+msgstr ""
+"Keeper of the council portal. Speak with him to learn what wakes it and what "
+"it is doing now."
+
 msgid "desc_r_Portal Yssam"
 msgstr "Press Use button to access the portal."
 
@@ -34517,6 +34532,16 @@ msgstr "Portal Tentacle"
 
 msgid "r_Portal Vortex"
 msgstr "Portal Vortex"
+
+msgid "r_Portal Warden Alfar"
+msgstr "Portal Warden"
+
+# Portal Warden (council portal warden): the NPC beside each capital's council portal
+msgid "r_Portal Warden Human"
+msgstr "Portal Warden"
+
+msgid "r_Portal Warden Wolf"
+msgstr "Portal Warden"
 
 msgid "r_Portal Yssam"
 msgstr "Portal Yssam"

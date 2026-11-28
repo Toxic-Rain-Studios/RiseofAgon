@@ -19551,6 +19551,79 @@ msgstr "Open this conversation in its own chat window."
 msgid "pm_strip_title"
 msgstr "Messages"
 
+msgid "portal_warden_closed"
+msgstr "Not open:"
+
+msgid "portal_warden_dark"
+msgstr "The portal is dark. We have no siege running at the moment."
+
+msgid "portal_warden_no_news"
+msgstr ""
+"I cannot get word from the council right now, so I cannot tell you what the "
+"portal is doing."
+
+msgid "portal_warden_now"
+msgstr "What the portal is doing now:"
+
+msgid "portal_warden_open"
+msgstr "Open now:"
+
+msgid "portal_warden_outsider"
+msgstr "I do not talk about council business with outsiders."
+
+# Portal Warden (council portal warden): the NPC beside each capital's council portal
+msgid "portal_warden_title"
+msgstr "Portal Warden"
+
+msgid "portal_warden_wakes"
+msgstr ""
+"It stays shut for a few minutes after a declaration, then opens for an "
+"attack if our War Council has a siege plan for it and we hold its gateway "
+"glyph, or for a defence if our standing defence order is on. It closes when "
+"the siege ends. When it opens, its fires light, a beam rises over the city "
+"and we are all told."
+
+msgid "portal_warden_what"
+msgstr ""
+"This is the council portal of %1. It takes our faction's fighters straight "
+"to a siege our War Council is part of."
+
+msgid "portal_warden_what_plain"
+msgstr ""
+"This is our council portal. It takes our faction's fighters straight to a "
+"siege our War Council is part of."
+
+msgid "portal_warden_who"
+msgstr ""
+"Only lawful members of the %1 who are not flagged red may use it. The Siege "
+"Shard cannot go through it."
+
+msgid "portal_warden_who_plain"
+msgstr ""
+"Only lawful members of our faction who are not flagged red may use it. The "
+"Siege Shard cannot go through it."
+
+msgid "portal_warden_why_declared_attack"
+msgstr "%1: attack declared, the portal opens in %2 min."
+
+msgid "portal_warden_why_declared_defend"
+msgstr "%1: declared against us, the portal opens for defence in %2 min."
+
+msgid "portal_warden_why_no_glyph"
+msgstr "%1: attack, but we do not hold its gateway glyph. We need to take it."
+
+msgid "portal_warden_why_no_plan"
+msgstr ""
+"%1: attack, but our War Council has no siege plan for it. Ask the council."
+
+msgid "portal_warden_why_order_off"
+msgstr ""
+"%1: defence under way, but our standing defence order is off. Ask the "
+"council."
+
+msgid "portal_warden_why_other"
+msgstr "%1: the portal cannot reach it yet."
+
 msgid "progressbar_tooltip"
 msgstr "%3: %1 of %2"
 
