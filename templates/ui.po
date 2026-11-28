@@ -2311,6 +2311,69 @@ msgstr "Create Clan"
 msgid "chat_clan_cmd_create_clan_param1"
 msgstr "ClanName"
 
+msgid "chat_cmd_alias_of"
+msgstr "same as /%1"
+
+msgid "chat_cmd_argument"
+msgstr "%1: %2"
+
+msgid "chat_cmd_cat_chatgui"
+msgstr "Chat window"
+
+msgid "chat_cmd_cat_chatinterpreter"
+msgstr "Chat"
+
+msgid "chat_cmd_cat_communication"
+msgstr "Chat channels"
+
+msgid "chat_cmd_cat_duel"
+msgstr "Duels"
+
+msgid "chat_cmd_cat_dynamicportal"
+msgstr "Portals"
+
+msgid "chat_cmd_cat_externalobject"
+msgstr "Objects"
+
+msgid "chat_cmd_cat_fortresssystem"
+msgstr "Fortresses"
+
+msgid "chat_cmd_cat_friend"
+msgstr "Friends"
+
+msgid "chat_cmd_cat_gamelogic"
+msgstr "General"
+
+msgid "chat_cmd_cat_gui"
+msgstr "Interface"
+
+msgid "chat_cmd_cat_input"
+msgstr "Controls"
+
+msgid "chat_cmd_cat_instrument"
+msgstr "Instruments"
+
+msgid "chat_cmd_cat_localstorageobject"
+msgstr "Local storage"
+
+msgid "chat_cmd_cat_middleware"
+msgstr "Server connection"
+
+msgid "chat_cmd_cat_obelisksystem"
+msgstr "Obelisks"
+
+msgid "chat_cmd_cat_renderingengine"
+msgstr "Graphics"
+
+msgid "chat_cmd_cat_renderreports"
+msgstr "Graphics reports"
+
+msgid "chat_cmd_cat_rendershapes"
+msgstr "Debug shapes"
+
+msgid "chat_cmd_cat_traderoutesystem"
+msgstr "Trade routes"
+
 msgid "chat_cmd_help_cmddesc"
 msgstr "%1: %2"
 
@@ -2322,6 +2385,52 @@ msgstr "help: no command starts with '%1'"
 
 msgid "chat_cmd_help_error_unknowncommand"
 msgstr "help: unknown command: '%1'"
+
+msgid "chat_cmdref_also"
+msgstr "Also: %1"
+
+msgid "chat_cmdref_category"
+msgstr "%1"
+
+msgid "chat_cmdref_copy_example"
+msgstr "Copy example"
+
+msgid "chat_cmdref_copy_name"
+msgstr "Copy name"
+
+msgid "chat_cmdref_example"
+msgstr "Example: %1"
+
+msgid "chat_cmdref_insert"
+msgstr "Insert into chat"
+
+msgid "chat_cmdref_insert_replace"
+msgstr "Replace unsent text?"
+
+msgid "chat_cmdref_modifiers_how"
+msgstr ""
+"Start a message with a modifier, then a colon: for example flash:red:Hey guys"
+
+msgid "chat_cmdref_none"
+msgstr "No command matches."
+
+msgid "chat_cmdref_param"
+msgstr "<%1> (%2): %3"
+
+msgid "chat_cmdref_param_optional"
+msgstr "[%1] (%2, optional): %3"
+
+msgid "chat_cmdref_title"
+msgstr "Commands"
+
+msgid "chat_cmdref_values"
+msgstr "Accepts: %1"
+
+msgid "chat_commands_command_help"
+msgstr "Open the command reference"
+
+msgid "chat_emote_cmd_help"
+msgstr "Plays this emote"
 
 msgid "chat_entry_error"
 msgstr "(error) %1"
@@ -2358,6 +2467,109 @@ msgstr "syntax error"
 
 msgid "chat_error_unknown_command"
 msgstr "unknown command: %1"
+
+msgid "chat_gprop_g_dev_backbuffercount"
+msgstr "Advanced display setting: number of back buffers (1-3)"
+
+msgid "chat_gprop_g_dev_backbufferswapeffect"
+msgstr "Advanced display setting: back buffer swap mode (0-2)"
+
+msgid "chat_gprop_g_dev_monitorrefresh"
+msgstr "Advanced display setting: monitor refresh rate in Hz"
+
+msgid "chat_gprop_g_dev_multisamplequality"
+msgstr "Advanced display setting: multisample anti-aliasing quality level"
+
+msgid "chat_gprop_g_dev_multisampletype"
+msgstr "Advanced display setting: multisample anti-aliasing samples (0-16)"
+
+msgid "chat_gprop_g_dev_presentationtype"
+msgstr "Advanced display setting: presentation (vsync) interval (0-5)"
+
+msgid "chat_gprop_g_dev_windowed"
+msgstr ""
+"Advanced display setting: run in a window (true) or full screen (false)"
+
+msgid "chat_gprop_g_dev_windowheight"
+msgstr "Advanced display setting: window height in pixels"
+
+msgid "chat_gprop_g_dev_windowwidth"
+msgstr "Advanced display setting: window width in pixels"
+
+msgid "chat_gprop_g_opt_animshadmaxfuncval"
+msgstr ""
+"Advanced render tuning: threshold for simpler shading on distant animated "
+"objects"
+
+msgid "chat_gprop_g_opt_animshadmaxradius"
+msgstr ""
+"Advanced render tuning: animated objects smaller than this radius may use "
+"simpler shading"
+
+msgid "chat_gprop_g_opt_animupdatedistancereductionprmeter"
+msgstr ""
+"Advanced render tuning: how much less often animations update per metre of "
+"distance"
+
+msgid "chat_gprop_g_opt_animupdatedistancereductionstart"
+msgstr ""
+"Advanced render tuning: where distant animations start updating less often"
+
+msgid "chat_gprop_g_opt_farplanemaxpercentprsecond"
+msgstr ""
+"Advanced render tuning: how fast the far plane may change, as a share of the "
+"view distance per second"
+
+msgid "chat_gprop_g_opt_farplaneminpercent"
+msgstr ""
+"Advanced render tuning: the lowest share of the view distance the far plane "
+"may shrink to (0-1)"
+
+msgid "chat_gprop_g_opt_farplaneswitchdirectionwaittime"
+msgstr ""
+"Advanced render tuning: seconds to wait before the far plane changes "
+"direction"
+
+msgid "chat_gprop_g_opt_objectclippingmaxfuncval"
+msgstr "Advanced render tuning: threshold for hiding small distant objects"
+
+msgid "chat_gprop_g_opt_objectclippingmaxradius"
+msgstr ""
+"Advanced render tuning: objects smaller than this radius may be hidden at a "
+"distance"
+
+msgid "chat_gprop_g_opt_shaderdegrademaxfuncval"
+msgstr ""
+"Advanced render tuning: threshold for switching distant objects to simpler "
+"shaders"
+
+msgid "chat_gprop_g_opt_shaderdegrademaxradius"
+msgstr ""
+"Advanced render tuning: objects smaller than this radius may use simpler "
+"shaders"
+
+msgid "chat_gprop_g_opt_shaderdegrademindistance"
+msgstr ""
+"Advanced render tuning: distance after which objects may use simpler shaders"
+
+msgid "chat_gprop_g_opt_submatclippingglobalmaxradius"
+msgstr ""
+"Advanced render tuning: objects smaller than this radius have their parts "
+"checked for hiding"
+
+msgid "chat_gprop_g_opt_submatclippinglocalmaxradius"
+msgstr ""
+"Advanced render tuning: object parts smaller than this radius may be hidden "
+"at a distance"
+
+msgid "chat_gprop_g_screenshotdir"
+msgstr "Folder that /g_screenshot saves pictures to"
+
+msgid "chat_gprop_g_screenshotprefix"
+msgstr "Start of the file name for screenshots"
+
+msgid "chat_gprop_g_screenshottype"
+msgstr "Screenshot file format (0-2)"
 
 msgid "chat_graphics_cmd_g_applydevice_desc"
 msgstr "description of command g_applydevice"
@@ -2425,6 +2637,18 @@ msgstr "integer"
 msgid "chat_help_type_string"
 msgstr "string"
 
+msgid "chat_importance_level_high"
+msgstr "Important lines"
+
+msgid "chat_importance_level_low"
+msgstr "Any unread line"
+
+msgid "chat_importance_level_medium"
+msgstr "Medium and important lines"
+
+msgid "chat_importance_level_none"
+msgstr "Never"
+
 msgid "chat_input_bind_expected_linear"
 msgstr "This action can only be bound to an axis (not a key or a button)"
 
@@ -2482,8 +2706,269 @@ msgstr "name of command to get help on"
 msgid "chat_interpreter_cmd_log_param_text"
 msgstr "the text to add to the log"
 
+msgid "chat_mgr_apply"
+msgstr "Apply Settings"
+
+msgid "chat_mgr_chat_windows"
+msgstr "Chat windows"
+
+msgid "chat_mgr_close_tab"
+msgstr "Close tab (kept under Closed tabs)"
+
+msgid "chat_mgr_closed_tabs"
+msgstr "Closed tabs (%1)"
+
+msgid "chat_mgr_copy_name"
+msgstr "%1 (copy)"
+
+msgid "chat_mgr_defaults_confirm"
+msgstr ""
+"Restore the settings on this page to their defaults? Other windows and tabs "
+"are not changed."
+
+msgid "chat_mgr_delete_tab"
+msgstr "Delete tab"
+
+msgid "chat_mgr_delete_window"
+msgstr "Delete window"
+
+msgid "chat_mgr_delete_window_confirm"
+msgstr ""
+"Delete the window %1? Its tabs are closed and kept under Closed tabs, so you "
+"can reopen them."
+
+msgid "chat_mgr_discard"
+msgstr "Discard Changes"
+
+msgid "chat_mgr_duplicate"
+msgstr "Duplicate"
+
+msgid "chat_mgr_global"
+msgstr "Global Settings"
+
+msgid "chat_mgr_help_title"
+msgstr "Organizing chat"
+
+msgid "chat_mgr_hidden_tooltip"
+msgstr "Hidden window - right-click to show it"
+
+msgid "chat_mgr_hide_window"
+msgstr "Hide window"
+
+msgid "chat_mgr_layout_note"
+msgstr ""
+"Drag a tab to reorder it or onto another window to move it. Right-click for "
+"more. Layout changes apply at once; Apply Settings is for settings only."
+
+msgid "chat_mgr_menu_tab"
+msgstr "Tab: %1"
+
+msgid "chat_mgr_menu_window"
+msgstr "Window: %1"
+
+msgid "chat_mgr_move_down"
+msgstr "Move down"
+
+msgid "chat_mgr_move_to"
+msgstr "Move to %1"
+
+msgid "chat_mgr_move_to_new_window"
+msgstr "Move to a new window"
+
+msgid "chat_mgr_move_up"
+msgstr "Move up"
+
+msgid "chat_mgr_new_tab_here"
+msgstr "New tab in this window"
+
+msgid "chat_mgr_new_tab_name"
+msgstr "New Tab"
+
+msgid "chat_mgr_new_window"
+msgstr "New window"
+
+msgid "chat_mgr_new_window_name"
+msgstr "New Window"
+
+msgid "chat_mgr_rename"
+msgstr "Rename"
+
+msgid "chat_mgr_reopen_tab"
+msgstr "Reopen tab"
+
+msgid "chat_mgr_scope_global"
+msgstr "Global Settings - every chat window and tab"
+
+msgid "chat_mgr_scope_tab"
+msgstr "Tab: %1 - settings for this tab"
+
+msgid "chat_mgr_scope_window"
+msgstr "Window: %1 - settings for this window"
+
+msgid "chat_mgr_show_all_tabs"
+msgstr "Show all chat tabs"
+
+msgid "chat_mgr_show_all_windows"
+msgstr "Show all chat windows"
+
+msgid "chat_mgr_show_window"
+msgstr "Show window"
+
+msgid "chat_mgr_sub_closed_tab"
+msgstr "Closed tab / Tab settings"
+
+msgid "chat_mgr_sub_global"
+msgstr "Applies to the entire chat system"
+
+msgid "chat_mgr_sub_tab"
+msgstr "%1 / Tab settings"
+
+msgid "chat_mgr_sub_window"
+msgstr "Window settings"
+
+msgid "chat_mgr_unapplied"
+msgstr "%1 *"
+
+msgid "chat_mgr_windows_caption"
+msgstr "Windows and tabs"
+
+msgid "chat_opt_bubbles_duration"
+msgstr "Bubble duration"
+
+msgid "chat_opt_bubbles_opacity"
+msgstr "Bubble opacity"
+
+msgid "chat_opt_bubbles_show"
+msgstr "Show chat bubbles over players"
+
+msgid "chat_opt_category_colours"
+msgstr "Category colours..."
+
+msgid "chat_opt_closed_tabs"
+msgstr "Closed tabs to remember"
+
+msgid "chat_opt_command_reference"
+msgstr "Command reference..."
+
+msgid "chat_opt_enter_game"
+msgstr "Close input after sending (combat mode)"
+
+msgid "chat_opt_enter_gui"
+msgstr "Close input after sending (GUI mode)"
+
+msgid "chat_opt_group_bubbles"
+msgstr "Overhead chat bubbles"
+
+msgid "chat_opt_group_category_colours"
+msgstr "Category colours"
+
+msgid "chat_opt_group_unread"
+msgstr "Unread tab colours"
+
+msgid "chat_opt_highlight_high"
+msgstr "High importance"
+
+msgid "chat_opt_highlight_low"
+msgstr "Normal importance"
+
+msgid "chat_opt_highlight_medium"
+msgstr "Medium importance"
+
+msgid "chat_opt_history_age"
+msgstr "Chat history duration"
+
+msgid "chat_opt_history_lines"
+msgstr "Chat history limit"
+
+msgid "chat_opt_list_commands_modifiers"
+msgstr "List commands & text modifiers"
+
+msgid "chat_opt_scroller_large"
+msgstr "Large notifications"
+
+msgid "chat_opt_scroller_medium"
+msgstr "Medium notifications"
+
+msgid "chat_opt_scroller_small"
+msgstr "Small notifications"
+
+msgid "chat_opt_seconds"
+msgstr "Show seconds in timestamps"
+
+msgid "chat_opt_show_tabs"
+msgstr "Show all chat tabs"
+
+msgid "chat_opt_show_windows"
+msgstr "Show all chat windows"
+
+msgid "chat_opt_tab_appearance"
+msgstr "Appearance"
+
+msgid "chat_opt_tab_general"
+msgstr "General"
+
+msgid "chat_opt_tab_history"
+msgstr "History"
+
+msgid "chat_opt_tab_onscreen"
+msgstr "On-screen text"
+
+msgid "chat_opt_text_modifiers"
+msgstr "Text modifiers"
+
+msgid "chat_opt_timestamps"
+msgstr "Show timestamps"
+
+msgid "chat_opt_timestamps_hidden"
+msgstr "Hidden"
+
+msgid "chat_opt_timestamps_hm"
+msgstr "Hours and minutes"
+
+msgid "chat_opt_timestamps_hms"
+msgstr "Hours, minutes and seconds"
+
+msgid "chat_opt_timestamps_label"
+msgstr "Timestamps"
+
+msgid "chat_pm_list_empty"
+msgstr "No conversations yet"
+
+msgid "chat_pm_list_line"
+msgstr "%1: %2 (%3)"
+
+msgid "chat_pm_list_line_mine"
+msgstr "%1 - you: %2 (%3)"
+
+msgid "chat_pm_list_unread_mark"
+msgstr "* %1"
+
+msgid "chat_pm_mode_integrated"
+msgstr "Integrated messages"
+
+msgid "chat_pm_mode_label"
+msgstr "Private messages"
+
+msgid "chat_pm_mode_tabs"
+msgstr "Open as tabs right away"
+
 msgid "chat_rendering_2d_response_result"
 msgstr "rendering engine 2D response result"
+
+msgid "chat_reply_nobody"
+msgstr "Nobody has whispered you yet, so there is no one to reply to."
+
+msgid "chat_reset_layout"
+msgstr "Reset to Recommended Layout"
+
+msgid "chat_reset_layout_confirm"
+msgstr ""
+"Replace your chat windows and tabs with the recommended layout? Your "
+"conversations and their history are kept, and a copy of your current layout "
+"is saved first."
+
+msgid "chat_reset_layout_hint"
+msgstr "Rebuilds your chat windows and tabs (a copy is kept)"
 
 msgid "chat_resource_2d_response_result"
 msgstr "resource 2D response result"
@@ -2515,11 +3000,94 @@ msgstr "description of command s_text"
 msgid "chat_scenegraph_cmd_s_text_param_thetext_desc"
 msgstr "description of command s_text, parameter thetext"
 
+msgid "chat_scroller_bottomcenter"
+msgstr "Bottom centre"
+
+msgid "chat_scroller_bottomleft"
+msgstr "Bottom left"
+
+msgid "chat_scroller_bottomright"
+msgstr "Bottom right"
+
+msgid "chat_scroller_hidden"
+msgstr "Hidden"
+
+msgid "chat_scroller_lowercenter"
+msgstr "Lower centre"
+
+msgid "chat_scroller_lowerleft"
+msgstr "Lower left"
+
+msgid "chat_scroller_lowerright"
+msgstr "Lower right"
+
+msgid "chat_scroller_middlecenter"
+msgstr "Middle centre"
+
+msgid "chat_scroller_middleleft"
+msgstr "Middle left"
+
+msgid "chat_scroller_middleright"
+msgstr "Middle right"
+
+msgid "chat_scroller_topcenter"
+msgstr "Top centre"
+
+msgid "chat_scroller_topleft"
+msgstr "Top left"
+
+msgid "chat_scroller_topright"
+msgstr "Top right"
+
+msgid "chat_scroller_uppercenter"
+msgstr "Upper centre"
+
+msgid "chat_scroller_upperleft"
+msgstr "Upper left"
+
+msgid "chat_scroller_upperright"
+msgstr "Upper right"
+
 msgid "chat_selfie_err_combat"
 msgstr "You can't summon your evil eye while in combat."
 
 msgid "chat_selfie_err_unavailable"
 msgstr "Your evil eye can't be summoned right now."
+
+msgid "chat_send_make_default"
+msgstr "Make this the tab's default"
+
+msgid "chat_send_none"
+msgstr "Pick a channel"
+
+msgid "chat_send_override_mark"
+msgstr "%1 *"
+
+msgid "chat_send_reason_leaving_clan"
+msgstr "You are leaving your clan, so its chat is closed to you."
+
+msgid "chat_send_reason_no_clan"
+msgstr "You are not in a clan."
+
+msgid "chat_send_reason_no_destination"
+msgstr ""
+"This tab has no channel to send to. Pick one, or start the line with a /"
+"command."
+
+msgid "chat_send_reason_not_available"
+msgstr "That channel is not available to you."
+
+msgid "chat_send_reason_officer_rank"
+msgstr "Officer chat needs the rank of %1 or higher."
+
+msgid "chat_send_reason_trade_lawless"
+msgstr "Lawless characters cannot use Trade."
+
+msgid "chat_send_to_player"
+msgstr "To %1"
+
+msgid "chat_send_unavailable_mark"
+msgstr "%1 (unavailable)"
 
 msgid "chat_server_cmd_annotation_add_desc"
 msgstr "adds an annotation at your current position"
@@ -2786,13 +3354,129 @@ msgstr "vendor operation failed"
 msgid "chat_sys_vendor_succeeded"
 msgstr "vendor operation succeeded"
 
+msgid "chat_tab_categories_hint"
+msgstr ""
+"Messages in the ticked categories appear in this tab. When you type, Tab "
+"cycles through the ticked chat channels."
+
+msgid "chat_tab_clan"
+msgstr "Clan"
+
+msgid "chat_tab_column_player"
+msgstr "Player chat"
+
+msgid "chat_tab_column_staff"
+msgstr "Staff"
+
+msgid "chat_tab_column_system"
+msgstr "Game notifications"
+
+msgid "chat_tab_faction"
+msgstr "Faction"
+
+msgid "chat_tab_help"
+msgstr "Help"
+
+msgid "chat_tab_history_age"
+msgstr "Hours kept"
+
+msgid "chat_tab_history_lines"
+msgstr "Lines kept"
+
+msgid "chat_tab_max_importance"
+msgstr "Max importance"
+
+msgid "chat_tab_name"
+msgstr "Tab name"
+
+msgid "chat_tab_page_categories"
+msgstr "Categories"
+
+msgid "chat_tab_page_options"
+msgstr "Options"
+
+msgid "chat_tab_party"
+msgstr "Party"
+
+msgid "chat_tab_preset_all_chat"
+msgstr "All Chat"
+
+msgid "chat_tab_preset_all_system"
+msgstr "All System"
+
+msgid "chat_tab_preset_nothing"
+msgstr "Clear All"
+
+msgid "chat_tab_public"
+msgstr "Public"
+
+msgid "chat_tab_receive_from"
+msgstr "Receive messages from"
+
+msgid "chat_tab_reopen_on_content"
+msgstr "Reopen this tab when something arrives"
+
+msgid "chat_tab_reopen_on_importance"
+msgstr "Reopen this tab when its importance rises"
+
+msgid "chat_tab_send_to"
+msgstr "Send messages to"
+
+msgid "chat_tab_send_to_none"
+msgstr "Nothing (pick a channel when typing)"
+
+msgid "chat_tab_show_history"
+msgstr "Show history when the tab opens"
+
+msgid "chat_tab_show_prefix"
+msgstr "Show the category in front of each line"
+
+msgid "chat_tab_trade"
+msgstr "Trade"
+
+msgid "chat_unit_hours"
+msgstr "hours"
+
+msgid "chat_unit_lines"
+msgstr "lines"
+
+msgid "chat_unit_seconds"
+msgstr "seconds"
+
+msgid "chat_unit_tabs"
+msgstr "tabs"
+
+msgid "chat_window_background_opacity"
+msgstr "Background opacity"
+
+msgid "chat_window_compact_mode"
+msgstr "Compact Mode in combat mode"
+
 msgid "chat_window_fps"
 msgstr " - FPS: %1"
+
+msgid "chat_window_main_menu_toggle"
+msgstr "Window is toggled by main menu Chat button"
+
+msgid "chat_window_max_importance"
+msgstr "Max importance"
+
+msgid "chat_window_name"
+msgstr "Window name"
+
+msgid "chat_window_options_heading"
+msgstr "Chat window '%1'"
 
 msgid "chat_window_ping"
 msgstr " - Ping: %1"
 
+msgid "chat_window_show_on_new_tab"
+msgstr "Show window when a new tab is added"
+
 msgid "chat_window_title"
+msgstr "Chat"
+
+msgid "chat_window_title_main"
 msgstr "Chat"
 
 msgid "choose_appearance"
@@ -17132,6 +17816,78 @@ msgstr "Your side lost"
 msgid "melek_veil_window_you_won"
 msgstr "Your side won"
 
+msgid "menu_title_background"
+msgstr "Window background"
+
+msgid "menu_title_bank_filter"
+msgstr "Bank filter"
+
+msgid "menu_title_bars"
+msgstr "Hotbar"
+
+msgid "menu_title_compass"
+msgstr "Compass"
+
+msgid "menu_title_description"
+msgstr "Description"
+
+msgid "menu_title_gm_instances"
+msgstr "GM instances"
+
+msgid "menu_title_gm_stat"
+msgstr "Set stat (GM)"
+
+msgid "menu_title_hud_icon"
+msgstr "HUD icon"
+
+msgid "menu_title_loadout_entry"
+msgstr "Loadout entry"
+
+msgid "menu_title_loadouts"
+msgstr "Loadouts"
+
+msgid "menu_title_map"
+msgstr "Map"
+
+msgid "menu_title_market"
+msgstr "Market"
+
+msgid "menu_title_messages"
+msgstr "Private messages"
+
+msgid "menu_title_mount"
+msgstr "Mount"
+
+msgid "menu_title_order"
+msgstr "Market order"
+
+msgid "menu_title_party"
+msgstr "Party"
+
+msgid "menu_title_portal"
+msgstr "Travel"
+
+msgid "menu_title_research"
+msgstr "Research with"
+
+msgid "menu_title_souls"
+msgstr "Souls"
+
+msgid "menu_title_status"
+msgstr "Status bar"
+
+msgid "menu_title_tab"
+msgstr "Tab: %1"
+
+msgid "menu_title_tracker"
+msgstr "Tracker"
+
+msgid "menu_title_tutorials"
+msgstr "Tutorials"
+
+msgid "menu_title_weapon_types"
+msgstr "Weapon types"
+
 msgid "message"
 msgstr "message"
 
@@ -19309,6 +20065,12 @@ msgstr "(You)"
 
 msgid "party_you_are_leader"
 msgstr "You are the party leader."
+
+msgid "perf_hud_fps"
+msgstr "FPS: %1"
+
+msgid "perf_hud_ping"
+msgstr "Ping: %1 ms"
 
 msgid "pet_collect_pending"
 msgstr ""
