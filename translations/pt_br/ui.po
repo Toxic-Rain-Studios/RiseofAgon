@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-11-19 17:15+0000\n"
+"PO-Revision-Date: 2026-11-28 23:42+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://weblate.riseofagon.com/projects/"
 "darkfall/ui/pt_BR/>\n"
@@ -6509,6 +6509,7 @@ msgid "loadout_empty_add_items_first"
 msgstr ""
 "[Loadout] A carga selecionada não tem itens. Adicione itens a ele primeiro."
 
+#, fuzzy
 msgid "session_blocked_pvp_combat"
 msgstr ""
 "Você não pode navegar ou usar o mercado em combate PvP. Faltam %1 segundos."
