@@ -5170,6 +5170,22 @@ msgstr "Use a %1 to begin capturing this glyph."
 msgid "component_targeting_glyph_use_item_to_challenge_line_2"
 msgstr "When the timer runs out, the glyph changes hands."
 
+#. %1 the Use key, %2 the Alternative Use key. Tooltip on a lawful rune glyph: no Glyph Wand is needed there.
+msgid "component_targeting_glyph_use_key_to_challenge"
+msgstr "Hold %1 or press %2 on this glyph to begin capturing it."
+
+#. %1 the Use key. Shown when the Alternative Use key is unbound.
+msgid "component_targeting_glyph_use_key_to_challenge_hold"
+msgstr "Hold %1 on this glyph to begin capturing it."
+
+#. %1 the Alternative Use key. Shown when the Use key is unbound.
+msgid "component_targeting_glyph_use_key_to_challenge_press"
+msgstr "Press %1 on this glyph to begin capturing it."
+
+#. Shown when neither key is bound.
+msgid "component_targeting_glyph_use_key_to_challenge_unbound"
+msgstr "Bind a Use key, then use this glyph to begin capturing it."
+
 msgid "component_targeting_glyph_vulnerable_for_attack"
 msgstr "Glyph is vulnerable"
 
@@ -5598,6 +5614,10 @@ msgstr "Return Recovered Cargo"
 #. FJ8c: a glyph stone's context menu entry for a Raider holding a relay sabotage job.
 msgid "context_menu_fj_sabotage_relay"
 msgstr "Sabotage Runic Relay"
+
+#. Context-menu entry on a lawful rune glyph: starts the capture.
+msgid "context_menu_glyph_challenge"
+msgstr "Challenge"
 
 #. Glyph harvest: the glyph context menu entry that collects a ready harvest.
 msgid "context_menu_glyph_harvest_collect"
@@ -9644,6 +9664,10 @@ msgid "glyph_challenge_lawless"
 msgstr ""
 "Only lawful members of a race alliance can contest a faction glyph. Outlaws "
 "and rogues take no part in the faction war."
+
+#. Chat line: a challenge without a Glyph Wand on a lawless glyph.
+msgid "glyph_challenge_needs_wand"
+msgstr "You need a Glyph Wand to capture this glyph."
 
 msgid "glyph_challenge_race_unknown"
 msgstr ""

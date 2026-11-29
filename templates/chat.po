@@ -12899,7 +12899,7 @@ msgstr "%2 is about to fall to %1!"
 msgid "NOTIFICATION_RUNE_OVERTIME"
 msgstr "Overtime at %1: the fight for its altars goes on."
 
-#. %1 rune glyph name. Told to the declaring player; the Glyph Wand was not used.
+#. %1 rune glyph name. Told to the declaring player; nothing was spent (lawful glyphs need no Glyph Wand).
 msgid "NOTIFICATION_RUNE_REFUSED_BATTLE_RUNNING"
 msgstr "A battle for %1 is already under way: capture its altars to join it."
 
@@ -12915,7 +12915,7 @@ msgstr "%1 is protected for another %2 minutes."
 
 #. %1 rune glyph name.
 msgid "NOTIFICATION_RUNE_REFUSED_UNAVAILABLE"
-msgstr "%1 cannot be challenged right now. Your Glyph Wand was not used."
+msgstr "%1 cannot be challenged right now. Nothing was spent."
 
 #. %1 rune glyph name.
 msgid "NOTIFICATION_RUNE_REFUSED_WINDOW_CLOSED"
