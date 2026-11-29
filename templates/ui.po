@@ -21781,6 +21781,268 @@ msgstr "Immune to knockup"
 msgid "setbonus_name_black_lord"
 msgstr "Black Lord"
 
+msgid "settings_audio_heading_advanced"
+msgstr "Advanced"
+
+msgid "settings_audio_heading_effects"
+msgstr "Sound Effects"
+
+msgid "settings_audio_heading_volume"
+msgstr "Volume"
+
+msgid "settings_bars_heading_hotbar"
+msgstr "Hotbar"
+
+msgid "settings_bars_heading_itemcounter"
+msgstr "Item counter"
+
+msgid "settings_bars_heading_monster"
+msgstr "Monster health and cast bars"
+
+msgid "settings_bars_heading_target"
+msgstr "Target health"
+
+msgid "settings_bars_heading_telegraphs"
+msgstr "Combat telegraphs"
+
+msgid "settings_bg_heading"
+msgstr "Window backgrounds"
+
+msgid "settings_bg_hidden_always"
+msgstr "Always hidden"
+
+msgid "settings_bg_hidden_combat"
+msgstr "Hidden in combat"
+
+msgid "settings_bg_shown"
+msgstr "Always shown"
+
+msgid "settings_bindings_unbind"
+msgstr "Unbind"
+
+msgid "settings_close_apply"
+msgstr "Apply and Close"
+
+msgid "settings_close_discard"
+msgstr "Discard and Close"
+
+msgid "settings_close_keep"
+msgstr "Keep Editing"
+
+msgid "settings_close_title"
+msgstr "You have changes that are not applied yet."
+
+msgid "settings_defaults_confirm"
+msgstr ""
+"Reset every setting in this group (for example all Graphics pages) to its "
+"default? Graphics, Audio and Controls wait for Apply Settings; Interface and "
+"Gameplay change at once, and Discard Changes puts them back."
+
+msgid "settings_display_countdown"
+msgstr ""
+"The previous resolution, display mode and GUI scale come back in %1 seconds "
+"unless you keep these."
+
+msgid "settings_display_keep"
+msgstr "Keep"
+
+msgid "settings_display_revert"
+msgstr "Revert"
+
+msgid "settings_display_title"
+msgstr "Keep these display settings?"
+
+msgid "settings_group_advanced"
+msgstr "Advanced"
+
+msgid "settings_group_audio"
+msgstr "Audio"
+
+msgid "settings_group_chat"
+msgstr "Chat"
+
+msgid "settings_group_controls"
+msgstr "Controls"
+
+msgid "settings_group_gameplay"
+msgstr "Gameplay"
+
+msgid "settings_group_graphics"
+msgstr "Graphics"
+
+msgid "settings_group_interface"
+msgstr "Interface"
+
+msgid "settings_group_tools"
+msgstr "Tools"
+
+msgid "settings_hud_heading_combat"
+msgstr "Combat information"
+
+msgid "settings_hud_heading_elements"
+msgstr "HUD elements"
+
+msgid "settings_hud_heading_performance"
+msgstr "Performance display"
+
+msgid "settings_hud_heading_players"
+msgstr "Player indicators"
+
+msgid "settings_hud_heading_target"
+msgstr "Target information"
+
+msgid "settings_page_advanced_debug"
+msgstr "Debug"
+
+msgid "settings_page_audio_sound"
+msgstr "Sound"
+
+msgid "settings_page_audio_voice"
+msgstr "Voice Chat"
+
+msgid "settings_page_chat_options"
+msgstr "Chat Options"
+
+msgid "settings_page_controls_joystick"
+msgstr "Joystick"
+
+msgid "settings_page_controls_keybindings"
+msgstr "Keybindings"
+
+msgid "settings_page_controls_mouse"
+msgstr "Mouse"
+
+msgid "settings_page_gameplay_confirmations"
+msgstr "Confirmations"
+
+msgid "settings_page_gameplay_tutorials"
+msgstr "Tutorials"
+
+msgid "settings_page_graphics_display"
+msgstr "Display"
+
+msgid "settings_page_graphics_effects"
+msgstr "Effects"
+
+msgid "settings_page_graphics_lighting"
+msgstr "Lighting"
+
+msgid "settings_page_graphics_performance"
+msgstr "Performance"
+
+msgid "settings_page_graphics_quality"
+msgstr "Quality"
+
+msgid "settings_page_interface_bars"
+msgstr "Bars"
+
+msgid "settings_page_interface_compass"
+msgstr "Compass"
+
+msgid "settings_page_interface_crosshair"
+msgstr "Crosshair"
+
+msgid "settings_page_interface_hud"
+msgstr "HUD"
+
+msgid "settings_page_interface_tooltips"
+msgstr "Tooltips"
+
+msgid "settings_page_interface_windows"
+msgstr "Windows"
+
+msgid "settings_page_tools_arrange_hud"
+msgstr "Arrange HUD Bars"
+
+msgid "settings_page_tools_gm_help"
+msgstr "GM Help"
+
+msgid "settings_page_tools_save_all"
+msgstr "Save All Settings"
+
+msgid "settings_page_tools_tutorial"
+msgstr "Tutorial"
+
+msgid "settings_perf_autoopt_fps"
+msgstr "Auto optimization below FPS"
+
+msgid "settings_perf_clip_size"
+msgstr "Largest object to clip"
+
+msgid "settings_perf_clip_value"
+msgstr "Clipping threshold"
+
+msgid "settings_preset_custom"
+msgstr "Custom"
+
+msgid "settings_preset_custom_tooltip"
+msgstr ""
+"Your settings match none of the presets. Pick Low, Medium or High to use "
+"one; Custom itself changes nothing."
+
+msgid "settings_preset_high"
+msgstr "High"
+
+msgid "settings_preset_label"
+msgstr "Graphics preset"
+
+msgid "settings_preset_low"
+msgstr "Low"
+
+msgid "settings_preset_medium"
+msgstr "Medium"
+
+msgid "settings_search_none"
+msgstr "No matching settings"
+
+msgid "settings_search_placeholder"
+msgstr "Search settings"
+
+msgid "settings_show_backpack"
+msgstr "Show backpack"
+
+msgid "settings_show_hotbar"
+msgstr "Show hotbar"
+
+msgid "settings_show_item_counter"
+msgstr "Show item counter"
+
+msgid "settings_show_minimap"
+msgstr "Show minimap"
+
+msgid "settings_show_vital_stats"
+msgstr "Show vital stats"
+
+msgid "settings_sub_crosshair"
+msgstr ""
+"Changes apply immediately and show on your crosshair. Reset to classic "
+"brings back the built-in one."
+
+msgid "settings_sub_live"
+msgstr ""
+"Changes apply immediately. Discard Changes puts back what you changed here."
+
+msgid "settings_sub_staged"
+msgstr "Changes apply when you click Apply Settings."
+
+msgid "settings_title"
+msgstr "Settings"
+
+msgid "settings_voice_heading_advanced"
+msgstr "Advanced"
+
+msgid "settings_voice_heading_general"
+msgstr "General"
+
+msgid "settings_voice_heading_microphone"
+msgstr "Microphone"
+
+msgid "settings_voice_heading_playback"
+msgstr "Playback"
+
+msgid "settings_voice_heading_transmission"
+msgstr "Transmission"
+
 msgid "silvertongue_board_longest_hold"
 msgstr "Longest Hold"
 
