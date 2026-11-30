@@ -14061,9 +14061,9 @@ msgstr "Your race cannot research %1."
 msgid "NOTIFICATION_TREE_RESEARCH_RUNNING"
 msgstr "You are already researching %1."
 
-#. Research refused: every research slot in use. Runtime parameters: the number of slots.
+#. Research refused: every research slot of the item's crafting skill in use (the slots are per skill). Runtime parameters: the number of slots, the crafting skill.
 msgid "NOTIFICATION_TREE_RESEARCH_SLOTS"
-msgstr "All %1 of your research slots are in use."
+msgstr "All %1 of your %2 research slots are in use."
 
 #. A research has used up what was donated and waits for more. Runtime parameters: the item.
 msgid "NOTIFICATION_TREE_RESEARCH_STALLED"
@@ -14072,6 +14072,10 @@ msgstr "Your research of %1 has paused. Invest more materials to continue."
 #. Research from the research book: research started. Runtime parameters: the item.
 msgid "NOTIFICATION_TREE_RESEARCH_STARTED"
 msgstr "You have begun researching %1."
+
+#. Research refused: research materials go in only at a crafting station of the item's skill. Runtime parameters: the item, the station with its article (tree_research_at_r_Anvil...).
+msgid "NOTIFICATION_TREE_RESEARCH_STATION"
+msgstr "Bring the materials for %1 to %2 to research it."
 
 msgid "NOTIFICATION_TRIAL_ACCOUNT_CANNOT_CREATE_PARTY"
 msgstr ""
@@ -15221,6 +15225,26 @@ msgstr "Rare"
 
 msgid "slayer_rarity_3"
 msgstr "Epic"
+
+#. The station named in NOTIFICATION_TREE_RESEARCH_STATION, with its article.
+msgid "tree_research_at_r_Anvil"
+msgstr "an Anvil"
+
+#. The station named in NOTIFICATION_TREE_RESEARCH_STATION, with its article.
+msgid "tree_research_at_r_Laboratory"
+msgstr "a Laboratory"
+
+#. The station named in NOTIFICATION_TREE_RESEARCH_STATION, with its article.
+msgid "tree_research_at_r_Oven"
+msgstr "an Oven"
+
+#. The station named in NOTIFICATION_TREE_RESEARCH_STATION, with its article.
+msgid "tree_research_at_r_Smelter"
+msgstr "a Smelter"
+
+#. The station named in NOTIFICATION_TREE_RESEARCH_STATION, with its article.
+msgid "tree_research_at_r_Workbench"
+msgstr "a Workbench"
 
 msgid "trigger_ff32_archaeus_cave"
 msgstr ""
