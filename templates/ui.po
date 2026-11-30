@@ -3762,6 +3762,14 @@ msgstr "Times are shown in Server / UTC, with your local time under each."
 msgid "clan_activity_utc_note"
 msgstr "All activity times use Server / UTC time."
 
+msgid "clan_activity_view_only"
+msgstr "View only"
+
+msgid "clan_activity_view_only_explain"
+msgstr ""
+"Every member can see the clan's schedule. Changing it needs the Warfare "
+"Specialist role and the rank of General or higher."
+
 msgid "clan_activity_window_active_explain"
 msgstr ""
 "The hour your harvesting nodes go live (server/UTC). This is when your clan "
@@ -3880,6 +3888,109 @@ msgstr ""
 "and damaged then.\n"
 "\n"
 "Changing costs %1 gold from the clan vault, once per week."
+
+msgid "clan_ann_audience"
+msgstr "Audience"
+
+msgid "clan_ann_audience_clan"
+msgstr "Clan Members"
+
+msgid "clan_ann_audience_public"
+msgstr "Public Broadcast"
+
+msgid "clan_ann_broadcast"
+msgstr "Broadcast"
+
+msgid "clan_ann_cancel"
+msgstr "Cancel"
+
+msgid "clan_ann_composer_title"
+msgstr "New Announcement"
+
+msgid "clan_ann_cooldown_ready"
+msgstr "%1: available now"
+
+msgid "clan_ann_cooldown_wait"
+msgstr "%1: available in %2"
+
+msgid "clan_ann_err_busy"
+msgstr "Another officer is broadcasting right now. Try again in a moment."
+
+msgid "clan_ann_err_cooldown"
+msgstr "Your clan sent one too recently. Wait until it is available again."
+
+msgid "clan_ann_err_failed"
+msgstr "The announcement could not be sent. Try again later."
+
+msgid "clan_ann_err_not_member"
+msgstr "You are not a member of this clan."
+
+msgid "clan_ann_err_permission"
+msgstr "Broadcasting needs the Communications Officer role."
+
+msgid "clan_ann_err_text"
+msgstr "Write a message first (up to 300 characters)."
+
+msgid "clan_ann_explain_clan"
+msgstr ""
+"Sent to every online member of your clan and kept in your clan's "
+"announcement history. Your clan can send one every minute."
+
+msgid "clan_ann_explain_public"
+msgstr ""
+"Sent to every player online in Agon and shown on your clan's profile in "
+"Browse Clans. Your clan can send one every hour."
+
+msgid "clan_ann_filter_all"
+msgstr "All"
+
+msgid "clan_ann_latest_none"
+msgstr "No public announcements."
+
+msgid "clan_ann_latest_public"
+msgstr "Latest Announcement"
+
+msgid "clan_ann_message"
+msgstr "Message"
+
+msgid "clan_ann_new"
+msgstr "New Announcement"
+
+msgid "clan_ann_newer"
+msgstr "Newer"
+
+msgid "clan_ann_now"
+msgstr "Now"
+
+msgid "clan_ann_older"
+msgstr "Older"
+
+msgid "clan_ann_page"
+msgstr "Page %1"
+
+msgid "clan_ann_page_of"
+msgstr "Page %1 of %2"
+
+msgid "clan_ann_preview"
+msgstr "Preview"
+
+msgid "clan_ann_public_history_title"
+msgstr "Public announcements of %1"
+
+msgid "clan_ann_sending"
+msgstr "Broadcasting..."
+
+msgid "clan_ann_sent"
+msgstr "Announcement sent."
+
+msgid "clan_ann_view_history"
+msgstr "View History"
+
+msgid "clan_ann_view_public"
+msgstr "View All"
+
+msgid "clan_ann_you"
+msgstr "You"
 
 msgid "clan_banned_add_button"
 msgstr "Ban Player"
@@ -4034,6 +4145,124 @@ msgstr "Only enemies"
 msgid "clan_holdings_craft_tax_payers_label"
 msgstr "Who Pays the Tax"
 
+msgid "clan_hq_act_demoted"
+msgstr "demoted"
+
+msgid "clan_hq_act_joined"
+msgstr "%1 joined the clan."
+
+msgid "clan_hq_act_kicked"
+msgstr "%1 was removed from the clan."
+
+msgid "clan_hq_act_left"
+msgstr "%1 left the clan."
+
+msgid "clan_hq_act_promoted"
+msgstr "promoted"
+
+msgid "clan_hq_act_rank"
+msgstr "%1 %2 to %3."
+
+msgid "clan_hq_activity_empty"
+msgstr "No clan activity in the last week."
+
+msgid "clan_hq_alignment"
+msgstr "Alignment"
+
+msgid "clan_hq_allowed_races"
+msgstr "Allowed Races"
+
+msgid "clan_hq_announcements"
+msgstr "Clan Announcements"
+
+msgid "clan_hq_announcements_empty"
+msgstr "No announcements yet."
+
+msgid "clan_hq_announcements_empty_sub"
+msgstr "Announcements from your clan's officers will appear here."
+
+msgid "clan_hq_audience_clan"
+msgstr "Clan Only"
+
+msgid "clan_hq_audience_public"
+msgstr "Public"
+
+msgid "clan_hq_identity"
+msgstr "Clan Identity"
+
+msgid "clan_hq_lawful"
+msgstr "Lawful"
+
+msgid "clan_hq_lawless"
+msgstr "Lawless"
+
+msgid "clan_hq_loading"
+msgstr "Loading..."
+
+msgid "clan_hq_manage"
+msgstr "Manage Clan"
+
+msgid "clan_hq_no_motto"
+msgstr "No motto set"
+
+msgid "clan_hq_overview"
+msgstr "Clan Overview"
+
+msgid "clan_hq_popularity"
+msgstr "Popularity"
+
+msgid "clan_hq_profile"
+msgstr "Clan Profile"
+
+msgid "clan_hq_quick_actions"
+msgstr "Quick Actions"
+
+msgid "clan_hq_recent_activity"
+msgstr "Recent Activity"
+
+msgid "clan_hq_recruiting_closed"
+msgstr "Closed"
+
+msgid "clan_hq_recruiting_open"
+msgstr "Open"
+
+msgid "clan_hq_recruitment"
+msgstr "Recruitment"
+
+msgid "clan_hq_schedule"
+msgstr "Activity Schedule"
+
+msgid "clan_hq_stat_holdings"
+msgstr "Holdings"
+
+msgid "clan_hq_stat_holdings_tip"
+msgstr "Cities and hamlets your clan owns, as listed on the Holdings tab."
+
+msgid "clan_hq_stat_maintenance"
+msgstr "Maintenance"
+
+msgid "clan_hq_stat_maintenance_tip"
+msgstr ""
+"Maintenance points pay your holdings' upkeep. Earn them with Clan Tasks."
+
+msgid "clan_hq_stat_members"
+msgstr "Members"
+
+msgid "clan_hq_stat_online"
+msgstr "Online"
+
+msgid "clan_hq_view_all_activity"
+msgstr "View All Clan Activity"
+
+msgid "clan_hq_view_holdings"
+msgstr "View Holdings"
+
+msgid "clan_hq_view_members"
+msgstr "View Members"
+
+msgid "clan_hq_your_rank"
+msgstr "Your rank"
+
 msgid "clan_kos_empty"
 msgstr "No players are on this clan's Kill On Sight list."
 
@@ -4052,6 +4281,52 @@ msgstr "You do not have permission to change the Kill On Sight list."
 msgid "clan_kos_result_not_found"
 msgstr ""
 "No character by that first and last name was found - check the spelling."
+
+msgid "clan_manage_config_failed"
+msgstr ""
+"Recruitment was not saved. Changing it needs the Personnel Manager role."
+
+msgid "clan_manage_config_saved"
+msgstr "Recruitment saved."
+
+msgid "clan_manage_motto"
+msgstr "Motto"
+
+msgid "clan_manage_motto_failed"
+msgstr "The motto was not saved. Your rank may no longer allow it."
+
+msgid "clan_manage_motto_hint"
+msgstr "Up to %1 characters. Shown under your clan's name."
+
+msgid "clan_manage_motto_rank"
+msgstr "Changing the motto needs the rank of Major or higher."
+
+msgid "clan_manage_motto_saved"
+msgstr "Motto saved."
+
+msgid "clan_manage_no_response"
+msgstr "No answer from the server. Try again."
+
+msgid "clan_manage_recruitment"
+msgstr "Recruitment"
+
+msgid "clan_manage_recruitment_role"
+msgstr "Changing recruitment needs the Personnel Manager role."
+
+msgid "clan_manage_saving"
+msgstr "Saving..."
+
+msgid "clan_manage_tags_failed"
+msgstr "Tags were not saved. Only the Supreme General can change them."
+
+msgid "clan_manage_tags_rank"
+msgstr "Only the Supreme General can change clan tags."
+
+msgid "clan_manage_tags_saved"
+msgstr "Tags saved."
+
+msgid "clan_manage_title"
+msgstr "Manage Clan"
 
 msgid "clan_news_filters_all"
 msgstr "All"
@@ -4707,6 +4982,9 @@ msgstr "Date"
 
 msgid "clan_window_news_headers_event"
 msgstr "Event"
+
+msgid "clan_window_tabs_activity_schedule"
+msgstr "Activity Schedule"
 
 msgid "clan_window_tabs_activity_window"
 msgstr "Activity Window"

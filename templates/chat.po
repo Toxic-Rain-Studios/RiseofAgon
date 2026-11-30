@@ -7242,6 +7242,12 @@ msgstr "%2 %1 is now online."
 msgid "NOTIFICATION_CLANTASK_COMPLETED"
 msgstr "^Cgreen^Clan task completed: %1 slain!"
 
+msgid "NOTIFICATION_CLAN_ANNOUNCEMENT_CLAN"
+msgstr "Clan announcement from %1: %2"
+
+msgid "NOTIFICATION_CLAN_ANNOUNCEMENT_PUBLIC"
+msgstr "Announcement from %1 (%2): %3"
+
 msgid "NOTIFICATION_CLAN_APPLICATION_TARGET_ON_TUTORIAL_ISLAND"
 msgstr ""
 "%1 is still on Dawnshore and cannot join a clan yet. Their application stays "
