@@ -4664,6 +4664,62 @@ msgstr "Can view clan diplomacy settings."
 msgid "clan_role_name_warfare_specialist"
 msgstr "Can manage warfare."
 
+msgid "clan_tasks_col_mp"
+msgstr "MP"
+
+msgid "clan_tasks_col_objective"
+msgstr "Objective"
+
+msgid "clan_tasks_col_platinum"
+msgstr "Platinum"
+
+msgid "clan_tasks_col_progress"
+msgstr "Progress"
+
+msgid "clan_tasks_daily"
+msgstr "Daily Tasks"
+
+msgid "clan_tasks_daily_done"
+msgstr "Daily Tasks"
+
+msgid "clan_tasks_help"
+msgstr ""
+"Shared clan objectives: every member's kills and gathering count. Hover for "
+"details."
+
+msgid "clan_tasks_help_1"
+msgstr "Every clan member contributes to the same objectives."
+
+msgid "clan_tasks_help_2"
+msgstr "Maintenance Points pay the upkeep of the clan's holdings."
+
+msgid "clan_tasks_help_3"
+msgstr "Platinum is deposited into the clan vault."
+
+msgid "clan_tasks_help_4"
+msgstr "Rewards are paid automatically when a task is completed."
+
+msgid "clan_tasks_help_5"
+msgstr "Clan members online at completion receive Character XP."
+
+msgid "clan_tasks_points"
+msgstr "Maintenance Points"
+
+msgid "clan_tasks_resets_in"
+msgstr "Resets in %1"
+
+msgid "clan_tasks_resetting"
+msgstr "Resetting..."
+
+msgid "clan_tasks_tab"
+msgstr "Tasks"
+
+msgid "clan_tasks_weekly"
+msgstr "Weekly Tasks"
+
+msgid "clan_tasks_weekly_done"
+msgstr "Weekly Tasks"
+
 msgid "clan_window_browse_clans_alignment_filter_title"
 msgstr "FILTER BY ALIGNMENT"
 
@@ -12844,6 +12900,9 @@ msgstr "Leaderboards"
 msgid "journal_section_slayer"
 msgstr "Slayer"
 
+msgid "journal_section_tasks"
+msgstr "Tasks"
+
 msgid "journal_section_trade"
 msgstr "Trade"
 
@@ -12858,6 +12917,134 @@ msgstr "Daily"
 
 msgid "journal_tag_weekly"
 msgstr "Weekly"
+
+msgid "journal_task_cat_beginner"
+msgstr "Beginner (%1)"
+
+msgid "journal_task_cat_gathering"
+msgstr "Gathering (%1)"
+
+msgid "journal_task_cat_slayer"
+msgstr "Slayer (%1)"
+
+msgid "journal_task_cat_titles"
+msgstr "Titles (%1)"
+
+msgid "journal_task_completed"
+msgstr "Completed"
+
+msgid "journal_task_no_match"
+msgstr "No task matches this search or filter."
+
+msgid "journal_task_none"
+msgstr "No tasks here yet. New tasks appear as you start them."
+
+msgid "journal_task_obj_done"
+msgstr "Done"
+
+msgid "journal_task_obj_kill"
+msgstr "Kill %1"
+
+msgid "journal_task_obj_progress"
+msgstr "%1 / %2 completed"
+
+msgid "journal_task_obj_remaining"
+msgstr "%1 remaining"
+
+msgid "journal_task_objectives"
+msgstr "Objectives"
+
+msgid "journal_task_pick"
+msgstr "Pick a task to see its details."
+
+msgid "journal_task_rare_line"
+msgstr "%1 x%2 (%3% chance)"
+
+msgid "journal_task_rare_rewards"
+msgstr "Rare Rewards"
+
+msgid "journal_task_reward_xp"
+msgstr "Character XP: %1"
+
+msgid "journal_task_reward_xp_note"
+msgstr "For finishing this stage, before XP bonuses and rested XP."
+
+msgid "journal_task_rewards"
+msgstr "Rewards"
+
+msgid "journal_task_rewards_bank"
+msgstr "Item rewards are delivered to your bank automatically."
+
+msgid "journal_task_search"
+msgstr "Search tasks"
+
+msgid "journal_task_sort_default"
+msgstr "Default order"
+
+msgid "journal_task_sort_name"
+msgstr "Name"
+
+msgid "journal_task_sort_progress"
+msgstr "Stage progress"
+
+msgid "journal_task_sort_remaining"
+msgstr "Remaining stages"
+
+msgid "journal_task_stage_of"
+msgstr "Stage %1 of %2"
+
+msgid "journal_task_stage_rewards"
+msgstr "Stage Rewards"
+
+msgid "journal_task_stage_short"
+msgstr "Stage %1/%2"
+
+msgid "journal_task_status_all"
+msgstr "All Tasks"
+
+msgid "journal_task_status_completed"
+msgstr "Completed"
+
+msgid "journal_task_status_in_progress"
+msgstr "In Progress"
+
+msgid "journal_task_status_not_started"
+msgstr "Not Started"
+
+msgid "journal_task_status_tracked"
+msgstr "Tracked"
+
+msgid "journal_task_title_later"
+msgstr "This task awards a title at a later stage."
+
+msgid "journal_task_title_reward"
+msgstr "Title Reward"
+
+msgid "journal_task_title_scroll"
+msgstr ""
+"A title scroll is delivered to your bank on completion. Use it to unlock the "
+"title."
+
+msgid "journal_task_title_tag"
+msgstr "Title"
+
+msgid "journal_task_title_tag_tip"
+msgstr "Completing this task earns a title."
+
+msgid "journal_task_title_word"
+msgstr "Title"
+
+msgid "journal_task_track"
+msgstr "Track Task"
+
+msgid "journal_task_track_full"
+msgstr "You are tracking %1 tasks, the most allowed. Stop tracking one first."
+
+msgid "journal_task_tracked_count"
+msgstr "Tracked Tasks: %1 / %2"
+
+msgid "journal_task_untrack"
+msgstr "Stop Tracking"
 
 msgid "journal_window_title"
 msgstr "Journal"
