@@ -6684,6 +6684,41 @@ msgstr "The mounted head of the Devil. Double-click to add to your home."
 msgid "desc_r_Devils"
 msgstr " "
 
+msgid "desc_r_Devils Bargain Exceptional"
+msgstr ""
+"An earring that strikes a devil's bargain: it grants power and takes "
+"something in return. Every one is different: its effects were rolled when it "
+"was found."
+
+msgid "desc_r_Devils Bargain Fine"
+msgstr ""
+"An earring that strikes a devil's bargain: it grants power and takes "
+"something in return. Every one is different: its effects were rolled when it "
+"was found."
+
+msgid "desc_r_Devils Bargain Immaculate"
+msgstr ""
+"An earring that strikes a devil's bargain: it grants power and takes "
+"something in return. Every one is different: its effects were rolled when it "
+"was found."
+
+msgid "desc_r_Devils Bargain Peerless"
+msgstr ""
+"An earring that strikes a devil's bargain: it grants power and takes "
+"something in return. Every one is different: its effects were rolled when it "
+"was found."
+
+msgid "desc_r_Devils Bargain Superior"
+msgstr ""
+"An earring that strikes a devil's bargain: it grants power and takes "
+"something in return. Every one is different: its effects were rolled when it "
+"was found."
+
+msgid "desc_r_Devils Bargains"
+msgstr ""
+"Earrings with rolled effects, found on named monsters and devils and in "
+"jewelry boxes."
+
 msgid "desc_r_Dexterity Titles"
 msgstr " "
 
@@ -16686,6 +16721,14 @@ msgid "desc_r_Smacker"
 msgstr ""
 "Toothlike iron splinters have been embedded in the elongated head of this "
 "primitive weapon."
+
+msgid "desc_r_Small Altar of Bargains"
+msgstr "Press Use button to start crafting."
+
+msgid "desc_r_Small Altar of Bargains Item"
+msgstr ""
+"A smaller Altar of Bargains for your home, where Devil's Bargains are "
+"rerolled and upgraded. Double-click to add to your home."
 
 msgid "desc_r_Small Anvil"
 msgstr "Press Use button to start crafting."
@@ -27749,6 +27792,25 @@ msgstr "Devil Trophy Item"
 msgid "r_Devils"
 msgstr "Devils"
 
+msgid "r_Devils Bargain Exceptional"
+msgstr "Exceptional Devil's Bargain"
+
+msgid "r_Devils Bargain Fine"
+msgstr "Fine Devil's Bargain"
+
+msgid "r_Devils Bargain Immaculate"
+msgstr "Immaculate Devil's Bargain"
+
+msgid "r_Devils Bargain Peerless"
+msgstr "Peerless Devil's Bargain"
+
+msgid "r_Devils Bargain Superior"
+msgstr "Superior Devil's Bargain"
+
+# BEGIN RARE TRINKETS (Devil's Bargains)
+msgid "r_Devils Bargains"
+msgstr "Devil's Bargains"
+
 msgid "r_Dexterity Titles"
 msgstr "Dexterity Titles"
 
@@ -36659,6 +36721,14 @@ msgstr "Slitblade"
 
 msgid "r_Smacker"
 msgstr "Smacker"
+
+msgid "r_Small Altar of Bargains"
+msgstr "Small Altar of Bargains"
+
+# END RARE TRINKETS
+# BEGIN HOUSE ALTAR (Devil's Bargains)
+msgid "r_Small Altar of Bargains Item"
+msgstr "Small Altar of Bargains"
 
 msgid "r_Small Anvil"
 msgstr "Small Anvil"

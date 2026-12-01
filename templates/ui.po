@@ -7808,6 +7808,9 @@ msgstr ""
 "a golden sun pommel unite the Righteous Trinity in this one-handed sword "
 "skin."
 
+msgid "devil_bargain_combine_drop"
+msgstr "Drop the bag holding the bargains"
+
 msgid "devotion_already_serve"
 msgstr "You already serve %1."
 
@@ -12900,6 +12903,7 @@ msgstr "Leaderboards"
 msgid "journal_section_slayer"
 msgstr "Slayer"
 
+# END RARE TRINKETS
 msgid "journal_section_tasks"
 msgstr "Tasks"
 
@@ -25304,6 +25308,241 @@ msgstr "Player Trade"
 
 msgid "treasuremap_window_title"
 msgstr "Treasure Map"
+
+msgid "trinket_effect_acid_damage"
+msgstr "Acid damage"
+
+msgid "trinket_effect_acid_protection"
+msgstr "Acid protection"
+
+msgid "trinket_effect_all_stats"
+msgstr "All stats"
+
+msgid "trinket_effect_arcane_damage"
+msgstr "Arcane damage"
+
+msgid "trinket_effect_arcane_protection"
+msgstr "Arcane protection"
+
+msgid "trinket_effect_arrow_damage"
+msgstr "Arrow damage"
+
+msgid "trinket_effect_arrow_protection"
+msgstr "Arrow protection"
+
+msgid "trinket_effect_bludgeoning_damage"
+msgstr "Bludgeoning damage"
+
+msgid "trinket_effect_bludgeoning_protection"
+msgstr "Bludgeoning protection"
+
+msgid "trinket_effect_buff_duration"
+msgstr "Buff duration"
+
+msgid "trinket_effect_carry_weight"
+msgstr "Carry weight"
+
+msgid "trinket_effect_casting_speed"
+msgstr "Casting speed"
+
+msgid "trinket_effect_cold_damage"
+msgstr "Cold damage"
+
+msgid "trinket_effect_cold_protection"
+msgstr "Cold protection"
+
+msgid "trinket_effect_cooldown_reduction"
+msgstr "Cooldown reduction"
+
+msgid "trinket_effect_debuff_duration"
+msgstr "Debuff duration"
+
+msgid "trinket_effect_debuff_strength"
+msgstr "Debuff strength"
+
+msgid "trinket_effect_dexterity"
+msgstr "Dexterity"
+
+msgid "trinket_effect_draw_speed"
+msgstr "Archery draw speed"
+
+msgid "trinket_effect_drunken"
+msgstr "Drunken"
+
+msgid "trinket_effect_fire_damage"
+msgstr "Fire damage"
+
+msgid "trinket_effect_fire_protection"
+msgstr "Fire protection"
+
+msgid "trinket_effect_flat_damage"
+msgstr "Damage"
+
+msgid "trinket_effect_food_duration"
+msgstr "Food duration"
+
+msgid "trinket_effect_food_effectiveness"
+msgstr "Food effectiveness"
+
+msgid "trinket_effect_holy_damage"
+msgstr "Holy damage"
+
+msgid "trinket_effect_holy_protection"
+msgstr "Holy protection"
+
+msgid "trinket_effect_impact_damage"
+msgstr "Impact damage"
+
+msgid "trinket_effect_impact_protection"
+msgstr "Impact protection"
+
+msgid "trinket_effect_infliction_damage"
+msgstr "Infliction damage"
+
+msgid "trinket_effect_infliction_protection"
+msgstr "Infliction protection"
+
+msgid "trinket_effect_intelligence"
+msgstr "Intelligence"
+
+msgid "trinket_effect_knockup_resistance"
+msgstr "Knockup resistance"
+
+msgid "trinket_effect_life_leech"
+msgstr "Life leech"
+
+msgid "trinket_effect_lightning_damage"
+msgstr "Lightning damage"
+
+msgid "trinket_effect_lightning_protection"
+msgstr "Lightning protection"
+
+msgid "trinket_effect_magical_protection"
+msgstr "Magical protection"
+
+msgid "trinket_effect_mana_efficiency"
+msgstr "Mana efficiency"
+
+msgid "trinket_effect_max_health"
+msgstr "Max health"
+
+msgid "trinket_effect_max_mana"
+msgstr "Max mana"
+
+msgid "trinket_effect_max_stamina"
+msgstr "Max stamina"
+
+msgid "trinket_effect_mount_resistance"
+msgstr "Mount resistance"
+
+msgid "trinket_effect_other_buff_strength"
+msgstr "Other buff strength"
+
+msgid "trinket_effect_other_healing"
+msgstr "Other healing"
+
+msgid "trinket_effect_physical_protection"
+msgstr "Physical protection"
+
+msgid "trinket_effect_piercing_damage"
+msgstr "Piercing damage"
+
+msgid "trinket_effect_piercing_protection"
+msgstr "Piercing protection"
+
+msgid "trinket_effect_poison_damage"
+msgstr "Poison damage"
+
+msgid "trinket_effect_poison_protection"
+msgstr "Poison protection"
+
+msgid "trinket_effect_potion_cooldown"
+msgstr "Potion cooldown reduction"
+
+msgid "trinket_effect_potion_effectiveness"
+msgstr "Potion effectiveness"
+
+msgid "trinket_effect_projectile_arc"
+msgstr "Projectile arc reduction"
+
+msgid "trinket_effect_projectile_speed"
+msgstr "Projectile speed"
+
+msgid "trinket_effect_quickness"
+msgstr "Quickness"
+
+msgid "trinket_effect_received_debuff_reduction"
+msgstr "Received debuff reduction"
+
+msgid "trinket_effect_received_healing"
+msgstr "Received healing"
+
+msgid "trinket_effect_self_buff_strength"
+msgstr "Self-buff strength"
+
+msgid "trinket_effect_self_healing"
+msgstr "Self healing"
+
+msgid "trinket_effect_slashing_damage"
+msgstr "Slashing damage"
+
+msgid "trinket_effect_slashing_protection"
+msgstr "Slashing protection"
+
+msgid "trinket_effect_slayer_alfar"
+msgstr "Slayer (Alfar)"
+
+msgid "trinket_effect_slayer_dragon"
+msgstr "Slayer (Dragons)"
+
+msgid "trinket_effect_slayer_dwarf"
+msgstr "Slayer (Dwarves)"
+
+msgid "trinket_effect_slayer_elf"
+msgstr "Slayer (Elves)"
+
+msgid "trinket_effect_slayer_golem"
+msgstr "Slayer (Golems)"
+
+msgid "trinket_effect_slayer_human"
+msgstr "Slayer (Humans)"
+
+msgid "trinket_effect_slayer_mahirim"
+msgstr "Slayer (Mahirim)"
+
+msgid "trinket_effect_slayer_ork"
+msgstr "Slayer (Orks)"
+
+msgid "trinket_effect_slayer_undead"
+msgstr "Slayer (Undead)"
+
+msgid "trinket_effect_stamina_efficiency"
+msgstr "Stamina efficiency"
+
+# BEGIN RARE TRINKETS (Devil's Bargains)
+msgid "trinket_effect_strength"
+msgstr "Strength"
+
+msgid "trinket_effect_swing_speed"
+msgstr "Swing speed"
+
+msgid "trinket_effect_unholy_damage"
+msgstr "Unholy damage"
+
+msgid "trinket_effect_unholy_protection"
+msgstr "Unholy protection"
+
+msgid "trinket_effect_vitality"
+msgstr "Vitality"
+
+msgid "trinket_effect_water_breathing"
+msgstr "Water breathing"
+
+msgid "trinket_effect_wisdom"
+msgstr "Wisdom"
+
+msgid "trinket_tooltip_no_effects"
+msgstr "No effects (report this)"
 
 msgid "true"
 msgstr "true"
