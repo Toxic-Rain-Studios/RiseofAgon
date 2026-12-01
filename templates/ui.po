@@ -10933,6 +10933,778 @@ msgstr "Health"
 msgid "help_window_title"
 msgstr "Help"
 
+# END RARE TRINKETS
+msgid "heraldry_all"
+msgstr "All"
+
+msgid "heraldry_angle"
+msgstr "Angle"
+
+msgid "heraldry_apply_all"
+msgstr "Apply to All"
+
+msgid "heraldry_border_bronze"
+msgstr "Bronze"
+
+msgid "heraldry_border_double_line"
+msgstr "Double Trim"
+
+msgid "heraldry_border_engraved"
+msgstr "Engraved"
+
+msgid "heraldry_border_gold"
+msgstr "Gold"
+
+msgid "heraldry_border_iron_dark"
+msgstr "Dark Iron"
+
+msgid "heraldry_border_none"
+msgstr "None"
+
+msgid "heraldry_border_ornate"
+msgstr "Ornate Metal"
+
+msgid "heraldry_border_riveted"
+msgstr "Riveted"
+
+msgid "heraldry_border_steel"
+msgstr "Plain Steel"
+
+msgid "heraldry_border_stitched"
+msgstr "Stitched Cloth"
+
+msgid "heraldry_cancel"
+msgstr "Cancel"
+
+msgid "heraldry_category_creatures"
+msgstr "Creatures"
+
+msgid "heraldry_category_heraldic"
+msgstr "Heraldic"
+
+msgid "heraldry_category_mystical"
+msgstr "Mystical"
+
+msgid "heraldry_category_warfare"
+msgstr "Warfare"
+
+msgid "heraldry_confirm_discard"
+msgstr "Unsaved changes. Click Cancel again to discard them."
+
+msgid "heraldry_copy"
+msgstr "Copy"
+
+msgid "heraldry_count"
+msgstr "%1 shown"
+
+msgid "heraldry_customize"
+msgstr "Customize Crest"
+
+msgid "heraldry_default"
+msgstr "Default"
+
+msgid "heraldry_empty_slot"
+msgstr "Empty"
+
+msgid "heraldry_end_colour"
+msgstr "End Colour"
+
+msgid "heraldry_hex"
+msgstr "Hex"
+
+msgid "heraldry_linear"
+msgstr "Linear"
+
+msgid "heraldry_material_bone"
+msgstr "Bone"
+
+msgid "heraldry_material_bronze"
+msgstr "Bronze"
+
+msgid "heraldry_material_cloth_woven"
+msgstr "Woven Cloth"
+
+msgid "heraldry_material_embroidered"
+msgstr "Embroidered"
+
+msgid "heraldry_material_flat"
+msgstr "Flat"
+
+msgid "heraldry_material_iron_cast"
+msgstr "Cast Iron"
+
+msgid "heraldry_material_iron_corroded"
+msgstr "Corroded Iron"
+
+msgid "heraldry_material_leather_smooth"
+msgstr "Smooth Leather"
+
+msgid "heraldry_material_leather_textured"
+msgstr "Textured Leather"
+
+msgid "heraldry_material_leather_weathered"
+msgstr "Weathered Leather"
+
+msgid "heraldry_material_linen"
+msgstr "Linen"
+
+msgid "heraldry_material_marble"
+msgstr "Marble"
+
+msgid "heraldry_material_metal_engraved"
+msgstr "Engraved Metal"
+
+msgid "heraldry_material_metal_hammered"
+msgstr "Hammered Metal"
+
+msgid "heraldry_material_paint_cracked"
+msgstr "Cracked Paint"
+
+msgid "heraldry_material_paint_smooth"
+msgstr "Smooth Paint"
+
+msgid "heraldry_material_paint_weathered"
+msgstr "Weathered Paint"
+
+msgid "heraldry_material_silk"
+msgstr "Silk"
+
+msgid "heraldry_material_slate"
+msgstr "Slate"
+
+msgid "heraldry_material_steel_brushed"
+msgstr "Brushed Steel"
+
+msgid "heraldry_material_steel_damascus"
+msgstr "Damascus Steel"
+
+msgid "heraldry_material_steel_polished"
+msgstr "Polished Steel"
+
+msgid "heraldry_material_stone_carved"
+msgstr "Carved Stone"
+
+msgid "heraldry_material_velvet"
+msgstr "Velvet"
+
+msgid "heraldry_material_wood_fine"
+msgstr "Fine Wood Grain"
+
+msgid "heraldry_material_wood_rough"
+msgstr "Rough Wood Grain"
+
+msgid "heraldry_midpoint"
+msgstr "Midpoint"
+
+msgid "heraldry_mirror"
+msgstr "Mirror"
+
+msgid "heraldry_move_back"
+msgstr "Back"
+
+msgid "heraldry_move_front"
+msgstr "Front"
+
+msgid "heraldry_only_sg"
+msgstr "Only the Supreme General can change the crest."
+
+msgid "heraldry_paste"
+msgstr "Paste"
+
+msgid "heraldry_pattern_barry"
+msgstr "Horizontal Stripes"
+
+msgid "heraldry_pattern_bordure"
+msgstr "Border Field"
+
+msgid "heraldry_pattern_checky"
+msgstr "Checkered"
+
+msgid "heraldry_pattern_chevron"
+msgstr "Chevron"
+
+msgid "heraldry_pattern_chevron_reversed"
+msgstr "Reverse Chevron"
+
+msgid "heraldry_pattern_cross"
+msgstr "Cross"
+
+msgid "heraldry_pattern_lozenge"
+msgstr "Diamond Division"
+
+msgid "heraldry_pattern_pale"
+msgstr "Central Stripe"
+
+msgid "heraldry_pattern_paly"
+msgstr "Vertical Stripes"
+
+msgid "heraldry_pattern_per_bend"
+msgstr "Diagonal Division"
+
+msgid "heraldry_pattern_per_bend_sinister"
+msgstr "Reverse Diagonal Division"
+
+msgid "heraldry_pattern_per_fess"
+msgstr "Horizontal Division"
+
+msgid "heraldry_pattern_per_pale"
+msgstr "Vertical Division"
+
+msgid "heraldry_pattern_quarterly"
+msgstr "Quartered"
+
+msgid "heraldry_pattern_saltire"
+msgstr "Saltire"
+
+msgid "heraldry_pattern_solid"
+msgstr "Solid"
+
+msgid "heraldry_pattern_sunburst"
+msgstr "Sunburst"
+
+msgid "heraldry_preview_banner"
+msgstr "Banner"
+
+msgid "heraldry_preview_full"
+msgstr "Crest"
+
+msgid "heraldry_preview_icon"
+msgstr "Icon"
+
+msgid "heraldry_preview_sigils"
+msgstr "Sigils"
+
+msgid "heraldry_radial"
+msgstr "Radial"
+
+msgid "heraldry_randomize"
+msgstr "Randomize"
+
+msgid "heraldry_recent"
+msgstr "Recent"
+
+msgid "heraldry_region_anchor_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_anvil_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_axe_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_background"
+msgstr "Background"
+
+msgid "heraldry_region_bear_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_boar_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_border"
+msgstr "Border"
+
+msgid "heraldry_region_bow_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_chalice_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_compass_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_crown_jewels"
+msgstr "Jewels"
+
+msgid "heraldry_region_crown_metal"
+msgstr "Metal"
+
+msgid "heraldry_region_crystal_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_dagger_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_dragon_body"
+msgstr "Body"
+
+msgid "heraldry_region_dragon_wings"
+msgstr "Wings"
+
+msgid "heraldry_region_eagle_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_eclipse_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_eye_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_flame_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_fortress_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_gauntlet_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_greataxe_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_hammer_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_helmet_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_hourglass_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_kraken_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_laurel_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_lightning_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_lion_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_moon_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_mountain_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_oakleaf_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_owl_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_pattern"
+msgstr "Pattern"
+
+msgid "heraldry_region_phoenix_body"
+msgstr "Body"
+
+msgid "heraldry_region_phoenix_wings"
+msgstr "Wings"
+
+msgid "heraldry_region_polearm_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_raven_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_rose_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_rune_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_scales_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_scorpion_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_serpent_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_shield_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_ship_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_skull_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_spear_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_spider_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_stag_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_star_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_sun_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_sword_blade"
+msgstr "Blade"
+
+msgid "heraldry_region_sword_hilt"
+msgstr "Hilt"
+
+msgid "heraldry_region_swords_crossed_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_tower_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_tree_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_wings_primary"
+msgstr "Primary"
+
+msgid "heraldry_region_wolf_primary"
+msgstr "Primary"
+
+msgid "heraldry_relief"
+msgstr "Relief"
+
+msgid "heraldry_remove"
+msgstr "Remove"
+
+msgid "heraldry_reset"
+msgstr "Reset"
+
+msgid "heraldry_revert"
+msgstr "Revert to Saved"
+
+msgid "heraldry_rotation"
+msgstr "Rotation"
+
+msgid "heraldry_save"
+msgstr "Save Crest"
+
+msgid "heraldry_save_busy"
+msgstr "Please wait a moment before saving again."
+
+msgid "heraldry_save_failed"
+msgstr "The crest could not be saved. Try again."
+
+msgid "heraldry_save_invalid"
+msgstr ""
+"This crest uses something the game does not have. Choose again and save."
+
+msgid "heraldry_save_no_permission"
+msgstr "Only the Supreme General can save the crest."
+
+msgid "heraldry_save_ok"
+msgstr "Crest saved. Your clan will see it at once."
+
+msgid "heraldry_save_stale"
+msgstr ""
+"The crest was changed by someone else meanwhile. Revert to see it, then save "
+"again."
+
+msgid "heraldry_save_timeout"
+msgstr "No answer from the server. Try saving again."
+
+msgid "heraldry_saved_state"
+msgstr "Saved"
+
+msgid "heraldry_saving"
+msgstr "Saving..."
+
+msgid "heraldry_scale"
+msgstr "Scale"
+
+msgid "heraldry_section"
+msgstr "Clan Heraldry"
+
+msgid "heraldry_shape_banner"
+msgstr "Rectangular Banner"
+
+msgid "heraldry_shape_diamond"
+msgstr "Diamond Crest"
+
+msgid "heraldry_shape_gothic"
+msgstr "Gothic Shield"
+
+msgid "heraldry_shape_heater"
+msgstr "Heater Shield"
+
+msgid "heraldry_shape_kite"
+msgstr "Kite Shield"
+
+msgid "heraldry_shape_medallion"
+msgstr "Medallion"
+
+msgid "heraldry_shape_ornate"
+msgstr "Ornate Crest"
+
+msgid "heraldry_shape_round"
+msgstr "Round Shield"
+
+msgid "heraldry_shape_swallowtail"
+msgstr "Swallowtail Banner"
+
+msgid "heraldry_shape_tower"
+msgstr "Tower Shield"
+
+msgid "heraldry_sigil_anchor"
+msgstr "Anchor"
+
+msgid "heraldry_sigil_anvil"
+msgstr "Anvil"
+
+msgid "heraldry_sigil_axe"
+msgstr "Axe"
+
+msgid "heraldry_sigil_bear"
+msgstr "Bear"
+
+msgid "heraldry_sigil_boar"
+msgstr "Boar"
+
+msgid "heraldry_sigil_bow"
+msgstr "Bow"
+
+msgid "heraldry_sigil_chalice"
+msgstr "Chalice"
+
+msgid "heraldry_sigil_compass"
+msgstr "Compass Rose"
+
+msgid "heraldry_sigil_crown"
+msgstr "Crown"
+
+msgid "heraldry_sigil_crystal"
+msgstr "Crystal"
+
+msgid "heraldry_sigil_dagger"
+msgstr "Dagger"
+
+msgid "heraldry_sigil_dragon"
+msgstr "Dragon"
+
+msgid "heraldry_sigil_eagle"
+msgstr "Eagle"
+
+msgid "heraldry_sigil_eclipse"
+msgstr "Eclipse"
+
+msgid "heraldry_sigil_eye"
+msgstr "Eye"
+
+msgid "heraldry_sigil_flame"
+msgstr "Flame"
+
+msgid "heraldry_sigil_fortress"
+msgstr "Fortress"
+
+msgid "heraldry_sigil_gauntlet"
+msgstr "Gauntlet"
+
+msgid "heraldry_sigil_greataxe"
+msgstr "Great Axe"
+
+msgid "heraldry_sigil_hammer"
+msgstr "War Hammer"
+
+msgid "heraldry_sigil_helmet"
+msgstr "Helmet"
+
+msgid "heraldry_sigil_hourglass"
+msgstr "Hourglass"
+
+msgid "heraldry_sigil_kraken"
+msgstr "Kraken"
+
+msgid "heraldry_sigil_laurel"
+msgstr "Laurel"
+
+msgid "heraldry_sigil_lightning"
+msgstr "Lightning"
+
+msgid "heraldry_sigil_lion"
+msgstr "Lion"
+
+msgid "heraldry_sigil_moon"
+msgstr "Crescent Moon"
+
+msgid "heraldry_sigil_mountain"
+msgstr "Mountain"
+
+msgid "heraldry_sigil_oakleaf"
+msgstr "Oak Leaf"
+
+msgid "heraldry_sigil_owl"
+msgstr "Owl"
+
+msgid "heraldry_sigil_phoenix"
+msgstr "Phoenix"
+
+msgid "heraldry_sigil_polearm"
+msgstr "Polearm"
+
+msgid "heraldry_sigil_raven"
+msgstr "Raven"
+
+msgid "heraldry_sigil_rose"
+msgstr "Rose"
+
+msgid "heraldry_sigil_rune"
+msgstr "Arcane Rune"
+
+msgid "heraldry_sigil_scales"
+msgstr "Scales"
+
+msgid "heraldry_sigil_scorpion"
+msgstr "Scorpion"
+
+msgid "heraldry_sigil_serpent"
+msgstr "Serpent"
+
+msgid "heraldry_sigil_shield"
+msgstr "Shield"
+
+msgid "heraldry_sigil_ship"
+msgstr "Ship"
+
+msgid "heraldry_sigil_skull"
+msgstr "Skull"
+
+msgid "heraldry_sigil_slot"
+msgstr "%1 %2"
+
+msgid "heraldry_sigil_spear"
+msgstr "Spear"
+
+msgid "heraldry_sigil_spider"
+msgstr "Spider"
+
+msgid "heraldry_sigil_stag"
+msgstr "Stag"
+
+msgid "heraldry_sigil_star"
+msgstr "Star"
+
+msgid "heraldry_sigil_sun"
+msgstr "Sun"
+
+msgid "heraldry_sigil_sword"
+msgstr "Sword"
+
+msgid "heraldry_sigil_swords_crossed"
+msgstr "Crossed Swords"
+
+msgid "heraldry_sigil_tower"
+msgstr "Tower"
+
+msgid "heraldry_sigil_tree"
+msgstr "Tree"
+
+msgid "heraldry_sigil_wings"
+msgstr "Wings"
+
+msgid "heraldry_sigil_wolf"
+msgstr "Wolf"
+
+msgid "heraldry_solid"
+msgstr "Solid"
+
+msgid "heraldry_spread"
+msgstr "Spread"
+
+msgid "heraldry_start_colour"
+msgstr "Start Colour"
+
+msgid "heraldry_strength"
+msgstr "Strength"
+
+msgid "heraldry_swap"
+msgstr "Swap"
+
+msgid "heraldry_tab_border"
+msgstr "Border"
+
+msgid "heraldry_tab_colours"
+msgstr "Colours"
+
+msgid "heraldry_tab_layout"
+msgstr "Layout"
+
+msgid "heraldry_tab_materials"
+msgstr "Materials"
+
+msgid "heraldry_tab_pattern"
+msgstr "Pattern"
+
+msgid "heraldry_tab_shape"
+msgstr "Shape"
+
+msgid "heraldry_tab_sigils"
+msgstr "Sigils"
+
+msgid "heraldry_template_pair_accent"
+msgstr "Central with Upper Accent"
+
+msgid "heraldry_template_pair_diagonal"
+msgstr "Diagonal Pair"
+
+msgid "heraldry_template_pair_horizontal"
+msgstr "Side by Side"
+
+msgid "heraldry_template_pair_layered"
+msgstr "Overlapping"
+
+msgid "heraldry_template_pair_vertical"
+msgstr "Stacked"
+
+msgid "heraldry_template_single_center"
+msgstr "Centred"
+
+msgid "heraldry_template_single_lower"
+msgstr "Lower"
+
+msgid "heraldry_template_single_upper"
+msgstr "Upper"
+
+msgid "heraldry_template_trio_corners"
+msgstr "Three Corners"
+
+msgid "heraldry_template_trio_crowned"
+msgstr "Crowned"
+
+msgid "heraldry_template_trio_diagonal"
+msgstr "Diagonal"
+
+msgid "heraldry_template_trio_horizontal"
+msgstr "In a Row"
+
+msgid "heraldry_template_trio_layered"
+msgstr "Rear, Middle and Front"
+
+msgid "heraldry_template_trio_side_accents"
+msgstr "Central with Side Accents"
+
+msgid "heraldry_template_trio_trinity"
+msgstr "Trinity"
+
+msgid "heraldry_template_trio_upper_lower"
+msgstr "Central with Upper and Lower"
+
+msgid "heraldry_template_trio_vertical"
+msgstr "In a Column"
+
+msgid "heraldry_tex_rotation"
+msgstr "Rotation"
+
+msgid "heraldry_tex_scale"
+msgstr "Scale"
+
+msgid "heraldry_title"
+msgstr "Clan Heraldry"
+
+msgid "heraldry_unsaved"
+msgstr "Unsaved changes"
+
+msgid "heraldry_wear"
+msgstr "Wear"
+
 msgid "holding_maintenance_due"
 msgstr "%1%2%3%4%5"
 
@@ -12903,7 +13675,6 @@ msgstr "Leaderboards"
 msgid "journal_section_slayer"
 msgstr "Slayer"
 
-# END RARE TRINKETS
 msgid "journal_section_tasks"
 msgstr "Tasks"
 
