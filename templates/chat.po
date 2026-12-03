@@ -9551,6 +9551,31 @@ msgstr "You were revived by %1"
 msgid "NOTIFICATION_EVENT_REVIVE_SELF_INFLICTED"
 msgstr "You revived yourself?! Stop cheating!"
 
+# END RARE TRINKETS
+# CRAFTERS' UNION (special orders, vouchers, shop)
+msgid "NOTIFICATION_EXTRA_WORK_SCROLL_ALREADY_USED"
+msgstr ""
+"You have already used an Extra Work Scroll today. You can use another after "
+"the daily reset in %1h %2m. The scroll is kept."
+
+msgid "NOTIFICATION_EXTRA_WORK_SCROLL_NO_PROFESSION"
+msgstr ""
+"You have no crafting profession that takes tasks yet. The scroll is kept."
+
+msgid "NOTIFICATION_EXTRA_WORK_SCROLL_SIMPLE_ONLY"
+msgstr ""
+"The extra work scroll only covers simple tasks: %1 is a mastery item. Look "
+"at the board again for a simple task."
+
+msgid "NOTIFICATION_EXTRA_WORK_SCROLL_SPENT"
+msgstr "This task uses the extra opening from your Extra Work Scroll."
+
+msgid "NOTIFICATION_EXTRA_WORK_SCROLL_USED"
+msgstr ""
+"Extra work granted: you may take one more simple crafting task today, for "
+"any profession, at any Crafter's Board. It lapses at the daily reset in %1h "
+"%2m."
+
 # Faction jobs (FJ5): cargo extracted (to the Trader) and stolen-cargo reports
 msgid "NOTIFICATION_FACTION_JOB_CARGO_EXTRACTED"
 msgstr "Raiders extracted %1 crate(s) of your shipment at %2."
@@ -12790,6 +12815,17 @@ msgstr ""
 msgid "NOTIFICATION_RESEARCH_QUEUED"
 msgstr "%1 is now researching. Each item takes five minutes."
 
+msgid "NOTIFICATION_RESEARCH_SCROLL_FINISHED"
+msgstr "Research Scroll: your research of %1 is finished."
+
+msgid "NOTIFICATION_RESEARCH_SCROLL_NOTHING"
+msgstr ""
+"No simple %1 research is running with all its materials in. The scroll is "
+"kept."
+
+msgid "NOTIFICATION_RESEARCH_SCROLL_USED"
+msgstr "Research Scroll: %2 hours taken off your research of %1. %3h %4m left."
+
 #. No runtime parameters. Papyrus or Squid Ink dropped on the research window while its supplies are full.
 msgid "NOTIFICATION_RESEARCH_SUPPLY_FULL"
 msgstr "Your research supplies are already full."
@@ -13569,6 +13605,69 @@ msgstr "^Cgold^Special Effect '%1' has been added!"
 
 msgid "NOTIFICATION_SPECIAL_EFFECT_ALREADY_OWNS"
 msgstr "You already own the '%1' special effect!"
+
+msgid "NOTIFICATION_SPECIAL_ORDER_ACCEPTED"
+msgstr "Special order accepted: %1 x%2, made entirely by you."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_BALANCE"
+msgstr "You have %1 Crafters' Union vouchers."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_CRAFT_PROGRESS"
+msgstr "Special order: %1 %2/%3 crafted."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_DELIVERED"
+msgstr ""
+"Special orders handed in: %1. Vouchers paid: %2. You now have %3 vouchers."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_DYE"
+msgstr "Dye it with %1 yourself."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_ENCHANT"
+msgstr "Enchant it yourself with %1, quality %2 or better."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_GRANTED"
+msgstr ""
+"The Crafters' Union has sent you this week's special order. Collect it from "
+"a mailbox."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_HANDIN_TITLE"
+msgstr "Crafters' Union special order: %1"
+
+msgid "NOTIFICATION_SPECIAL_ORDER_INVALID"
+msgstr "This special order scroll cannot be read."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_MISSING"
+msgstr "Still open: %1 x%2."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_NONE_HELD"
+msgstr "You hold no accepted special orders."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_PROGRESS"
+msgstr ""
+"Crafters' Union: %1 of %2 tasks of level 75 or above delivered this week."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_REWARD"
+msgstr ""
+"Bring it to the Crafters' Union beside a Crafter's Board in a capital or "
+"chaos city for %1 vouchers."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_SHOP_BOUGHT"
+msgstr "You buy %1 x%2 for %3 vouchers. You now have %4 vouchers."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_SHOP_NEEDS_MASTERY"
+msgstr "%1 needs every crafting mastery. You do not have %2 yet."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_SHOP_NEEDS_ORDERS"
+msgstr "%1 needs %2 special orders handed in. You have handed in %3."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_SHOP_NEEDS_SKILL"
+msgstr "%1 needs %2 at %3. You are at %4."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_SHOP_TOO_POOR"
+msgstr "%1 costs %2 vouchers. You have %3 vouchers."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_VOUCHERS_NAME"
+msgstr "Crafters' Union vouchers"
 
 msgid "NOTIFICATION_SPRAIN_EFFECT_PREVENTS_JUMPING"
 msgstr "You cannot jump because of a sprain."

@@ -4238,6 +4238,11 @@ msgstr "Villager"
 msgid "display_name_r_Crafters Board"
 msgstr "Crafter's Board"
 
+# END HOUSE ALTAR
+# CRAFTERS' UNION (special orders, vouchers, shop)
+msgid "display_name_r_Crafters Union Special Order"
+msgstr "Crafters' Union Special Order"
+
 msgid "display_name_r_Crafting Tools"
 msgstr "Crafting Tools"
 
@@ -5057,6 +5062,9 @@ msgstr "Extension Shards"
 
 msgid "display_name_r_Exterior Objects"
 msgstr "Exterior Objects"
+
+msgid "display_name_r_Extra Work Scroll"
+msgstr "Extra Work Scroll"
 
 msgid "display_name_r_Eye"
 msgstr "Eye"
@@ -11912,7 +11920,7 @@ msgstr "Potato Pie"
 msgid "display_name_r_Potatoes"
 msgstr "Potatoes"
 
-# END HOUSE ALTAR
+# END CRAFTERS' UNION
 #. Potent/Hearty twin (crafting specialisations, docs/tool-bag)
 msgid "display_name_r_Potent Elixir of Alacrity"
 msgstr "Potent Elixir of Alacrity"
@@ -12394,6 +12402,24 @@ msgstr "Repair Tools"
 
 msgid "display_name_r_Reptile Cinder"
 msgstr "Enduring Cinder"
+
+msgid "display_name_r_Research Scroll Armorsmithing"
+msgstr "Armorsmithing Research Scroll"
+
+msgid "display_name_r_Research Scroll Bowyer"
+msgstr "Bowyer Research Scroll"
+
+msgid "display_name_r_Research Scroll Jewelsmithing"
+msgstr "Jewelsmithing Research Scroll"
+
+msgid "display_name_r_Research Scroll Staff Crafting"
+msgstr "Staff Crafting Research Scroll"
+
+msgid "display_name_r_Research Scroll Tailoring"
+msgstr "Tailoring Research Scroll"
+
+msgid "display_name_r_Research Scroll Weaponsmithing"
+msgstr "Weaponsmithing Research Scroll"
 
 msgid "display_name_r_Resin"
 msgstr "Resin"
@@ -15431,6 +15457,57 @@ msgstr "Undead Pirates"
 msgid "display_name_r_Undeath Sparkstone"
 msgstr "Dull Sparkstone"
 
+msgid "display_name_r_Union Specialisation apothecary"
+msgstr "Apothecary Specialisation"
+
+msgid "display_name_r_Union Specialisation balancer"
+msgstr "Balancer Specialisation"
+
+msgid "display_name_r_Union Specialisation chef"
+msgstr "Chef Specialisation"
+
+msgid "display_name_r_Union Specialisation cutter"
+msgstr "Lightweaver Specialisation"
+
+msgid "display_name_r_Union Specialisation fitter"
+msgstr "Restorer Specialisation"
+
+msgid "display_name_r_Union Specialisation fletcher"
+msgstr "Heavy Draw Specialisation"
+
+msgid "display_name_r_Union Specialisation mender"
+msgstr "Reweaver Specialisation"
+
+msgid "display_name_r_Union Specialisation planisher"
+msgstr "Featherplate Specialisation"
+
+msgid "display_name_r_Union Specialisation quencher"
+msgstr "Temperer Specialisation"
+
+msgid "display_name_r_Union Specialisation riveter"
+msgstr "Reinforcer Specialisation"
+
+msgid "display_name_r_Union Specialisation runecarver"
+msgstr "Runecarver Specialisation"
+
+msgid "display_name_r_Union Specialisation seasoner"
+msgstr "Staffwarden Specialisation"
+
+msgid "display_name_r_Union Specialisation shaper"
+msgstr "Quick Draw Specialisation"
+
+msgid "display_name_r_Union Specialisation sharpener"
+msgstr "Sharpener Specialisation"
+
+msgid "display_name_r_Union Specialisation stitcher"
+msgstr "Double Stitcher Specialisation"
+
+msgid "display_name_r_Union Specialisation stringer"
+msgstr "Sturdy String Specialisation"
+
+msgid "display_name_r_Union Specialisation whittler"
+msgstr "Swift Carver Specialisation"
+
 msgid "display_name_r_Unique Materials"
 msgstr "Unique Materials"
 
@@ -17465,6 +17542,9 @@ msgstr "Fisherman"
 
 msgid "display_name_r_cradle villager"
 msgstr "Villager"
+
+msgid "display_name_r_crafters union special order"
+msgstr "Crafters' Union Special Order"
 
 msgid "display_name_r_cronus"
 msgstr "Cronus"
@@ -21876,6 +21956,51 @@ msgstr "Spell Skin Scroll (Untradable)"
 
 msgid "display_name_r_ut_Title Scroll"
 msgstr "Title Scroll (Untradable)"
+
+msgid "display_name_r_ut_Title Scroll Grandmaster Armorsmith"
+msgstr "Title Scroll: Grandmaster Armorsmith"
+
+msgid "display_name_r_ut_Title Scroll Grandmaster Bowyer"
+msgstr "Title Scroll: Grandmaster Bowyer"
+
+msgid "display_name_r_ut_Title Scroll Grandmaster Staffcrafter"
+msgstr "Title Scroll: Grandmaster Staffcrafter"
+
+msgid "display_name_r_ut_Title Scroll Grandmaster Tailor"
+msgstr "Title Scroll: Grandmaster Tailor"
+
+msgid "display_name_r_ut_Title Scroll Grandmaster Weaponsmith"
+msgstr "Title Scroll: Grandmaster Weaponsmith"
+
+msgid "display_name_r_ut_Title Scroll Grandmaster crafter"
+msgstr "Title Scroll: Grandmaster crafter"
+
+msgid "display_name_r_ut_Title Scroll Master Alchemist"
+msgstr "Title Scroll: Master Alchemist"
+
+msgid "display_name_r_ut_Title Scroll Master Armorsmith"
+msgstr "Title Scroll: Master Armorsmith"
+
+msgid "display_name_r_ut_Title Scroll Master Bowyer"
+msgstr "Title Scroll: Master Bowyer"
+
+msgid "display_name_r_ut_Title Scroll Master Cook"
+msgstr "Title Scroll: Master Cook"
+
+msgid "display_name_r_ut_Title Scroll Master Jeweler"
+msgstr "Title Scroll: Master Jeweler"
+
+msgid "display_name_r_ut_Title Scroll Master Staffcrafter"
+msgstr "Title Scroll: Master Staffcrafter"
+
+msgid "display_name_r_ut_Title Scroll Master Tailor"
+msgstr "Title Scroll: Master Tailor"
+
+msgid "display_name_r_ut_Title Scroll Master Weaponsmith"
+msgstr "Title Scroll: Master Weaponsmith"
+
+msgid "display_name_r_ut_Title Scroll Master crafter"
+msgstr "Title Scroll: Master crafter"
 
 msgid "display_name_r_ut_Twilight Aura Scroll"
 msgstr "Twilight Aura Scroll (Untradable)"

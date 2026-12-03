@@ -7347,6 +7347,10 @@ msgstr "Recipes"
 msgid "crafting_page_research"
 msgstr "Research"
 
+# CRAFTERS' UNION (special orders, vouchers, shop)
+msgid "crafting_page_special_orders"
+msgstr "Special orders"
+
 msgid "crafting_page_tasks"
 msgstr "Tasks"
 
@@ -14927,6 +14931,9 @@ msgstr "Destroyed in %1"
 
 msgid "mail_expires_return"
 msgstr "Goes back to the sender in %1"
+
+msgid "mail_from_crafters_union"
+msgstr "Crafters' Union"
 
 msgid "mail_from_crafting_orders"
 msgstr "Crafting Orders"
@@ -25436,6 +25443,126 @@ msgstr "3"
 msgid "slot_position_two"
 msgstr "2"
 
+msgid "so_enchant_with_quality"
+msgstr "%1, quality %2 or better"
+
+msgid "so_journal_balance"
+msgstr "%1 vouchers"
+
+msgid "so_journal_by_you"
+msgstr "Fully crafted by you alone"
+
+msgid "so_journal_crafted"
+msgstr "Crafted since accepting: %1 of %2"
+
+msgid "so_journal_dye"
+msgstr "Dye: %1"
+
+msgid "so_journal_empty"
+msgstr ""
+"You hold no accepted special orders. Read a Crafters' Union Special Order "
+"scroll to accept one."
+
+msgid "so_journal_enchant"
+msgstr "Enchant: %1"
+
+msgid "so_journal_hint"
+msgstr ""
+"Bring finished special orders to the Crafters' Union beside the Crafter's "
+"Board in a capital or chaos city."
+
+msgid "so_journal_more"
+msgstr "...and %1 more accepted special orders"
+
+msgid "so_journal_reward"
+msgstr "%1 vouchers"
+
+msgid "so_journal_scroll_not_earned"
+msgstr "not earned yet"
+
+msgid "so_journal_scroll_owed"
+msgstr "earned, on its way by mail"
+
+msgid "so_journal_scroll_sent"
+msgstr "sent to your mailbox"
+
+msgid "so_journal_week"
+msgstr ""
+"This week: %1 of %2 crafting tasks of level 75 or above. Special order "
+"scroll: %3."
+
+msgid "so_mail_scroll_text"
+msgstr ""
+"You have proven your worth this week. Here is a special order from the "
+"Crafters' Union. Read the scroll to accept it, or sell it to another "
+"crafter: once accepted, it is yours alone to make."
+
+msgid "so_mail_scroll_title"
+msgstr "Your special order"
+
+msgid "so_shop_cat_scrolls"
+msgstr "Research Scrolls"
+
+msgid "so_shop_cat_specs"
+msgstr "Specialisations"
+
+msgid "so_shop_cat_titles"
+msgstr "Titles"
+
+msgid "so_shop_group_general"
+msgstr "General"
+
+msgid "so_shop_header_vouchers"
+msgstr "Vouchers: %1"
+
+msgid "so_shop_need_mastery"
+msgstr "Requires %1"
+
+msgid "so_shop_need_orders"
+msgstr "Requires %1 special orders handed in (you have %2)"
+
+msgid "so_shop_need_skill"
+msgstr "Requires %1 %2 (you have %3)"
+
+msgid "so_shop_price"
+msgstr "%1 vouchers"
+
+msgid "so_shop_trade_in"
+msgstr ""
+"The Crafters' Union only lets you hold one set of tools per crafting skill "
+"at a time. To buy the %3 you have to trade in your %1 (%2 uses left). You "
+"keep your %4 level if you come back to it later. The %3 costs %5."
+
+msgid "so_shop_trade_in_title"
+msgstr "Trade in your old tools?"
+
+msgid "so_tooltip_balance"
+msgstr "Your vouchers"
+
+msgid "so_tooltip_dye"
+msgstr "Dye"
+
+msgid "so_tooltip_enchant"
+msgstr "Enchant"
+
+msgid "so_tooltip_made_by"
+msgstr "Made by"
+
+msgid "so_tooltip_made_by_consumable"
+msgstr "you, crafted after accepting"
+
+msgid "so_tooltip_made_by_you"
+msgstr "fully crafted by you alone"
+
+msgid "so_tooltip_request"
+msgstr "Crafters' Union special order"
+
+msgid "so_tooltip_reward"
+msgstr "Reward"
+
+msgid "so_tooltip_vouchers"
+msgstr "vouchers"
+
 msgid "soul_tree_bonuses_button"
 msgstr "Your bonuses"
 
@@ -26321,6 +26448,7 @@ msgstr "Slot: %1"
 msgid "tool_bag_sold_by_union"
 msgstr "Specialisations and their tools are sold by the Crafters' Union."
 
+# END CRAFTERS' UNION
 #. ---- Crafting specialisations and the tool bag (docs/tool-bag/DESIGN.md) ----
 #. Character window: the Tool Bag tab's title, beside Paperdoll and Modifiers.
 msgid "tool_bag_title"
