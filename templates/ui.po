@@ -1105,6 +1105,10 @@ msgstr "Swords (1H)"
 msgid "back"
 msgstr "Back"
 
+#. Backpack: heading of the Figurine, Loot Bag and Food slots.
+msgid "backpack_section_utility"
+msgstr "Utility"
+
 msgid "backpack_weight_title"
 msgstr "%3: %1 / %2"
 
@@ -5249,6 +5253,10 @@ msgstr ""
 "gold and a %4 gold handling fee. Your materials are taken from your backpack "
 "now and kept with the order."
 
+#. Order confirmation: the requested effect. %1 = the effect.
+msgid "co_confirm_effect"
+msgstr "Requested effect: %1. Only a level 100 specialist can take this order."
+
 msgid "co_confirm_mail"
 msgstr ""
 "When a crafter completes your order, the items are sent to you by mail: "
@@ -5265,6 +5273,10 @@ msgstr "Place this order?"
 
 msgid "co_done_paid"
 msgstr "Order complete: you earned %1 gold in tips for %2."
+
+#. Orders list tooltip on an order that asks for an effect.
+msgid "co_effect_needs_master"
+msgstr "Only a level 100 specialist with that tool equipped can take it."
 
 msgid "co_empty"
 msgstr "No orders at this station."
@@ -5317,6 +5329,10 @@ msgstr "Order"
 
 msgid "co_place_bad_amount"
 msgstr "An order is for 1 to 100 items, with a tip of 0 or more."
+
+#. Chat: the requested effect does not fit the recipe.
+msgid "co_place_bad_effect"
+msgstr "That effect cannot be asked for on this item."
 
 msgid "co_place_can_craft"
 msgstr "You can make this yourself, so you can't order it."
@@ -5385,6 +5401,12 @@ msgstr "The Crafter's Union tells you to leave some work for other members."
 
 msgid "co_take_lost"
 msgstr "Someone else took this order first."
+
+#. Chat: a crafter tried to take an order that asks for an effect they cannot make. %1 = the effect.
+msgid "co_take_needs_spec"
+msgstr ""
+"This order asks for %1: only a level 100 specialist with that tool equipped "
+"can take it."
 
 msgid "co_take_own"
 msgstr "You can't craft your own order."
@@ -7382,6 +7404,262 @@ msgstr "%1 (bonus)"
 
 msgid "crafting_window_title"
 msgstr "Crafting"
+
+#. Crafting specialisation bonus. %1 = the value (+0.015 or 3%).
+msgid "craftspec_bonus_durable"
+msgstr "Durable: +%1 durability"
+
+#. Crafting specialisation bonus. %1 = the value (+0.015 or 3%).
+msgid "craftspec_bonus_food"
+msgstr "Lasting: lasts %1 longer"
+
+#. Crafting specialisation bonus. %1 = the value (+0.015 or 3%).
+msgid "craftspec_bonus_light_armor"
+msgstr "Lightweight: %1 lighter"
+
+#. Crafting specialisation bonus. %1 = the value (+0.015 or 3%).
+msgid "craftspec_bonus_light_weapon"
+msgstr "Lightweight: %1 attack speed"
+
+#. Crafting specialisation bonus. %1 = the value (+0.015 or 3%).
+msgid "craftspec_bonus_mendable"
+msgstr "Mendable: repairs cost %1 less"
+
+#. Crafting specialisation bonus. %1 = the value (+0.015 or 3%).
+msgid "craftspec_bonus_potion"
+msgstr "Potent: %1 stronger effect"
+
+#. Crafting specialisation bonus. %1 = the value (+0.015 or 3%).
+msgid "craftspec_bonus_sharp"
+msgstr "Sharp: %1 damage"
+
+#. The same button with an effect asked for. %1 = the effect ("Sharpened").
+msgid "craftspec_effect_button"
+msgstr "Specialist: %1"
+
+#. Crafting order effect (Durable spec bonus).
+msgid "craftspec_effect_durable"
+msgstr "Sturdy"
+
+#. Crafting order effect (food spec bonus).
+msgid "craftspec_effect_food"
+msgstr "Long-lasting"
+
+#. Crafting order effect (Lightweight armor spec bonus).
+msgid "craftspec_effect_light_armor"
+msgstr "Lightweight"
+
+#. Crafting order effect (Lightweight weapon spec bonus).
+msgid "craftspec_effect_light_weapon"
+msgstr "Lightweight"
+
+#. Crafting order effect (Mendable spec bonus).
+msgid "craftspec_effect_mendable"
+msgstr "Mendable"
+
+#. Crafting window: button that asks for a specialist on a crafting order, nothing asked for.
+msgid "craftspec_effect_none"
+msgstr "Specialist: none"
+
+#. Crafting order effect (potion spec bonus).
+msgid "craftspec_effect_potion"
+msgstr "Potent"
+
+#. Crafting order effect (Sharp spec bonus).
+msgid "craftspec_effect_sharp"
+msgstr "Sharpened"
+
+#. Item tooltip: the title of the specialist who made it. %1 = the title (Sharpener).
+msgid "craftspec_made_by"
+msgstr "Made by a %1"
+
+#. Chat: the player tried to order an effect they can make themselves as a level 100 specialist.
+msgid "craftspec_place_has_spec"
+msgstr "You are a master of this yourself, so craft it instead of ordering it."
+
+#. Tool bag: the crafting skill under its slot.
+msgid "craftspec_slot_alchemy"
+msgstr "Alchemy"
+
+#. Tool bag: the crafting skill under its slot.
+msgid "craftspec_slot_armorsmithing"
+msgstr "Armorsmithing"
+
+#. Tool bag: the crafting skill under its slot.
+msgid "craftspec_slot_bowyer"
+msgstr "Bowyer"
+
+#. Tool bag: the crafting skill under its slot.
+msgid "craftspec_slot_cooking"
+msgstr "Cooking"
+
+#. Tool bag: the crafting skill under its slot.
+msgid "craftspec_slot_staff_crafting"
+msgstr "Staff Crafting"
+
+#. Tool bag: the crafting skill under its slot.
+msgid "craftspec_slot_tailoring"
+msgstr "Tailoring"
+
+#. Tool bag: the crafting skill under its slot.
+msgid "craftspec_slot_weaponsmithing"
+msgstr "Weaponsmithing"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_apothecary"
+msgstr "Apothecary"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_balancer"
+msgstr "Balancer"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_chef"
+msgstr "Chef"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_cutter"
+msgstr "Lightweaver"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_fitter"
+msgstr "Restorer"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_fletcher"
+msgstr "Heavy Draw"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_mender"
+msgstr "Reweaver"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_planisher"
+msgstr "Featherplate"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_quencher"
+msgstr "Temperer"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_riveter"
+msgstr "Reinforcer"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_runecarver"
+msgstr "Runecarver"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_seasoner"
+msgstr "Staffwarden"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_shaper"
+msgstr "Quick Draw"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_sharpener"
+msgstr "Sharpener"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_stitcher"
+msgstr "Double Stitcher"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_stringer"
+msgstr "Sturdy String"
+
+#. Crafting specialisation: its title (shown in the tool bag and on crafted items).
+msgid "craftspec_title_whittler"
+msgstr "Swift Carver"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_apothecary"
+msgstr "Mortar and Pestle"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_balancer"
+msgstr "Metal File"
+
+#. Chat: a crafting specialisation's tool has no uses left.
+msgid "craftspec_tool_broke_chat"
+msgstr ""
+"Your specialisation tool is worn out. Buy a new one from the Crafters' Union "
+"to keep its bonus; your level is kept."
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_chef"
+msgstr "Fine Pots and Pans"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_cutter"
+msgstr "Weaving Shuttle"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_fitter"
+msgstr "Armorer's Repair Kit"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_fletcher"
+msgstr "Sinew Backing"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_mender"
+msgstr "Mending Needle"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_planisher"
+msgstr "Planishing Hammer"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_quencher"
+msgstr "Tempering Oil"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_riveter"
+msgstr "Rivet Set"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_runecarver"
+msgstr "Rune Chisel"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_seasoner"
+msgstr "Linseed Oil"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_shaper"
+msgstr "Tillering Stick"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_sharpener"
+msgstr "Whetstone"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_stitcher"
+msgstr "Waxed Thread"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_stringer"
+msgstr "Bowstring Wax"
+
+#. Crafting specialisation: the tool.
+msgid "craftspec_tool_whittler"
+msgstr "Rasp"
+
+#. Crafting window: checkbox, on = the specialisation tool is used for the crafts queued from here.
+msgid "craftspec_use_tool"
+msgstr "Use tool"
+
+#. Crafting window: the line under "Use tool". %1 = the tool's name, %2 = its uses left.
+msgid "craftspec_use_tool_line"
+msgstr "%1 (%2 left)"
+
+#. Crafting window: tooltip of "Use tool".
+msgid "craftspec_use_tool_tip"
+msgstr ""
+"Untick to craft a plain item without spending the tool. You get no bonus and "
+"no specialisation progress."
 
 msgid "crash_report_close"
 msgstr "Close"
@@ -25985,6 +26263,80 @@ msgstr "Prefix Title"
 
 msgid "titles_suffix"
 msgstr "Suffix Title"
+
+#. Tool bag tooltip over an empty slot.
+msgid "tool_bag_empty_tooltip"
+msgstr ""
+"No specialisation. Buy one from the Crafters' Union to put its tool here."
+
+#. Tool bag window: the line at the bottom.
+msgid "tool_bag_footer"
+msgstr ""
+"One specialisation per crafting skill. Buy one from the Crafters' Union. "
+"Levels are kept when you switch."
+
+#. Tool bag window: group heading over the Armorsmithing and Tailoring slots.
+msgid "tool_bag_group_armor"
+msgstr "Armor"
+
+#. Tool bag window: group heading over the Alchemy and Cooking slots.
+msgid "tool_bag_group_supplies"
+msgstr "Supplies"
+
+#. Tool bag window: group heading over the Weaponsmithing, Bowyer and Staff Crafting slots.
+msgid "tool_bag_group_weapons"
+msgstr "Weapons"
+
+#. Tool Bag tab: a slot's level, on its own line under the specialisation title. %1 = level.
+msgid "tool_bag_level"
+msgstr "Level %1"
+
+#. Tool bag tooltip: what happens to the level.
+msgid "tool_bag_level_kept"
+msgstr ""
+"Your level is kept when the tool breaks or when you switch to another "
+"specialisation."
+
+#. Tool bag tooltip: the next bonus step. %1 = the level, %2 = the bonus then.
+msgid "tool_bag_next_step"
+msgstr "Next step at level %1: %2"
+
+#. Tool bag window: under a crafting skill that has no specialisation.
+msgid "tool_bag_no_specialisation"
+msgstr "no specialisation"
+
+#. Tool Bag tab: heading of the panel that explains specialisations.
+msgid "tool_bag_panel_about"
+msgstr "How it works"
+
+#. Tool Bag tab: the heading over the crafting specialisations (harvesting specialisations will get their own later).
+msgid "tool_bag_section_crafting"
+msgstr "Crafting Specialisations"
+
+#. Tool bag tooltip: the crafting skill the tool is for. %1 = the skill.
+msgid "tool_bag_slot_line"
+msgstr "Slot: %1"
+
+#. Tool bag tooltip: where specialisations come from.
+msgid "tool_bag_sold_by_union"
+msgstr "Specialisations and their tools are sold by the Crafters' Union."
+
+#. ---- Crafting specialisations and the tool bag (docs/tool-bag/DESIGN.md) ----
+#. Character window: the Tool Bag tab's title, beside Paperdoll and Modifiers.
+msgid "tool_bag_title"
+msgstr "Tool Bag"
+
+#. Tool bag: a specialisation's title and level. %1 = the title (Sharpener), %2 = the level.
+msgid "tool_bag_title_level"
+msgstr "%1 %2"
+
+#. Tool bag window: under a tool that has no uses left.
+msgid "tool_bag_tool_broken"
+msgstr "Tool broken: re-buy"
+
+#. Tool bag: a tool's uses left. %1 = uses left, %2 = the tool's uses.
+msgid "tool_bag_uses"
+msgstr "%1 / %2 uses"
 
 msgid "tooltip_compare_equipped"
 msgstr "Currently equipped"
