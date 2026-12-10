@@ -13666,6 +13666,20 @@ msgstr "%1 needs %2 at %3. You are at %4."
 msgid "NOTIFICATION_SPECIAL_ORDER_SHOP_TOO_POOR"
 msgstr "%1 costs %2 vouchers. You have %3 vouchers."
 
+msgid "NOTIFICATION_SPECIAL_ORDER_TITLE_EARNED"
+msgstr ""
+"You have earned the title '%1'! %2 vouchers paid. You now have %3 vouchers."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_TITLE_NOT_NOW"
+msgstr ""
+"The Crafters' Union cannot add the title '%1' right now. Try again in a "
+"moment. No vouchers were taken."
+
+msgid "NOTIFICATION_SPECIAL_ORDER_VOUCHERS_GM"
+msgstr ""
+"A Game Master changed your Crafters' Union vouchers by %1. You now have %2 "
+"vouchers."
+
 msgid "NOTIFICATION_SPECIAL_ORDER_VOUCHERS_NAME"
 msgstr "Crafters' Union vouchers"
 
