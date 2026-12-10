@@ -182,6 +182,9 @@ msgstr "Damaging Blow"
 msgid "Deadeye Aura"
 msgstr "Deadeye Aura"
 
+msgid "Deaths Embrace"
+msgstr "Death's Embrace"
+
 msgid "Decapitate"
 msgstr "Decapitate"
 
@@ -202,6 +205,9 @@ msgstr "Dexterity Bonus"
 
 msgid "Dexterity Penalty"
 msgstr "Dexterity Penalty"
+
+msgid "Divine Equilibrium"
+msgstr "Divine Equilibrium"
 
 msgid "Double Jump"
 msgstr "Double Jump"
@@ -244,6 +250,9 @@ msgstr "Fortitude Penalty"
 
 msgid "General Damage"
 msgstr "General Damage"
+
+msgid "God-King Aegis"
+msgstr "God-King's Aegis"
 
 msgid "Guardsman"
 msgstr "Guardsman"
@@ -434,8 +443,15 @@ msgstr "Mental Status Attack"
 msgid "Mental Status Bonus"
 msgstr "Mental Status Bonus"
 
+msgid "Merciless Wrath"
+msgstr "Merciless Wrath"
+
 msgid "Missile Damage Bonus"
 msgstr "Missile Damage Bonus"
+
+# END RARE TRINKETS
+msgid "Mithril Resolve"
+msgstr "Mithril Resolve"
 
 msgid "Momentum"
 msgstr "Momentum"
@@ -708,6 +724,9 @@ msgstr "Unholy Protection Penalty"
 msgid "Untouchable"
 msgstr "Untouchable"
 
+msgid "Unyielding Determination"
+msgstr "Unyielding Determination"
+
 msgid "Vampiric Treachery"
 msgstr "Vampiric Treachery"
 
@@ -944,6 +963,12 @@ msgid "desc_Deadeye Aura"
 msgstr ""
 "Your party deals more ranged damage to monsters while they stand with you."
 
+msgid "desc_Deaths Embrace"
+msgstr ""
+"Valdazeer's Divine Blessing, active only in his manifestations and where "
+"your clan burns Sacred Incense to him: while your own health is at or below "
+"40%, you deal more damage - stronger at a higher Devotion Rank."
+
 msgid "desc_Decapitate"
 msgstr " Off with their heads!"
 
@@ -961,6 +986,12 @@ msgstr ""
 
 msgid "desc_Dexterity Penalty"
 msgstr ""
+
+msgid "desc_Divine Equilibrium"
+msgstr ""
+"Auros's Divine Blessing, active only in his manifestations and where your "
+"clan burns Sacred Incense to him: your health, mana and stamina transfer "
+"spells restore more - stronger at a higher Devotion Rank."
 
 msgid "desc_Double Jump"
 msgstr "  "
@@ -1009,6 +1040,12 @@ msgstr ""
 
 msgid "desc_General Damage"
 msgstr ""
+
+msgid "desc_God-King Aegis"
+msgstr ""
+"Melek's Divine Blessing, active only in his manifestations and where your "
+"clan burns Sacred Incense to him: your elemental protections rise - stronger "
+"at a higher Devotion Rank."
 
 msgid "desc_Guardsman"
 msgstr "  "
@@ -1207,8 +1244,20 @@ msgstr ""
 msgid "desc_Mental Status Bonus"
 msgstr ""
 
+msgid "desc_Merciless Wrath"
+msgstr ""
+"Ashaka's Divine Blessing, active only in her manifestations and where your "
+"clan burns Sacred Incense to her: you deal more damage to enemies at or "
+"below 25% health - stronger at a higher Devotion Rank."
+
 msgid "desc_Missile Damage Bonus"
 msgstr ""
+
+msgid "desc_Mithril Resolve"
+msgstr ""
+"Ymir's Divine Blessing, active only in his manifestations and where your "
+"clan burns Sacred Incense to him: your physical protections rise - stronger "
+"at a higher Devotion Rank."
 
 msgid "desc_Momentum"
 msgstr ""
@@ -1487,11 +1536,18 @@ msgstr " "
 msgid "desc_Untouchable"
 msgstr " "
 
+msgid "desc_Unyielding Determination"
+msgstr ""
+"Lorathai's Divine Blessing, active only in her manifestations and where your "
+"clan burns Sacred Incense to her: your attacks, spells, sprinting and "
+"jumping cost less stamina - stronger at a higher Devotion Rank."
+
 msgid "desc_Vampiric Treachery"
 msgstr ""
-"Malaut's blessing in his Twilight: damage you deal to an enemy's back heals "
-"you a share of it - more the higher you stand in his service. \"Strike them "
-"from behind, and drink.\""
+"Malaut's Divine Blessing, active only in his manifestations and where your "
+"clan burns Sacred Incense to him: damage you deal to an enemy's back heals "
+"you a share of it - stronger at a higher Devotion Rank. \"Strike them from "
+"behind, and drink.\""
 
 msgid "desc_Vanguard Aura"
 msgstr "Your party takes less damage from monsters while they stand with you."

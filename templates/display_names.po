@@ -671,24 +671,6 @@ msgstr "Leather Shoulder Pads"
 msgid "display_name_r_Armor Leather Torso"
 msgstr "Leather Cuirass"
 
-msgid "display_name_r_Armor Malaut"
-msgstr "Black Lord's Plate"
-
-msgid "display_name_r_Armor Malaut Boots"
-msgstr "Black Lord's Sabatons"
-
-msgid "display_name_r_Armor Malaut Gauntlets"
-msgstr "Black Lord's Gauntlets"
-
-msgid "display_name_r_Armor Malaut Girdle"
-msgstr "Black Lord's Girdle"
-
-msgid "display_name_r_Armor Malaut Helmet"
-msgstr "Black Lord's Barbute"
-
-msgid "display_name_r_Armor Malaut Shoulders"
-msgstr "Black Lord's Pauldrons"
-
 msgid "display_name_r_Armor Melechar"
 msgstr "Armor Melechar"
 
@@ -995,11 +977,23 @@ msgstr "Dragonfire Altar"
 msgid "display_name_r_Ashaka Basic Cache"
 msgstr "Raider's Sack"
 
+msgid "display_name_r_Ashaka Divine Blessing Gem"
+msgstr "Divine Blessing Gem of Ashaka"
+
+msgid "display_name_r_Ashaka Divine Cache"
+msgstr "Divine Cache of Ashaka"
+
 msgid "display_name_r_Ashaka Large Cache"
 msgstr "Dragon's Hoard"
 
+msgid "display_name_r_Ashaka Mastery Gem"
+msgstr "Mastery Gem of Ashaka"
+
 msgid "display_name_r_Ashaka Medium Cache"
 msgstr "Warlord's Sack"
+
+msgid "display_name_r_Ashaka Signature Gem"
+msgstr "Signature Gem of Ashaka"
 
 msgid "display_name_r_Ashes"
 msgstr "Ashes"
@@ -1037,11 +1031,23 @@ msgstr "Sunlit Shrine"
 msgid "display_name_r_Auros Basic Cache"
 msgstr "Pilgrim's Satchel"
 
+msgid "display_name_r_Auros Divine Blessing Gem"
+msgstr "Divine Blessing Gem of Auros"
+
+msgid "display_name_r_Auros Divine Cache"
+msgstr "Divine Cache of Auros"
+
 msgid "display_name_r_Auros Large Cache"
 msgstr "Lightbringer's Reliquary"
 
+msgid "display_name_r_Auros Mastery Gem"
+msgstr "Mastery Gem of Auros"
+
 msgid "display_name_r_Auros Medium Cache"
 msgstr "Paladin's Satchel"
+
+msgid "display_name_r_Auros Signature Gem"
+msgstr "Signature Gem of Auros"
 
 msgid "display_name_r_Axe Skills"
 msgstr "Axe Skills"
@@ -4241,7 +4247,7 @@ msgstr "Crafter's Board"
 # END HOUSE ALTAR
 # CRAFTERS' UNION (special orders, vouchers, shop)
 msgid "display_name_r_Crafters Union Special Order"
-msgstr "Crafters' Union Special Order"
+msgstr "Special Order"
 
 msgid "display_name_r_Crafting Tools"
 msgstr "Crafting Tools"
@@ -4636,6 +4642,156 @@ msgstr "Dirt"
 
 msgid "display_name_r_Divine Lottery Ticket"
 msgstr "Divine Lottery Ticket"
+
+msgid "display_name_r_Divine Passage Portal"
+msgstr "Divine Passage"
+
+msgid "display_name_r_Divine Passage Portal Ashaka"
+msgstr "Divine Passage to Ashaka"
+
+msgid "display_name_r_Divine Passage Portal Auros"
+msgstr "Divine Passage to Auros"
+
+msgid "display_name_r_Divine Passage Portal Lorathai"
+msgstr "Divine Passage to Lorathai"
+
+msgid "display_name_r_Divine Passage Portal Malaut"
+msgstr "Divine Passage to Malaut"
+
+msgid "display_name_r_Divine Passage Portal Melek"
+msgstr "Divine Passage to Melek"
+
+msgid "display_name_r_Divine Passage Portal Valdazeer"
+msgstr "Divine Passage to Valdazeer"
+
+msgid "display_name_r_Divine Passage Portal Ymir"
+msgstr "Divine Passage to Ymir"
+
+msgid "display_name_r_Divine Passage Stone of Ashaka"
+msgstr "Divine Passage Stone of Ashaka"
+
+msgid "display_name_r_Divine Passage Stone of Ashaka (Agon)"
+msgstr "Divine Passage Stone of Ashaka (Agon)"
+
+msgid "display_name_r_Divine Passage Stone of Ashaka (Cairn)"
+msgstr "Divine Passage Stone of Ashaka (Cairn)"
+
+msgid "display_name_r_Divine Passage Stone of Ashaka (Niflheim)"
+msgstr "Divine Passage Stone of Ashaka (Niflheim)"
+
+msgid "display_name_r_Divine Passage Stone of Ashaka (Rubaiyat)"
+msgstr "Divine Passage Stone of Ashaka (Rubaiyat)"
+
+msgid "display_name_r_Divine Passage Stone of Ashaka (Yssam)"
+msgstr "Divine Passage Stone of Ashaka (Yssam)"
+
+msgid "display_name_r_Divine Passage Stone of Auros"
+msgstr "Divine Passage Stone of Auros"
+
+msgid "display_name_r_Divine Passage Stone of Auros (Agon)"
+msgstr "Divine Passage Stone of Auros (Agon)"
+
+msgid "display_name_r_Divine Passage Stone of Auros (Cairn)"
+msgstr "Divine Passage Stone of Auros (Cairn)"
+
+msgid "display_name_r_Divine Passage Stone of Auros (Niflheim)"
+msgstr "Divine Passage Stone of Auros (Niflheim)"
+
+msgid "display_name_r_Divine Passage Stone of Auros (Rubaiyat)"
+msgstr "Divine Passage Stone of Auros (Rubaiyat)"
+
+msgid "display_name_r_Divine Passage Stone of Auros (Yssam)"
+msgstr "Divine Passage Stone of Auros (Yssam)"
+
+msgid "display_name_r_Divine Passage Stone of Lorathai"
+msgstr "Divine Passage Stone of Lorathai"
+
+msgid "display_name_r_Divine Passage Stone of Lorathai (Agon)"
+msgstr "Divine Passage Stone of Lorathai (Agon)"
+
+msgid "display_name_r_Divine Passage Stone of Lorathai (Cairn)"
+msgstr "Divine Passage Stone of Lorathai (Cairn)"
+
+msgid "display_name_r_Divine Passage Stone of Lorathai (Niflheim)"
+msgstr "Divine Passage Stone of Lorathai (Niflheim)"
+
+msgid "display_name_r_Divine Passage Stone of Lorathai (Rubaiyat)"
+msgstr "Divine Passage Stone of Lorathai (Rubaiyat)"
+
+msgid "display_name_r_Divine Passage Stone of Lorathai (Yssam)"
+msgstr "Divine Passage Stone of Lorathai (Yssam)"
+
+msgid "display_name_r_Divine Passage Stone of Malaut"
+msgstr "Divine Passage Stone of Malaut"
+
+msgid "display_name_r_Divine Passage Stone of Malaut (Agon)"
+msgstr "Divine Passage Stone of Malaut (Agon)"
+
+msgid "display_name_r_Divine Passage Stone of Malaut (Cairn)"
+msgstr "Divine Passage Stone of Malaut (Cairn)"
+
+msgid "display_name_r_Divine Passage Stone of Malaut (Niflheim)"
+msgstr "Divine Passage Stone of Malaut (Niflheim)"
+
+msgid "display_name_r_Divine Passage Stone of Malaut (Rubaiyat)"
+msgstr "Divine Passage Stone of Malaut (Rubaiyat)"
+
+msgid "display_name_r_Divine Passage Stone of Malaut (Yssam)"
+msgstr "Divine Passage Stone of Malaut (Yssam)"
+
+msgid "display_name_r_Divine Passage Stone of Melek"
+msgstr "Divine Passage Stone of Melek"
+
+msgid "display_name_r_Divine Passage Stone of Melek (Agon)"
+msgstr "Divine Passage Stone of Melek (Agon)"
+
+msgid "display_name_r_Divine Passage Stone of Melek (Cairn)"
+msgstr "Divine Passage Stone of Melek (Cairn)"
+
+msgid "display_name_r_Divine Passage Stone of Melek (Niflheim)"
+msgstr "Divine Passage Stone of Melek (Niflheim)"
+
+msgid "display_name_r_Divine Passage Stone of Melek (Rubaiyat)"
+msgstr "Divine Passage Stone of Melek (Rubaiyat)"
+
+msgid "display_name_r_Divine Passage Stone of Melek (Yssam)"
+msgstr "Divine Passage Stone of Melek (Yssam)"
+
+msgid "display_name_r_Divine Passage Stone of Valdazeer"
+msgstr "Divine Passage Stone of Valdazeer"
+
+msgid "display_name_r_Divine Passage Stone of Valdazeer (Agon)"
+msgstr "Divine Passage Stone of Valdazeer (Agon)"
+
+msgid "display_name_r_Divine Passage Stone of Valdazeer (Cairn)"
+msgstr "Divine Passage Stone of Valdazeer (Cairn)"
+
+msgid "display_name_r_Divine Passage Stone of Valdazeer (Niflheim)"
+msgstr "Divine Passage Stone of Valdazeer (Niflheim)"
+
+msgid "display_name_r_Divine Passage Stone of Valdazeer (Rubaiyat)"
+msgstr "Divine Passage Stone of Valdazeer (Rubaiyat)"
+
+msgid "display_name_r_Divine Passage Stone of Valdazeer (Yssam)"
+msgstr "Divine Passage Stone of Valdazeer (Yssam)"
+
+msgid "display_name_r_Divine Passage Stone of Ymir"
+msgstr "Divine Passage Stone of Ymir"
+
+msgid "display_name_r_Divine Passage Stone of Ymir (Agon)"
+msgstr "Divine Passage Stone of Ymir (Agon)"
+
+msgid "display_name_r_Divine Passage Stone of Ymir (Cairn)"
+msgstr "Divine Passage Stone of Ymir (Cairn)"
+
+msgid "display_name_r_Divine Passage Stone of Ymir (Niflheim)"
+msgstr "Divine Passage Stone of Ymir (Niflheim)"
+
+msgid "display_name_r_Divine Passage Stone of Ymir (Rubaiyat)"
+msgstr "Divine Passage Stone of Ymir (Rubaiyat)"
+
+msgid "display_name_r_Divine Passage Stone of Ymir (Yssam)"
+msgstr "Divine Passage Stone of Ymir (Yssam)"
 
 msgid "display_name_r_Doomaxe"
 msgstr "Doomaxe"
@@ -8995,11 +9151,23 @@ msgstr "Heartwood Shrine"
 msgid "display_name_r_Lorathai Basic Cache"
 msgstr "Forager's Basket"
 
+msgid "display_name_r_Lorathai Divine Blessing Gem"
+msgstr "Divine Blessing Gem of Lorathai"
+
+msgid "display_name_r_Lorathai Divine Cache"
+msgstr "Divine Cache of Lorathai"
+
 msgid "display_name_r_Lorathai Large Cache"
 msgstr "Hero's Bounty"
 
+msgid "display_name_r_Lorathai Mastery Gem"
+msgstr "Mastery Gem of Lorathai"
+
 msgid "display_name_r_Lorathai Medium Cache"
 msgstr "Huntsman's Basket"
+
+msgid "display_name_r_Lorathai Signature Gem"
+msgstr "Signature Gem of Lorathai"
 
 msgid "display_name_r_Lorathain"
 msgstr "Fire Dragon"
@@ -9461,11 +9629,23 @@ msgstr "Malaut Beguiler"
 msgid "display_name_r_Malaut Cultists"
 msgstr "Malaut Cultists"
 
+msgid "display_name_r_Malaut Divine Blessing Gem"
+msgstr "Divine Blessing Gem of Malaut"
+
+msgid "display_name_r_Malaut Divine Cache"
+msgstr "Divine Cache of Malaut"
+
 msgid "display_name_r_Malaut Large Cache"
 msgstr "Large Twilight Cache"
 
+msgid "display_name_r_Malaut Mastery Gem"
+msgstr "Mastery Gem of Malaut"
+
 msgid "display_name_r_Malaut Medium Cache"
 msgstr "Medium Twilight Cache"
+
+msgid "display_name_r_Malaut Signature Gem"
+msgstr "Signature Gem of Malaut"
 
 msgid "display_name_r_Mandrake"
 msgstr "Mandrake"
@@ -9862,11 +10042,23 @@ msgstr "Throne of the God-King"
 msgid "display_name_r_Melek Basic Cache"
 msgstr "Spy's Purse"
 
+msgid "display_name_r_Melek Divine Blessing Gem"
+msgstr "Divine Blessing Gem of Melek"
+
+msgid "display_name_r_Melek Divine Cache"
+msgstr "Divine Cache of Melek"
+
 msgid "display_name_r_Melek Large Cache"
 msgstr "God-King's Tribute"
 
+msgid "display_name_r_Melek Mastery Gem"
+msgstr "Mastery Gem of Melek"
+
 msgid "display_name_r_Melek Medium Cache"
 msgstr "Courtier's Purse"
+
+msgid "display_name_r_Melek Signature Gem"
+msgstr "Signature Gem of Melek"
 
 msgid "display_name_r_Melek Veil Polearm"
 msgstr "Sithra Ahra"
@@ -12621,6 +12813,93 @@ msgstr "Green Sack"
 
 msgid "display_name_r_Sack Red"
 msgstr "Red Sack"
+
+msgid "display_name_r_Sacred Incense"
+msgstr "Sacred Incense"
+
+msgid "display_name_r_Sacred Offering of Ashaka"
+msgstr "Sacred Offering of Ashaka"
+
+msgid "display_name_r_Sacred Offering of Ashaka (Tier II)"
+msgstr "Sacred Offering of Ashaka"
+
+msgid "display_name_r_Sacred Offering of Ashaka (Tier III)"
+msgstr "Sacred Offering of Ashaka"
+
+msgid "display_name_r_Sacred Offering of Ashaka (Tier IV)"
+msgstr "Sacred Offering of Ashaka"
+
+msgid "display_name_r_Sacred Offering of Auros"
+msgstr "Sacred Offering of Auros"
+
+msgid "display_name_r_Sacred Offering of Auros (Tier II)"
+msgstr "Sacred Offering of Auros"
+
+msgid "display_name_r_Sacred Offering of Auros (Tier III)"
+msgstr "Sacred Offering of Auros"
+
+msgid "display_name_r_Sacred Offering of Auros (Tier IV)"
+msgstr "Sacred Offering of Auros"
+
+msgid "display_name_r_Sacred Offering of Lorathai"
+msgstr "Sacred Offering of Lorathai"
+
+msgid "display_name_r_Sacred Offering of Lorathai (Tier II)"
+msgstr "Sacred Offering of Lorathai"
+
+msgid "display_name_r_Sacred Offering of Lorathai (Tier III)"
+msgstr "Sacred Offering of Lorathai"
+
+msgid "display_name_r_Sacred Offering of Lorathai (Tier IV)"
+msgstr "Sacred Offering of Lorathai"
+
+msgid "display_name_r_Sacred Offering of Malaut"
+msgstr "Sacred Offering of Malaut"
+
+msgid "display_name_r_Sacred Offering of Malaut (Tier II)"
+msgstr "Sacred Offering of Malaut"
+
+msgid "display_name_r_Sacred Offering of Malaut (Tier III)"
+msgstr "Sacred Offering of Malaut"
+
+msgid "display_name_r_Sacred Offering of Malaut (Tier IV)"
+msgstr "Sacred Offering of Malaut"
+
+msgid "display_name_r_Sacred Offering of Melek"
+msgstr "Sacred Offering of Melek"
+
+msgid "display_name_r_Sacred Offering of Melek (Tier II)"
+msgstr "Sacred Offering of Melek"
+
+msgid "display_name_r_Sacred Offering of Melek (Tier III)"
+msgstr "Sacred Offering of Melek"
+
+msgid "display_name_r_Sacred Offering of Melek (Tier IV)"
+msgstr "Sacred Offering of Melek"
+
+msgid "display_name_r_Sacred Offering of Valdazeer"
+msgstr "Sacred Offering of Valdazeer"
+
+msgid "display_name_r_Sacred Offering of Valdazeer (Tier II)"
+msgstr "Sacred Offering of Valdazeer"
+
+msgid "display_name_r_Sacred Offering of Valdazeer (Tier III)"
+msgstr "Sacred Offering of Valdazeer"
+
+msgid "display_name_r_Sacred Offering of Valdazeer (Tier IV)"
+msgstr "Sacred Offering of Valdazeer"
+
+msgid "display_name_r_Sacred Offering of Ymir"
+msgstr "Sacred Offering of Ymir"
+
+msgid "display_name_r_Sacred Offering of Ymir (Tier II)"
+msgstr "Sacred Offering of Ymir"
+
+msgid "display_name_r_Sacred Offering of Ymir (Tier III)"
+msgstr "Sacred Offering of Ymir"
+
+msgid "display_name_r_Sacred Offering of Ymir (Tier IV)"
+msgstr "Sacred Offering of Ymir"
 
 msgid "display_name_r_Sadayel Blade"
 msgstr "Sadayel Blade"
@@ -15520,11 +15799,23 @@ msgstr "Ossuary Lectern"
 msgid "display_name_r_Valdazeer Basic Cache"
 msgstr "Gravedigger's Box"
 
+msgid "display_name_r_Valdazeer Divine Blessing Gem"
+msgstr "Divine Blessing Gem of Valdazeer"
+
+msgid "display_name_r_Valdazeer Divine Cache"
+msgstr "Divine Cache of Valdazeer"
+
 msgid "display_name_r_Valdazeer Large Cache"
 msgstr "Keeper's Reliquary"
 
+msgid "display_name_r_Valdazeer Mastery Gem"
+msgstr "Mastery Gem of Valdazeer"
+
 msgid "display_name_r_Valdazeer Medium Cache"
 msgstr "Scholar's Box"
+
+msgid "display_name_r_Valdazeer Signature Gem"
+msgstr "Signature Gem of Valdazeer"
 
 msgid "display_name_r_Vampiric Shadowcrest"
 msgstr "Stalker Shadowcrest"
@@ -16049,6 +16340,12 @@ msgstr "Bellows"
 msgid "display_name_r_Ymir Charge Bench"
 msgstr "Charge Bench"
 
+msgid "display_name_r_Ymir Divine Blessing Gem"
+msgstr "Divine Blessing Gem of Ymir"
+
+msgid "display_name_r_Ymir Divine Cache"
+msgstr "Divine Cache of Ymir"
+
 msgid "display_name_r_Ymir Forge Hammer"
 msgstr "Skaparhammer"
 
@@ -16091,6 +16388,9 @@ msgstr "Kindling Pile"
 msgid "display_name_r_Ymir Large Cache"
 msgstr "Mastersmith's Strongbox"
 
+msgid "display_name_r_Ymir Mastery Gem"
+msgstr "Mastery Gem of Ymir"
+
 msgid "display_name_r_Ymir Medium Cache"
 msgstr "Smith's Strongbox"
 
@@ -16102,6 +16402,9 @@ msgstr "Role Post"
 
 msgid "display_name_r_Ymir Rune Table"
 msgstr "Rune Table"
+
+msgid "display_name_r_Ymir Signature Gem"
+msgstr "Signature Gem of Ymir"
 
 msgid "display_name_r_Ymir Stockpile"
 msgstr "Kindling Stockpile"
@@ -17547,7 +17850,7 @@ msgid "display_name_r_cradle villager"
 msgstr "Villager"
 
 msgid "display_name_r_crafters union special order"
-msgstr "Crafters' Union Special Order"
+msgstr "Special Order"
 
 msgid "display_name_r_cronus"
 msgstr "Cronus"

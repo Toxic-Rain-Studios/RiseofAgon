@@ -107,6 +107,9 @@ msgstr "Defense"
 msgid "Demolition Bonus"
 msgstr "Demolition Bonus"
 
+msgid "Divine Blessing Armor"
+msgstr "armour"
+
 #. Attribute label inserted into combat boost/damage/drain/heal notifications.
 #. The key is the registered SFAttributeTypes name; preserve it exactly.
 #. Translate the label, informed by listed effect names.
@@ -931,6 +934,12 @@ msgstr "Serving %1 as %2 - Devotion %3 - %4: %5"
 msgid "altar_header_none"
 msgstr ""
 "You serve no god. Devote yourself at an altar to gain Devotion and rank."
+
+msgid "altar_purchase_bundle"
+msgstr "%1 - %2 to %3 per purchase"
+
+msgid "altar_purchase_single"
+msgstr "%1 - one per purchase"
 
 msgid "application_window_title"
 msgstr "Rise of Agon"
@@ -4194,6 +4203,16 @@ msgstr "Public"
 msgid "clan_hq_identity"
 msgstr "Clan Identity"
 
+msgid "clan_hq_invocation_line"
+msgstr "%1 - %2 min"
+
+msgid "clan_hq_invocation_tip_body"
+msgstr ""
+"%1 empowers clan members devoted to %2 anywhere in %3. %4 minutes remain."
+
+msgid "clan_hq_invocation_tip_title"
+msgstr "Divine Invocation: %1"
+
 msgid "clan_hq_lawful"
 msgstr "Lawful"
 
@@ -4208,6 +4227,9 @@ msgstr "Manage Clan"
 
 msgid "clan_hq_no_motto"
 msgstr "No motto set"
+
+msgid "clan_hq_no_patron"
+msgstr "No patron declared."
 
 msgid "clan_hq_overview"
 msgstr "Clan Overview"
@@ -4232,6 +4254,9 @@ msgstr "Open"
 
 msgid "clan_hq_recruitment"
 msgstr "Recruitment"
+
+msgid "clan_hq_religious_allegiance"
+msgstr "Religious Allegiance"
 
 msgid "clan_hq_schedule"
 msgstr "Activity Schedule"
@@ -4311,6 +4336,59 @@ msgstr "Motto saved."
 msgid "clan_manage_no_response"
 msgstr "No answer from the server. Try again."
 
+msgid "clan_manage_patron"
+msgstr "Religious Allegiance"
+
+msgid "clan_manage_patron_available"
+msgstr "Allegiance change available"
+
+msgid "clan_manage_patron_change"
+msgstr "Change Allegiance"
+
+msgid "clan_manage_patron_confirm"
+msgstr "Declare allegiance to %1?"
+
+msgid "clan_manage_patron_confirm_body"
+msgstr ""
+"Clan members keep their personal devotion. Sacred Incense will invoke %1's "
+"blessing. The clan's allegiance cannot change again for 7 days."
+
+msgid "clan_manage_patron_confirm_neutral"
+msgstr "Renounce the clan's patron?"
+
+msgid "clan_manage_patron_confirm_neutral_body"
+msgstr ""
+"The clan will honour no god and cannot burn Sacred Incense. The clan's "
+"allegiance cannot change again for 7 days."
+
+msgid "clan_manage_patron_declare"
+msgstr "Declare Allegiance"
+
+msgid "clan_manage_patron_hint"
+msgstr ""
+"Clan allegiance does not change individual devotion. Sacred Incense empowers "
+"clan members who follow the clan's patron god."
+
+msgid "clan_manage_patron_invocation"
+msgstr "Allegiance cannot change during an active invocation."
+
+msgid "clan_manage_patron_neutral_desc"
+msgstr ""
+"The clan honours no god. Declare a patron to unlock Sacred Incense "
+"invocations."
+
+msgid "clan_manage_patron_rank"
+msgstr "Only the Supreme General can change the clan's allegiance."
+
+msgid "clan_manage_patron_scaling"
+msgstr "Blessing strength scales with personal devotion."
+
+msgid "clan_manage_patron_set"
+msgstr "Set patron"
+
+msgid "clan_manage_patron_wait"
+msgstr "Allegiance change available in %1d %2h"
+
 msgid "clan_manage_recruitment"
 msgstr "Recruitment"
 
@@ -4337,6 +4415,18 @@ msgstr "All"
 
 msgid "clan_news_filters_none"
 msgstr "None"
+
+msgid "clan_overview_incense_wait"
+msgstr "Next incense in %1 h %2 min"
+
+msgid "clan_overview_invocation"
+msgstr "Invocation: %1 over %2, %3 min left"
+
+msgid "clan_overview_patron"
+msgstr "Patron: %1"
+
+msgid "clan_patron_neutral"
+msgstr "No patron"
 
 msgid "clan_political_relationship_standing_description_eight"
 msgstr "Can use all crafting stations and merchants."
@@ -8093,6 +8183,39 @@ msgstr ""
 msgid "devil_bargain_combine_drop"
 msgstr "Drop the bag holding the bargains"
 
+msgid "devotion_activity_active_events"
+msgstr "Active Divine Events"
+
+msgid "devotion_activity_manifestation"
+msgstr "%1's Manifestation"
+
+msgid "devotion_activity_manifestation_line"
+msgstr "%1 / %2 favor left - ends in %3"
+
+msgid "devotion_activity_manifestation_spent"
+msgstr "Favor spent - ends in %1"
+
+msgid "devotion_activity_manifestation_spent_note"
+msgstr "Still grants blessings, devotion, Divine Essence and rare rewards."
+
+msgid "devotion_activity_manifestations"
+msgstr "Active Manifestations"
+
+msgid "devotion_activity_starts"
+msgstr "%1 in %2"
+
+msgid "devotion_activity_starts_at"
+msgstr "%1 at %3 in %2"
+
+msgid "devotion_activity_underway"
+msgstr "Underway"
+
+msgid "devotion_activity_underway_at"
+msgstr "Underway at %1"
+
+msgid "devotion_activity_upcoming_events"
+msgstr "Upcoming Divine Events"
+
 msgid "devotion_already_serve"
 msgstr "You already serve %1."
 
@@ -8104,6 +8227,178 @@ msgstr "Devotion %1 - highest rank"
 
 msgid "devotion_bar_next"
 msgstr "Devotion %1 / %2 - next rank: %3"
+
+msgid "devotion_benefit_blessing"
+msgstr "Blessing Strength"
+
+msgid "devotion_benefit_devotion"
+msgstr "Devotion Gain"
+
+msgid "devotion_benefit_drops"
+msgstr "Rare Reward Chance from Manifestations"
+
+msgid "devotion_benefit_favor"
+msgstr "Favor Gained from Manifestations"
+
+msgid "devotion_benefit_gold"
+msgstr "%1 gold"
+
+msgid "devotion_benefit_none"
+msgstr "-"
+
+msgid "devotion_benefit_times"
+msgstr "x%1"
+
+msgid "devotion_benefit_tithe"
+msgstr "Tithing Cost"
+
+msgid "devotion_bless_compact"
+msgstr "%1: %2 (max %3)"
+
+msgid "devotion_bless_compact_gem"
+msgstr "%1: %2"
+
+msgid "devotion_bless_compact_inactive"
+msgstr "%1: %2 once followed (max %3)"
+
+msgid "devotion_bless_current"
+msgstr "Current (Devotion Rank %1): %2"
+
+msgid "devotion_bless_gem_anywhere"
+msgstr "Active anywhere while enchanted equipment is worn."
+
+msgid "devotion_bless_gem_effect"
+msgstr ""
+"Divine Blessing Enchantment: %1. Active anywhere while the enchanted "
+"equipment is worn."
+
+msgid "devotion_bless_gem_head"
+msgstr "Divine Blessing Enchantment"
+
+msgid "devotion_bless_gem_rules"
+msgstr ""
+"The enchantment stacks with the Divine Blessing. Only one Divine Blessing "
+"Enchantment can be active at a time."
+
+msgid "devotion_bless_if_followed"
+msgstr "At Devotion Rank %1, once followed: %2"
+
+msgid "devotion_bless_label_ashaka"
+msgstr "Damage to foes at or below %1 health"
+
+msgid "devotion_bless_label_auros"
+msgstr "Transfer spell restoration"
+
+msgid "devotion_bless_label_lorathai"
+msgstr "Stamina costs"
+
+msgid "devotion_bless_label_malaut"
+msgstr "Back-hit healing"
+
+msgid "devotion_bless_label_melek"
+msgstr "Elemental protections"
+
+msgid "devotion_bless_label_valdazeer"
+msgstr "Damage at or below %1 health"
+
+msgid "devotion_bless_label_ymir"
+msgstr "Physical protections"
+
+msgid "devotion_bless_max"
+msgstr "Maximum (Devotion Rank %1): %2"
+
+msgid "devotion_bless_restriction"
+msgstr ""
+"Not a permanent passive. Only active within %1 manifestations or your clan's "
+"Sacred Incense areas dedicated to %2."
+
+msgid "devotion_blessing_effect_ashaka"
+msgstr "+%1 damage to foes at or below %2 health"
+
+msgid "devotion_blessing_effect_auros"
+msgstr "your transfer spells restore %1 more"
+
+msgid "devotion_blessing_effect_lorathai"
+msgstr "your stamina costs are %1 lower"
+
+msgid "devotion_blessing_effect_malaut"
+msgstr "hits on an enemy's back heal you for %1 of the damage"
+
+msgid "devotion_blessing_effect_melek"
+msgstr "+%1 to each elemental protection"
+
+msgid "devotion_blessing_effect_valdazeer"
+msgstr "+%1 damage while your health is at or below %2"
+
+msgid "devotion_blessing_effect_ymir"
+msgstr "+%1 to each physical protection"
+
+msgid "devotion_cabinet_blessing_active"
+msgstr "Active in %1 manifestations and where your clan burns Sacred Incense."
+
+msgid "devotion_cabinet_blessing_current"
+msgstr "Current effect: %1."
+
+msgid "devotion_cabinet_blessing_gem"
+msgstr "Divine Blessing Gem: %1 while worn, anywhere."
+
+msgid "devotion_cabinet_blessing_max"
+msgstr "Maximum effect (Rank V): %1."
+
+msgid "devotion_cabinet_blessing_name"
+msgstr "%1 - your blessing (%2)"
+
+msgid "devotion_cabinet_blessing_title"
+msgstr "%1 - Divine Blessing"
+
+msgid "devotion_cabinet_count"
+msgstr "%1 / %2"
+
+msgid "devotion_cabinet_earning"
+msgstr ""
+"Earn devotion from every monster you kill, anywhere (the tougher, the more), "
+"from pilgrimages to %1 shrines and from relics you lay down at them."
+
+msgid "devotion_cabinet_inactive"
+msgstr "Not followed - rank benefits inactive"
+
+msgid "devotion_cabinet_max"
+msgstr "The highest rank: %1's blessing is yours in full."
+
+msgid "devotion_cabinet_never"
+msgstr "Never followed - rank benefits inactive"
+
+msgid "devotion_cabinet_none"
+msgstr ""
+"You follow no god. Devote yourself at any god's altar to earn devotion and "
+"that god's blessing."
+
+msgid "devotion_cabinet_remaining"
+msgstr "%1 more devotion until %2."
+
+msgid "devotion_cabinet_table_effective"
+msgstr "Effective"
+
+msgid "devotion_cabinet_table_head"
+msgstr "Benefit"
+
+msgid "devotion_cabinet_table_if_followed"
+msgstr "If followed"
+
+msgid "devotion_cabinet_table_next"
+msgstr "Rank %1"
+
+msgid "devotion_cabinet_table_now"
+msgstr "Rank %1"
+
+msgid "devotion_cabinet_table_relics"
+msgstr "Relics"
+
+msgid "devotion_cabinet_title"
+msgstr "Your devotion to %1"
+
+msgid "devotion_cabinet_title_other"
+msgstr "Devotion with %1"
 
 msgid "devotion_coming_soon"
 msgstr "Coming soon"
@@ -8135,8 +8430,16 @@ msgstr "Devote yourself to %1?"
 msgid "devotion_cooldown_line"
 msgstr "You can change gods again in %1."
 
+msgid "devotion_cosmetic_already_held"
+msgstr ""
+"You already have this scroll waiting - redeem the one in your backpack or "
+"bank, or wait for its delivery."
+
+msgid "devotion_count_with_frozen"
+msgstr "%1 - your frozen devotion: %2"
+
 msgid "devotion_counting_faithful"
-msgstr "%1 is counting his faithful..."
+msgstr "Counting %1's faithful..."
 
 msgid "devotion_devote_button"
 msgstr "Devote"
@@ -8195,14 +8498,24 @@ msgstr ""
 msgid "devotion_favor_left"
 msgstr "%1 %2 left."
 
-msgid "devotion_god_says"
-msgstr "%1: \"%2\""
+msgid "devotion_header_follow"
+msgstr "You follow %1 - %2"
+
+msgid "devotion_header_follow_none"
+msgstr "You follow no god"
 
 msgid "devotion_inactive_line"
 msgstr "Your devotion: %1 (inactive)"
 
 msgid "devotion_kill_line"
 msgstr "+%1 Devotion - %2 (%3 / %4)"
+
+msgid "devotion_kill_line_essence"
+msgstr "%1 gains %2 Divine Essence. You gain %3 Devotion - %4 (%5 / %6)"
+
+msgid "devotion_kill_line_essence_highest"
+msgstr ""
+"%1 gains %2 Divine Essence. You gain %3 Devotion - %4 (%5, highest rank)"
 
 msgid "devotion_kill_line_highest"
 msgstr "+%1 Devotion - %2 (%3, highest rank)"
@@ -8219,6 +8532,9 @@ msgstr "As %1 Devotee"
 msgid "devotion_overview_dogma"
 msgstr "Dogma"
 
+msgid "devotion_overview_event"
+msgstr "Divine Event: %1"
+
 msgid "devotion_overview_event_of"
 msgstr "%1 Event: %2"
 
@@ -8227,6 +8543,12 @@ msgstr "Pilgrimage"
 
 msgid "devotion_overview_relics"
 msgstr "Relics"
+
+msgid "devotion_overview_rewards"
+msgstr "Divine Rewards"
+
+msgid "devotion_overview_rewards_where"
+msgstr "Available through %1 Divine Caches, purchased with %2."
 
 msgid "devotion_overview_rivals"
 msgstr "Rivals"
@@ -8239,6 +8561,12 @@ msgstr "The god's Bar"
 
 msgid "devotion_panel_currency"
 msgstr "%1: %2"
+
+msgid "devotion_panel_favor_balance"
+msgstr "Your %1: %2"
+
+msgid "devotion_panel_favor_spend"
+msgstr "Exchange %1 for divine rewards at %2 altars."
 
 msgid "devotion_purchase_done"
 msgstr "[%1] %2 grants you an offering. %3 %4 left."
@@ -8284,6 +8612,9 @@ msgstr "Dawnwarden"
 
 msgid "devotion_rank_auros_5"
 msgstr "Lightseeker"
+
+msgid "devotion_rank_line"
+msgstr "%1, Rank %2"
 
 msgid "devotion_rank_lorathai_1"
 msgstr "Master Huntsman"
@@ -8369,6 +8700,12 @@ msgstr "Annalist"
 msgid "devotion_rank_ymir_5"
 msgstr "Pathwalker"
 
+msgid "devotion_rankings_empty"
+msgstr "No one has a place on this board for this period yet."
+
+msgid "devotion_rankings_empty_search"
+msgstr "No one by that name is on this board for this period."
+
 msgid "devotion_refusal_finish_pilgrimage"
 msgstr "Finish your pilgrimage first."
 
@@ -8414,6 +8751,105 @@ msgstr "%1d %2h"
 msgid "devotion_time_hours_minutes"
 msgstr "%1h %2m"
 
+msgid "devotion_tip_benefit_blessing"
+msgstr ""
+"Your share of %1 blessing at this rank. Relics do not change it.\n"
+"A worn Divine Blessing Gem of your god adds %2 of the blessing's maximum, "
+"anywhere."
+
+msgid "devotion_tip_benefit_devotion"
+msgstr ""
+"Your rank does not change devotion gain.\n"
+"Relics: %1.\n"
+"%2 Pilgrimages and relic captures pay fixed devotion, without the relic "
+"bonus."
+
+msgid "devotion_tip_benefit_drops"
+msgstr ""
+"Rare Reward Chance from kills in %1 manifestations, relative to each item's "
+"own chance.\n"
+"Rank %2: %3. Relics (%5 held): %4.\n"
+"Effective: %6. Each item's chance stays under its own ceiling.\n"
+"Dominated regions do not change it. In another god's manifestation: %7, "
+"without rank or relics."
+
+msgid "devotion_tip_benefit_favor"
+msgstr ""
+"Favor for your killing blows in %1 manifestations, taken from its shared "
+"pool.\n"
+"Rank %2: %3 of the kill's favor.\n"
+"Relics: %4.\n"
+"Effective: %3 x relics = %5.\n"
+"In another god's manifestation every rank earns %6, still x relics."
+
+msgid "devotion_tip_benefit_tithe"
+msgstr "Gold per favor when you tithe at %1 altar. Relics do not change it."
+
+msgid "devotion_tip_blessing"
+msgstr ""
+"%1, %2 Divine Blessing.\n"
+"For %2 followers inside %2 manifestations and where their clan burns Sacred "
+"Incense to the god.\n"
+"Strength by devotion rank: %3 at Rank I to %4 at Rank V. At Rank V: %6.\n"
+"A worn Divine Blessing Gem gives %5 of it anywhere (%7), added to the rank's "
+"share. Only one Divine Blessing enchantment may be active at a time."
+
+msgid "devotion_tip_cabinet_bar"
+msgstr "Devotion with %1 raises your rank, from I to V. It never decays."
+
+msgid "devotion_tip_cabinet_collapse"
+msgstr "Hide the details."
+
+msgid "devotion_tip_cabinet_expand"
+msgstr "Show your benefits and your blessing."
+
+msgid "devotion_tip_card_map"
+msgstr "Click to select %1 and show the place on the world map."
+
+msgid "devotion_tip_card_select"
+msgstr "Click to select %1."
+
+msgid "devotion_tip_event_ring"
+msgstr "The turning ring: %1 is called or underway."
+
+msgid "devotion_tip_favor"
+msgstr ""
+"%1 is your favor with %2, kept apart from your favor with every other god. "
+"Favor with any god can be spent at that god's altars whichever god you "
+"follow - spending it never changes your faith."
+
+msgid "devotion_tip_follow"
+msgstr ""
+"Your devotion rank with %1 grows as you earn devotion. It never decays; if "
+"you change gods it is frozen and returns when you come back."
+
+msgid "devotion_tip_follow_none"
+msgstr ""
+"Devote yourself at any god's altar to earn devotion, favor and that god's "
+"blessing."
+
+msgid "devotion_tip_halo"
+msgstr "The halo marks %1, the god you follow."
+
+msgid "devotion_tip_manifestation"
+msgstr ""
+"%1's manifestation holds a pool of favor shared by everyone fighting in it, "
+"first come, first served. %1's followers earn the most from it; another "
+"god's manifestation pays its visitors less, and a player who follows no god "
+"earns no favor. %2 followers are blessed inside it."
+
+msgid "devotion_tip_relic_breakdown"
+msgstr "%1 relics x %2 + %3 dominated regions x %4 = %5"
+
+msgid "devotion_tip_tab_locked"
+msgstr ""
+"You are at %1 shrine: the window stays on its relics until you step away or "
+"close it."
+
+msgid "devotion_tip_tab_pilgrimage_other"
+msgstr ""
+"Pilgrimages go to the shrines of the god you follow. Select %1 to plan one."
+
 msgid "devotion_title"
 msgstr "Devotion"
 
@@ -8424,13 +8860,22 @@ msgid "devotion_twilight_aura_owned"
 msgstr "You already own the Twilight Aura."
 
 msgid "devotion_window_events"
-msgstr "Events"
+msgstr "Divine Activity"
 
 msgid "devotion_window_gods"
 msgstr "Gods"
 
+msgid "devotion_window_manifestation_line"
+msgstr "%1 / %2 favor left - ends in %3 min"
+
+msgid "devotion_window_manifestation_spent"
+msgstr "Its favor is spent - ends in %1 min"
+
+msgid "devotion_window_manifestation_title"
+msgstr "%1's Manifestation at %2"
+
 msgid "devotion_window_no_events"
-msgstr "No god event is called right now."
+msgstr "No divine event or manifestation right now."
 
 msgid "devotion_your_kills"
 msgstr "Your kills %1."
@@ -8462,6 +8907,9 @@ msgstr "%1 km"
 msgid "distance_meters"
 msgstr "%1 m"
 
+msgid "divine_blessing_gem_one_active"
+msgstr "Only one Divine Blessing enchantment may be active at a time."
+
 #. Divine cache: another god's cache is still being revealed (one at a time, owner 2026-11-21).
 msgid "divine_cache_busy"
 msgstr "Your last cache is still being revealed."
@@ -8470,12 +8918,84 @@ msgstr "Your last cache is still being revealed."
 msgid "divine_cache_pull_epic"
 msgstr "%1 drew %2 from %3!"
 
+#. Since the tiers became Mythic and Godly (2026-12-04) the line is keyed by the tier name; only Godly is announced.
+msgid "divine_cache_pull_godly"
+msgstr "The gods favour %1: %2 from %3!"
+
 msgid "divine_cache_pull_legendary"
 msgstr "The gods favour %1: %2 from %3!"
+
+msgid "divine_cache_pull_mythic"
+msgstr "%1 drew %2 from %3!"
 
 #. Divine cache: the pack could not take the items, so they went to the bank.
 msgid "divine_cache_to_bank"
 msgstr "Your pack was full: the gods' gifts were sent to your bank."
+
+msgid "divine_champion_favor_line"
+msgstr "Divine Champion slain: +%1 %2 Favor"
+
+msgid "divine_influence_bar"
+msgstr "Divine Essence: %1"
+
+msgid "divine_influence_champion"
+msgstr ""
+"Divine Champion Encounter: up to %1 favor per contributor, %2 at most in "
+"all, shared equally. Religious affiliation required; separate from the "
+"shared favor."
+
+msgid "divine_influence_depleted"
+msgstr ""
+"Personal favor exhausted. Divine influence remains active; global event "
+"progression remains available."
+
+msgid "divine_influence_drops"
+msgstr "Divine item chance: %1"
+
+msgid "divine_influence_effect"
+msgstr "Blessing: %1 (%2 strength)"
+
+msgid "divine_influence_effect_none"
+msgstr "Blessing: none yet"
+
+msgid "divine_influence_ends"
+msgstr "Remaining duration: %1"
+
+msgid "divine_influence_ends_soon"
+msgstr "Remaining duration: less than a minute"
+
+msgid "divine_influence_favor"
+msgstr "Personal favor earnings: %1"
+
+msgid "divine_influence_favor_exhausted_line"
+msgstr ""
+"%1's manifestation has no favor left: its blessing and event progress go on "
+"until it ends."
+
+msgid "divine_influence_favor_line"
+msgstr "+%1 %2 Favor (%3 held) - %4 left in this manifestation"
+
+msgid "divine_influence_favor_none"
+msgstr ""
+"Personal favor unavailable. Devote yourself to a god to earn personal favor."
+
+msgid "divine_influence_no_blessing"
+msgstr "No active blessing"
+
+msgid "divine_influence_pool"
+msgstr "Available favor: %1 / %2"
+
+msgid "divine_influence_title"
+msgstr "%1's Influence"
+
+msgid "divine_influence_you_blessed"
+msgstr "Devotion Rank %1"
+
+msgid "divine_influence_you_cursed"
+msgstr "Rival divine influence"
+
+msgid "divine_influence_you_unaffiliated"
+msgstr "No religious affiliation"
 
 msgid "divine_malaut_blessing"
 msgstr "Vampiric Treachery: damage to an enemy's back heals you."
@@ -8488,6 +9008,18 @@ msgstr "Withering Vitality: healing you receive is reduced."
 
 msgid "divine_malaut_curse_leaves"
 msgstr "Malaut's curse leaves you."
+
+msgid "divine_passage_busy"
+msgstr "A Divine Passage is already opening. Wait a moment."
+
+msgid "divine_passage_cooldown"
+msgstr "The gods will not carry you again so soon: %1 more minutes."
+
+msgid "divine_passage_failed"
+msgstr "The Divine Passage did not open. Your stone is unharmed."
+
+msgid "divine_passage_opened"
+msgstr "A Divine Passage opens before you. It lasts one hour."
 
 msgid "divine_reveal_close"
 msgstr "Close"
@@ -8514,8 +9046,14 @@ msgstr "Common"
 msgid "divine_reveal_tier_epic"
 msgstr "Epic"
 
+msgid "divine_reveal_tier_godly"
+msgstr "Godly"
+
 msgid "divine_reveal_tier_legendary"
 msgstr "Legendary"
+
+msgid "divine_reveal_tier_mythic"
+msgstr "Mythic"
 
 msgid "divine_reveal_tier_rare"
 msgstr "Rare"
@@ -8523,8 +9061,162 @@ msgstr "Rare"
 msgid "divine_reveal_tier_uncommon"
 msgstr "Uncommon"
 
+msgid "divine_reward_friendly_line"
+msgstr "%1 acknowledges your devotion. You have received a %2."
+
+msgid "divine_reward_rival_line"
+msgstr "You have seized a fragment of %1's power. You have received a %2."
+
 msgid "do_not_ask_again"
 msgstr "Do not ask me again"
+
+msgid "dtip_above"
+msgstr "Per relic above %1"
+
+msgid "dtip_below"
+msgstr "Per relic below %1"
+
+msgid "dtip_blessing_gem"
+msgstr "A worn Divine Blessing Gem of your god adds %1 of the maximum."
+
+msgid "dtip_current"
+msgstr "Current bonus"
+
+msgid "dtip_desc_blessing"
+msgstr "The Divine Blessing at your Devotion Rank."
+
+msgid "dtip_desc_devotion"
+msgstr "Increases the Devotion you personally earn from PvE kills."
+
+msgid "dtip_desc_drops"
+msgstr ""
+"Increases your chance of receiving rare rewards from your god's "
+"manifestations."
+
+msgid "dtip_desc_essence"
+msgstr ""
+"Increases the collective Essence generated by your god's followers through "
+"PvE kills."
+
+msgid "dtip_desc_favor"
+msgstr ""
+"Increases the Favor you earn from PvE killing blows within your god's "
+"manifestations."
+
+msgid "dtip_desc_regions"
+msgstr ""
+"A region is dominated when %1 shrine there holds all seven of its relics."
+
+msgid "dtip_desc_tithe"
+msgstr "Gold per favor when you tithe at %1 altar."
+
+msgid "dtip_drops_rank"
+msgstr ""
+"Multiplied with your Devotion Rank's chance; each reward keeps its own cap."
+
+msgid "dtip_effective"
+msgstr "Effective"
+
+msgid "dtip_effective_favor"
+msgstr "Effective Favor Gain"
+
+msgid "dtip_enemy"
+msgstr "Enemy relics captured"
+
+msgid "dtip_home"
+msgstr "Home relics secured"
+
+msgid "dtip_max"
+msgstr "Maximum bonus"
+
+msgid "dtip_max_mod"
+msgstr "Maximum modifier"
+
+msgid "dtip_milestone"
+msgstr "%1 relics"
+
+msgid "dtip_milestones"
+msgstr "Relic milestones"
+
+msgid "dtip_min_mod"
+msgstr "Minimum modifier"
+
+msgid "dtip_neutral"
+msgstr "Neutral relic count"
+
+msgid "dtip_next"
+msgstr "Next relic"
+
+msgid "dtip_no_domination_drops"
+msgstr "Regional domination has no effect on rare reward chance."
+
+msgid "dtip_no_domination_essence"
+msgstr "Regional domination has no effect on Divine Essence gain."
+
+msgid "dtip_only_secured"
+msgstr "Only relics secured at shrines contribute to bonuses."
+
+msgid "dtip_other_manifestations"
+msgstr "Other Gods' Manifestations"
+
+msgid "dtip_own_manifestations"
+msgstr "Your God's Manifestations"
+
+msgid "dtip_per_region"
+msgstr "Regional Domination Bonus per region"
+
+msgid "dtip_per_relic"
+msgstr "Relic Bonus per relic"
+
+msgid "dtip_rank"
+msgstr "Rank %1"
+
+msgid "dtip_rank_no_devotion"
+msgstr "Devotion rank has no effect on devotion gain."
+
+msgid "dtip_rank_no_rival"
+msgstr ""
+"Devotion Rank has no effect on Favor gained from other gods' manifestations."
+
+msgid "dtip_regions"
+msgstr "Regions dominated"
+
+msgid "dtip_regions_title"
+msgstr "Regional Domination"
+
+msgid "dtip_relative"
+msgstr "A relative modifier: a %1 chance becomes %2, not %3."
+
+msgid "dtip_relics"
+msgstr "Relic Bonus"
+
+msgid "dtip_relics_title"
+msgstr "%1 Relics"
+
+msgid "dtip_rival_drops"
+msgstr "In another god's manifestation: %1, without rank or relics."
+
+msgid "dtip_rival_favor"
+msgstr "In another god's manifestation: %1 of the kill's favor, with relics."
+
+msgid "dtip_rival_rate"
+msgstr "Base Rate"
+
+msgid "dtip_scope_devotion"
+msgstr ""
+"Pilgrimages and relic deliveries pay fixed Devotion; the Relic Bonus has no "
+"effect on them."
+
+msgid "dtip_scope_favor"
+msgstr ""
+"Applies in your god's manifestations and to the %1 base rate in other gods' "
+"manifestations."
+
+msgid "dtip_total"
+msgstr "Total relics secured"
+
+msgid "dtip_unlock"
+msgstr "Unlocked together by your god's relics; applies to each follower."
 
 msgid "duel_abandon"
 msgstr "Abandon"
@@ -10594,9 +11286,10 @@ msgstr "Gift of Ashaka: Ashaka's War Cry"
 
 msgid "god_ashaka_gift_text"
 msgstr ""
-"A gem found in Ashaka's Medium and Large Caches. Set in a melee weapon, your "
-"power attacks let out her war cry, knocking everyone near you back - never "
-"your clan, your party or your allies. One god's gem to a weapon."
+"A gem found in Ashaka's caches - rarely, most often the Large. Set in a "
+"melee weapon, your power attacks let out her war cry, knocking everyone near "
+"you back - never your clan, your party or your allies. One god's gem to a "
+"weapon."
 
 msgid "god_ashaka_kills"
 msgstr "feed the Flame"
@@ -10617,8 +11310,50 @@ msgstr ""
 "wants her enemies broken before they fall. Death in battle is the highest "
 "honour she offers; mercy has no part in her worship."
 
+msgid "god_ashaka_lore_short"
+msgstr ""
+"War, fire and punishment; lava runs in her veins. Death in battle is the "
+"highest honour she offers."
+
 msgid "god_ashaka_possessive"
 msgstr "Ashaka's"
+
+msgid "god_ashaka_reward_1_text"
+msgstr "Two-handed weapons that deal slashing damage."
+
+msgid "god_ashaka_reward_1_title"
+msgstr "Greataxes"
+
+msgid "god_ashaka_reward_2_text"
+msgstr "Throwable grenades, and black powder used to fire cannons."
+
+msgid "god_ashaka_reward_2_title"
+msgstr "Grenades and Black Powder"
+
+msgid "god_ashaka_reward_3_text"
+msgstr "Cannon and mortar figurines, and modules for artillery construction."
+
+msgid "god_ashaka_reward_3_title"
+msgstr "Cannons and Mortars"
+
+msgid "god_ashaka_reward_4_text"
+msgstr "Ship figurines, and ship and warhulk modules."
+
+msgid "god_ashaka_reward_4_title"
+msgstr "Ships and Naval Materials"
+
+msgid "god_ashaka_reward_5_text"
+msgstr ""
+"Plate, Full Plate and Infernal helmets and breastplates with Bloodcraft "
+"crafting enchantments."
+
+msgid "god_ashaka_reward_5_title"
+msgstr "Bloodcraft Heavy Armor"
+
+msgid "god_ashaka_rewards_gems"
+msgstr ""
+"The rarest caches can hold Ashaka's Divine Blessing Gem and the Ashaka's War "
+"Cry weapon gem."
 
 msgid "god_ashaka_rival_reason"
 msgstr ""
@@ -10629,9 +11364,6 @@ msgstr "Flame"
 
 msgid "god_ashaka_title"
 msgstr "Ashaka, the Fire Dragon"
-
-msgid "god_ashaka_voice"
-msgstr "Kneel, burn, or fight me. Only one of those earns my respect."
 
 msgid "god_auros_altar"
 msgstr "Sunlit Shrine"
@@ -10673,8 +11405,8 @@ msgstr "Gift of Auros: Auros' Radiance"
 
 msgid "god_auros_gift_text"
 msgstr ""
-"A gem found in Auros' Medium and Large Caches. Set in a staff, every heal "
-"you cast with it heals more. One god's gem to a weapon."
+"A gem found in Auros' caches - rarely, most often the Large. Set in a staff, "
+"every heal you cast with it heals more. One god's gem to a weapon."
 
 msgid "god_auros_kills"
 msgstr "bring the Dawn"
@@ -10695,8 +11427,44 @@ msgstr ""
 "wounded, defending the innocent, and standing against the servants of "
 "Valdazeer wherever they rise."
 
+msgid "god_auros_lore_short"
+msgstr ""
+"Bringer of light and life, the oldest patron of humankind. He heals the "
+"wounded, defends the innocent and opposes Valdazeer."
+
 msgid "god_auros_possessive"
 msgstr "Auros'"
+
+msgid "god_auros_reward_1_text"
+msgstr ""
+"Two-handed greatswords and one-handed swords that deal slashing damage."
+
+msgid "god_auros_reward_1_title"
+msgstr "Greatswords and Swords"
+
+msgid "god_auros_reward_2_text"
+msgstr ""
+"Health, stamina and curative potions, including Panacea and Rejuvenation."
+
+msgid "god_auros_reward_2_title"
+msgstr "Potions"
+
+msgid "god_auros_reward_3_text"
+msgstr "Food, and ingredients used in cooking."
+
+msgid "god_auros_reward_3_title"
+msgstr "Food and Cooking Ingredients"
+
+msgid "god_auros_reward_4_text"
+msgstr "Magical gems for Keen, slayer and bane weapon enchantments."
+
+msgid "god_auros_reward_4_title"
+msgstr "Weapon Enchanting Gems"
+
+msgid "god_auros_rewards_gems"
+msgstr ""
+"The rarest caches can hold Auros' Divine Blessing Gem and the Auros' "
+"Radiance staff gem."
 
 msgid "god_auros_rival_reason"
 msgstr ""
@@ -10709,10 +11477,8 @@ msgstr "Light"
 msgid "god_auros_title"
 msgstr "Auros, Bringer of Light and Life"
 
-msgid "god_auros_voice"
-msgstr ""
-"Heal with one hand, defend with the other, and never stop asking why the sun "
-"rises."
+msgid "god_bar_essence_count"
+msgstr "%1 / %2 Divine Essence"
 
 msgid "god_bar_event_on"
 msgstr "%1 is on - come and join"
@@ -10749,6 +11515,29 @@ msgstr "%1 stirs... %2 %3 in about %4 min"
 
 msgid "god_bar_state_warning_malaut"
 msgstr "%1 stirs beneath Agon... %2 %3 in about %4 min"
+
+msgid "god_event_state_cooldown"
+msgstr "%1 is over; the next can be called in %2."
+
+msgid "god_event_state_filling"
+msgstr "%1 Essence until %2 awakens."
+
+msgid "god_event_state_full"
+msgstr "Divine Essence is full: %1 awakens, and an event will occur soon."
+
+msgid "god_event_state_running"
+msgstr "%1 is underway."
+
+msgid "god_event_state_warning"
+msgstr "%1 %2 in %3."
+
+msgid "god_event_tip_contribution"
+msgstr ""
+"Generated by monster kills from all followers of %1, anywhere in Agon.\n"
+"Kills inside %1's own manifestations generate x%3 Divine Essence, and the "
+"more relics %1 holds, the higher its Divine Essence Gain.\n"
+"Unaffiliated players add Divine Essence only inside a manifestation, to the "
+"god it belongs to."
 
 msgid "god_favor_short"
 msgstr "Favor"
@@ -10807,8 +11596,52 @@ msgstr ""
 "and art. His dominions are few, so every prayer counts - and one arrow from "
 "his silver bow is said to be enough to fell any foe."
 
+msgid "god_lorathai_lore_short"
+msgstr ""
+"A mortal hero raised to godhood, who gave Agon music and art. He hunts the "
+"undead and protects the common folk."
+
 msgid "god_lorathai_possessive"
 msgstr "Lorathai's"
+
+msgid "god_lorathai_reward_1_text"
+msgstr "Two-handed ranged weapons that fire arrows."
+
+msgid "god_lorathai_reward_1_title"
+msgstr "Bows"
+
+msgid "god_lorathai_reward_2_text"
+msgstr "Standard arrows and elemental arrows."
+
+msgid "god_lorathai_reward_2_title"
+msgstr "Arrows"
+
+msgid "god_lorathai_reward_3_text"
+msgstr "Herbs and empty bottles used in alchemy."
+
+msgid "god_lorathai_reward_3_title"
+msgstr "Herbs and Alchemy Supplies"
+
+msgid "god_lorathai_reward_4_text"
+msgstr "Health, stamina, mana and curative potions."
+
+msgid "god_lorathai_reward_4_title"
+msgstr "Potions"
+
+msgid "god_lorathai_reward_5_text"
+msgstr "Figurines that summon mounts, including swift breeds."
+
+msgid "god_lorathai_reward_5_title"
+msgstr "Mount Figurines"
+
+msgid "god_lorathai_reward_6_text"
+msgstr "Wood, leather, rawhide and cloth for crafting."
+
+msgid "god_lorathai_reward_6_title"
+msgstr "Wood, Leather and Cloth"
+
+msgid "god_lorathai_rewards_gems"
+msgstr "The rarest caches can hold Lorathai's Divine Blessing Gem."
 
 msgid "god_lorathai_rival_reason"
 msgstr ""
@@ -10820,10 +11653,6 @@ msgstr "Valor"
 
 msgid "god_lorathai_title"
 msgstr "Lorathai, the Hero Reborn"
-
-msgid "god_lorathai_voice"
-msgstr ""
-"Sing while you can, and when the dead rise, let your arrow finish the song."
 
 msgid "god_malaut_altar"
 msgstr "Twilight Altar"
@@ -10871,9 +11700,9 @@ msgstr "Gift of Malaut: Malaut's Tendrils"
 
 msgid "god_malaut_gift_text"
 msgstr ""
-"A gem found in Malaut's Medium and Large Caches. Set in a melee weapon, "
-"every third swing lashes everyone around you with his tendrils - never your "
-"clan, your party or your allies. One god's gem to a weapon."
+"A gem found in Malaut's caches - rarely, most often the Large. Set in a "
+"melee weapon, every third swing lashes everyone around you with his tendrils "
+"- never your clan, your party or your allies. One god's gem to a weapon."
 
 msgid "god_malaut_kills"
 msgstr "spread the Twilight"
@@ -10897,23 +11726,61 @@ msgstr ""
 "bind the Black Knights from the dead. In Broadherne a shrine to him keeps "
 "the Unholy Book."
 
+msgid "god_malaut_lore_short"
+msgstr ""
+"Prince of excess and greed, made by Valdazeer and loyal to no war but his "
+"own. He is generous beyond measure to those who serve him."
+
 msgid "god_malaut_possessive"
 msgstr "Malaut's"
+
+msgid "god_malaut_reward_1_text"
+msgstr "Gold coins, pearls and enchantable gemstones, up to Diamond."
+
+msgid "god_malaut_reward_1_title"
+msgstr "Gold and Gemstones"
+
+msgid "god_malaut_reward_2_text"
+msgstr "Keys that open locked chests, and maps that lead to buried treasure."
+
+msgid "god_malaut_reward_2_title"
+msgstr "Chest Keys and Treasure Maps"
+
+msgid "god_malaut_reward_3_text"
+msgstr ""
+"Ship figurines from rafts to warships, and materials for shipbuilding and "
+"warhulk construction."
+
+msgid "god_malaut_reward_3_title"
+msgstr "Ships and Naval Materials"
+
+msgid "god_malaut_reward_4_text"
+msgstr "Runestones create Teleport Stones; Portal Shards fuel teleportation."
+
+msgid "god_malaut_reward_4_title"
+msgstr "Runestones and Portal Shards"
+
+msgid "god_malaut_reward_5_text"
+msgstr "Offerings for any god's altar; Tier IV comes only from Divine Caches."
+
+msgid "god_malaut_reward_5_title"
+msgstr "Sacred Offerings"
+
+msgid "god_malaut_rewards_gems"
+msgstr ""
+"The rarest caches can hold Malaut's Divine Blessing Gem and the Malaut's "
+"Tendrils weapon gem."
 
 msgid "god_malaut_rivals"
 msgstr ""
 "Every god's faithful hunt Malaut's pilgrims, and Malaut's faithful hunt no "
-"one. His path is ambition alone: the whole world sees you on the road, and "
-"it pays the most for it."
+"one. His path is ambition alone: the whole world sees you on the road."
 
 msgid "god_malaut_tag"
 msgstr "Twilight"
 
 msgid "god_malaut_title"
 msgstr "Malaut, the Red Prince"
-
-msgid "god_malaut_voice"
-msgstr "Ambition is the only prayer I answer."
 
 msgid "god_melek_altar"
 msgstr "Throne of the God-King"
@@ -10965,9 +11832,9 @@ msgstr "Gift of Melek: Melek's Venom"
 
 msgid "god_melek_gift_text"
 msgstr ""
-"A gem found in Melek's Medium and Large Caches. Set in a melee weapon, your "
-"blows barely seem to land - and then the venom works, and they hurt more "
-"than ever. One god's gem to a weapon."
+"A gem found in Melek's caches - rarely, most often the Large. Set in a melee "
+"weapon, your blows barely seem to land - and then the venom works, and they "
+"hurt more than ever. One god's gem to a weapon."
 
 msgid "god_melek_kills"
 msgstr "extend his Dominion"
@@ -10988,8 +11855,52 @@ msgstr ""
 "never repaid. It is prophesied that Melek will one day meet his match. He "
 "has not met them yet."
 
+msgid "god_melek_lore_short"
+msgstr ""
+"The God-King of shadow, poison and the knife in the dark. Trust is a tool to "
+"be taken and never repaid."
+
 msgid "god_melek_possessive"
 msgstr "Melek's"
+
+msgid "god_melek_reward_1_text"
+msgstr ""
+"Spell reagents, plus venom sacs, shadowcrests, bile and other monster "
+"components."
+
+msgid "god_melek_reward_1_title"
+msgstr "Reagents and Monster Components"
+
+msgid "god_melek_reward_2_text"
+msgstr ""
+"Magic staffs for spellcasting, and two-handed polearms that deal piercing "
+"damage."
+
+msgid "god_melek_reward_2_title"
+msgstr "Magic Staffs and Polearms"
+
+msgid "god_melek_reward_3_text"
+msgstr "Bone armor, robes, hoods, rings and amulets."
+
+msgid "god_melek_reward_3_title"
+msgstr "Bone Armor, Robes and Jewelry"
+
+msgid "god_melek_reward_4_text"
+msgstr "Magical gems for Casting, Efficiency, Magnitude, Duration and Success."
+
+msgid "god_melek_reward_4_title"
+msgstr "Spellcasting Gems"
+
+msgid "god_melek_reward_5_text"
+msgstr "Fuel for teleportation."
+
+msgid "god_melek_reward_5_title"
+msgstr "Portal Shards"
+
+msgid "god_melek_rewards_gems"
+msgstr ""
+"The rarest caches can hold Melek's Divine Blessing Gem and the Melek's Venom "
+"weapon gem."
 
 msgid "god_melek_rival_reason"
 msgstr ""
@@ -11002,9 +11913,6 @@ msgstr "Dominion"
 msgid "god_melek_title"
 msgstr "Melek, the God-King"
 
-msgid "god_melek_voice"
-msgstr "Kneel if you like. I prefer to see where your hands are."
-
 msgid "god_pilgrimage_seen_malaut"
 msgstr "Every god's faithful see you on their maps."
 
@@ -11016,14 +11924,13 @@ msgid "god_pilgrimage_text"
 msgstr ""
 "Pay an entry from your wallet and run on foot to one to four of %1 shrines, "
 "praying at each: up to %2 devotion and %3 %4 for the longest. After a "
-"pilgrimage you finish, wait a week to set out again; after one that fails, a "
-"day."
+"pilgrimage you finish, wait %5 to set out again; after one that fails, %6."
 
 msgid "god_relics_text"
 msgstr ""
 "In the war hours, steal the other gods' relics from their shrines and carry "
-"them to %1. Every relic %2 holds hastens the %3 and every devotee's "
-"devotion; laying one down pays %4 favor and %5 devotion."
+"them to %1. Every relic %2 holds hastens the %3 and every devotee's devotion "
+"and favor; laying one down pays %5 devotion."
 
 msgid "god_rivals_text"
 msgstr ""
@@ -11069,9 +11976,9 @@ msgstr "Gift of Valdazeer: Valdazeer's Siphon"
 
 msgid "god_valdazeer_gift_text"
 msgstr ""
-"A gem found in Valdazeer's Medium and Large Caches. Set in a melee weapon, "
-"your blows land softer but burn away your target's mana. One god's gem to a "
-"weapon."
+"A gem found in Valdazeer's caches - rarely, most often the Large. Set in a "
+"melee weapon, your blows land softer but burn away your target's mana. One "
+"god's gem to a weapon."
 
 msgid "god_valdazeer_kills"
 msgstr "gather his Secrets"
@@ -11093,8 +12000,42 @@ msgstr ""
 "betrayed of every race are welcome beside them. His faithful hoard "
 "knowledge, plot patiently, and serve him in life and after it."
 
+msgid "god_valdazeer_lore_short"
+msgstr ""
+"God of forbidden books, ghosts and the ticking clock, and maker of Malaut. "
+"The betrayed of every race are welcome at his side."
+
 msgid "god_valdazeer_possessive"
 msgstr "Valdazeer's"
+
+msgid "god_valdazeer_reward_1_text"
+msgstr "Monster components of all quality tiers, up to Combined."
+
+msgid "god_valdazeer_reward_1_title"
+msgstr "Monster Components"
+
+msgid "god_valdazeer_reward_2_text"
+msgstr "Components and catalysts used in enchanting."
+
+msgid "god_valdazeer_reward_2_title"
+msgstr "Enchanting Materials"
+
+msgid "god_valdazeer_reward_3_text"
+msgstr "Raw gemstones and magical enchanting gems."
+
+msgid "god_valdazeer_reward_3_title"
+msgstr "Gems and Gemstones"
+
+msgid "god_valdazeer_reward_4_text"
+msgstr "Two-handed weapons that deal piercing damage."
+
+msgid "god_valdazeer_reward_4_title"
+msgstr "Daggers"
+
+msgid "god_valdazeer_rewards_gems"
+msgstr ""
+"The rarest caches can hold Valdazeer's Divine Blessing Gem and the "
+"Valdazeer's Siphon weapon gem."
 
 msgid "god_valdazeer_rival_reason"
 msgstr ""
@@ -11106,9 +12047,6 @@ msgstr "Secrets"
 
 msgid "god_valdazeer_title"
 msgstr "Valdazeer, Father of Malaut"
-
-msgid "god_valdazeer_voice"
-msgstr "Every clock is counting down. I merely know to what."
 
 msgid "god_voice_malaut"
 msgstr "[%1] Malaut: \"%2\" %3"
@@ -11168,9 +12106,9 @@ msgstr "Gift of Ymir: Ymir's Crushing Blow"
 
 msgid "god_ymir_gift_text"
 msgstr ""
-"A gem found in Ymir's Medium and Large Caches. Set in a melee weapon, the "
-"super swing your combo charges lands like a hammer on an anvil: it slows its "
-"target for a moment. One god's gem to a weapon."
+"A gem found in Ymir's caches - rarely, most often the Large. Set in a melee "
+"weapon, the super swing your combo charges lands like a hammer on an anvil: "
+"it slows its target for a moment. One god's gem to a weapon."
 
 msgid "god_ymir_kills"
 msgstr "stoke the Forge"
@@ -11191,8 +12129,49 @@ msgstr ""
 "rather than stolen. He values honest effort, common sense and loyal "
 "alliances, and has no patience for idleness or broken oaths."
 
+msgid "god_ymir_lore_short"
+msgstr ""
+"The first dwarf, as old as the mountains and the iron in them. Work is holy, "
+"and so is the rest that follows it."
+
 msgid "god_ymir_possessive"
 msgstr "Ymir's"
+
+msgid "god_ymir_reward_1_text"
+msgstr "Metal ores, nuggets and ingots for smithing, from Iron to Veilron."
+
+msgid "god_ymir_reward_1_title"
+msgstr "Ores and Ingots"
+
+msgid "god_ymir_reward_2_text"
+msgstr "Plate, Full Plate, Dragon and Infernal armor pieces."
+
+msgid "god_ymir_reward_2_title"
+msgstr "Heavy Armor"
+
+msgid "god_ymir_reward_3_text"
+msgstr "Two-handed weapons that deal bludgeoning damage."
+
+msgid "god_ymir_reward_3_title"
+msgstr "Greatclubs"
+
+msgid "god_ymir_reward_4_text"
+msgstr "Shields, including the Aspis, Iron Enforcer and Mirdain Protector."
+
+msgid "god_ymir_reward_4_title"
+msgstr "Shields"
+
+msgid "god_ymir_reward_5_text"
+msgstr ""
+"Magical gems for protections, Health, Stamina, Mana, Endurance and Feather."
+
+msgid "god_ymir_reward_5_title"
+msgstr "Armor Enchanting Gems"
+
+msgid "god_ymir_rewards_gems"
+msgstr ""
+"The rarest caches can hold Ymir's Divine Blessing Gem and the Ymir's "
+"Crushing Blow weapon gem."
 
 msgid "god_ymir_rival_reason"
 msgstr ""
@@ -11204,10 +12183,6 @@ msgstr "Forge"
 
 msgid "god_ymir_title"
 msgstr "Ymir, the Mastersmith"
-
-msgid "god_ymir_voice"
-msgstr ""
-"Swing true, drink deep, and leave the mountain richer than you found it."
 
 msgid "health"
 msgstr "Health"
@@ -15557,15 +16532,6 @@ msgstr "Wait in my shadow. It comes."
 msgid "malaut_says_you_ran"
 msgstr "You ran. I keep what you left."
 
-msgid "malaut_set_bonus_count"
-msgstr "(5) Set:"
-
-msgid "malaut_set_bonus_line"
-msgstr ""
-"Gift of Malaut: the Black Lord's armor's protections rise to that of "
-"infernal while you serve Malaut. \"Wear all of it, in my service, and see "
-"how generous I am.\""
-
 msgid "mana"
 msgstr "Mana"
 
@@ -15726,6 +16692,9 @@ msgstr "Icon only"
 
 msgid "map_marker_display_modes_none"
 msgstr "None"
+
+msgid "map_marker_divine_influence"
+msgstr "Divine Influence"
 
 msgid "map_marker_dungeons"
 msgstr "Dungeon Entrances"
@@ -20683,6 +21652,28 @@ msgstr ""
 msgid "options_video_godray_intensity_tooltip_perf"
 msgstr "Performance: none beyond the effect itself"
 
+msgid "options_video_graphics_style"
+msgstr "Graphics style"
+
+msgid "options_video_graphics_style_classic"
+msgstr "Classic"
+
+msgid "options_video_graphics_style_modern"
+msgstr "Modern"
+
+msgid "options_video_graphics_style_restart"
+msgstr "A new graphics style takes effect when you restart the game."
+
+msgid "options_video_graphics_style_tooltip"
+msgstr ""
+"Classic keeps the game's original look. Modern lights the world the way real "
+"light adds up, and keeps bright skies, flames and spells from washing out "
+"(linear lighting with high dynamic range). Smoke, flames and spells also "
+"fade softly where they meet the ground and walls."
+
+msgid "options_video_graphics_style_tooltip_perf"
+msgstr "Performance: low"
+
 msgid "options_video_label_resolution"
 msgstr "Screen resolution"
 
@@ -21684,6 +22675,42 @@ msgstr "Your pet needs a moment. Please wait before summoning again."
 msgid "pet_error_toy"
 msgstr "That toy cannot be used."
 
+msgid "pilgrimage_choose_heading"
+msgstr "Choose your pilgrimage"
+
+msgid "pilgrimage_col_cost"
+msgstr "Entry Cost"
+
+msgid "pilgrimage_col_devotion"
+msgstr "Devotion"
+
+msgid "pilgrimage_col_name"
+msgstr "Length"
+
+msgid "pilgrimage_cost_gold"
+msgstr "%1 gold"
+
+msgid "pilgrimage_danger_failure"
+msgstr "Death or abandonment results in failure."
+
+msgid "pilgrimage_danger_offering"
+msgstr "Half your entry fee can be claimed by your killer."
+
+msgid "pilgrimage_danger_rogue"
+msgstr "Rogue to all players outside blue zones."
+
+msgid "pilgrimage_danger_tracked"
+msgstr "Trackable by %1's followers near shrines."
+
+msgid "pilgrimage_danger_tracked_all"
+msgstr "Trackable by followers of all other gods near shrines."
+
+msgid "pilgrimage_danger_travel"
+msgstr "Mounts and teleportation prohibited."
+
+msgid "pilgrimage_dangers_title"
+msgstr "Dangers & Restrictions"
+
 msgid "pilgrimage_entry"
 msgstr "Entry: %1 gold."
 
@@ -21704,41 +22731,6 @@ msgstr "%1 faithful see you on their maps. You see %1 pilgrims, and Malaut's."
 msgid "pilgrimage_help_hunters_unknown"
 msgstr "Your god's rivals see you on their maps."
 
-msgid "pilgrimage_help_offering"
-msgstr ""
-"Half the entry is spent when you start; the other half rides with you as an "
-"offering. If another player ganks you they take it; if you die any other way "
-"it is lost."
-
-msgid "pilgrimage_help_pray"
-msgstr ""
-"At each shrine, Pray: you must stay close and still for %1 s. Only other "
-"players can break your prayer."
-
-msgid "pilgrimage_help_premium"
-msgstr "Premium accounts only."
-
-msgid "pilgrimage_help_reward"
-msgstr "Finishing pays a fixed reward by length, up to %1 devotion and %2 %3."
-
-msgid "pilgrimage_help_route"
-msgstr ""
-"Run on foot to one to four random shrines of %1, by the pilgrimage you pay "
-"for. You cannot mount, use runes, billboards or summons on the way."
-
-msgid "pilgrimage_help_title"
-msgstr "How the pilgrimage works"
-
-msgid "pilgrimage_help_wait"
-msgstr ""
-"Finish and you wait %1 days for the next; die or stop and you wait %2 day."
-
-msgid "pilgrimage_help_your_favor"
-msgstr "your god's favor"
-
-msgid "pilgrimage_help_your_god"
-msgstr "your god"
-
 msgid "pilgrimage_hunted"
 msgstr "Hunted by %1 rivals"
 
@@ -21747,6 +22739,18 @@ msgstr "No rivals online"
 
 msgid "pilgrimage_hunted_one"
 msgstr "Hunted by %1 rival"
+
+msgid "pilgrimage_length_grand"
+msgstr "Grand"
+
+msgid "pilgrimage_length_long"
+msgstr "Long"
+
+msgid "pilgrimage_length_medium"
+msgstr "Medium"
+
+msgid "pilgrimage_length_short"
+msgstr "Short"
 
 msgid "pilgrimage_marker_rival"
 msgstr "Pilgrim of %1"
@@ -21769,6 +22773,9 @@ msgstr "%1. Pray when you stand at the shrine."
 msgid "pilgrimage_note_pray"
 msgstr "Pray when you stand at the shrine."
 
+msgid "pilgrimage_objective"
+msgstr "Visit each assigned shrine and complete a %1-second prayer."
+
 msgid "pilgrimage_offering_at_risk"
 msgstr "Offering at risk: %1 gold."
 
@@ -21778,14 +22785,44 @@ msgstr "ON PILGRIMAGE"
 msgid "pilgrimage_pray_button"
 msgstr "Pray"
 
+msgid "pilgrimage_req_head"
+msgstr "Requirement"
+
+msgid "pilgrimage_req_head_failure"
+msgstr "Failure cooldown"
+
+msgid "pilgrimage_req_head_success"
+msgstr "Completion cooldown"
+
+msgid "pilgrimage_req_premium_value"
+msgstr "Premium"
+
 msgid "pilgrimage_reward"
 msgstr "Reward: %1 %2 and %3 devotion."
+
+msgid "pilgrimage_shrines_many"
+msgstr "%1 shrines"
+
+msgid "pilgrimage_shrines_one"
+msgstr "%1 shrine"
+
+msgid "pilgrimage_state_active"
+msgstr "Active"
+
+msgid "pilgrimage_state_cooldown"
+msgstr "On Cooldown (%1 left)"
+
+msgid "pilgrimage_state_unavailable"
+msgstr "Unavailable"
+
+msgid "pilgrimage_status_label"
+msgstr "Status: %1"
 
 msgid "pilgrimage_status_next_in"
 msgstr "Next pilgrimage in %1"
 
 msgid "pilgrimage_status_no_god"
-msgstr "Serve a god to make a pilgrimage"
+msgstr "Follow a god to make pilgrimages to their shrines."
 
 msgid "pilgrimage_status_own_god"
 msgstr "Pilgrimages are made to your own god's shrines."
@@ -21803,7 +22840,7 @@ msgid "pilgrimage_stop_of"
 msgstr "Stop %1 of %2: %3"
 
 msgid "pilgrimage_stop_question"
-msgstr "Stopping counts as a failure: you can start again in 1 day."
+msgstr "Stopping counts as a failure: you can start again in %1."
 
 msgid "pilgrimage_tier_grand"
 msgstr "Grand pilgrimage"
@@ -21828,6 +22865,43 @@ msgstr "%1h"
 
 msgid "pilgrimage_time_minutes"
 msgstr "%1m"
+
+msgid "pilgrimage_tip_active"
+msgstr "You are already on a pilgrimage."
+
+msgid "pilgrimage_tip_cooldown"
+msgstr "You can set out again in %1."
+
+msgid "pilgrimage_tip_locked"
+msgstr "Step away from the shrine, or close the window, to start a pilgrimage."
+
+msgid "pilgrimage_tip_no_god"
+msgstr ""
+"Follow a god first: pilgrimages go to the shrines of the god you follow."
+
+msgid "pilgrimage_tip_premium"
+msgstr "Pilgrimages need a premium account."
+
+msgid "pilgrimage_tip_start"
+msgstr ""
+"You pay the entry from your wallet when you start. Afterwards you wait %1 "
+"for the next pilgrimage after a success, %2 after a failure."
+
+msgid "pilgrimage_tip_travel"
+msgstr ""
+"You cannot mount, and every teleport is blocked: recall and rune skills, "
+"village billboards and summons."
+
+msgid "pilgrimage_tracking_malaut"
+msgstr ""
+"On a pilgrimage, the followers of every other god can see you, roughly, on "
+"their map near Malaut's shrines. Malaut's followers track no one."
+
+msgid "pilgrimage_tracking_rival"
+msgstr ""
+"On a pilgrimage, %1's followers can see you, roughly, on their map near %2's "
+"shrines. You can see %1's pilgrims near their shrines in the same way, and "
+"Malaut's pilgrims near his."
 
 msgid "pilgrimage_warning"
 msgstr ""
@@ -22526,20 +23600,32 @@ msgstr "%1 has brought %2 relic to %3 shrine in %4."
 msgid "relic_capture_too_recent"
 msgstr "This relic was captured too recently to pay again."
 
-msgid "relic_card_captured"
-msgstr "Captured - held in %1 shrine"
+msgid "relic_card_control"
+msgstr "Control %1/%2"
 
-msgid "relic_card_carried"
-msgstr "Carried off by %1"
+msgid "relic_card_dominion"
+msgstr "Dominion: %1 devotion and favor"
 
-msgid "relic_card_home"
-msgstr "Your god's relic is at home"
+msgid "relic_card_enemy_held"
+msgstr "Enemy relics held: %1"
 
-msgid "relic_card_shrine_empty"
-msgstr "No captured relics here"
+msgid "relic_card_enemy_none"
+msgstr "No enemy relics held"
 
-msgid "relic_card_shrine_holds"
-msgstr "Captured relics held here"
+msgid "relic_card_own_captured"
+msgstr "Own relic: captured by %1"
+
+msgid "relic_card_own_carried"
+msgstr "Own relic: carried by %1"
+
+msgid "relic_card_own_fallen"
+msgstr "Own relic: fallen, home in %1"
+
+msgid "relic_card_own_home"
+msgstr "Own relic: at home"
+
+msgid "relic_carry_line"
+msgstr "You carry %1 (%2)"
 
 msgid "relic_context_at_shrine"
 msgstr "At %1 shrine - %2"
@@ -22556,7 +23642,7 @@ msgstr ""
 "shrine."
 
 msgid "relic_event_speed"
-msgstr "Event speed %1"
+msgstr "Divine Essence Gain %1"
 
 msgid "relic_gone_home_why"
 msgstr "%1: %2 relic has gone home."
@@ -22565,21 +23651,28 @@ msgid "relic_held_in_shrines"
 msgstr "Held in %1 shrines"
 
 msgid "relic_help_death"
-msgstr "Death drops it, and a dropped relic goes home after 10 minutes."
+msgstr "Death drops it, and a dropped relic goes home after %1."
 
 msgid "relic_help_deposit"
 msgstr ""
-"Deposit it at your own god's shrine (10 s): it pays %1 of your god's favor "
-"and %2 devotion, at most once every %3 hours for each relic."
+"Deposit it at your own god's shrine (10 s): it pays %2 devotion, at most "
+"once every %3 hours for each relic."
 
 msgid "relic_help_devotion"
 msgstr ""
-"They make your devotion grow faster too: +%1% for each relic your god holds."
+"They raise your Devotion Gain and Favor Gained from Manifestations too: +%1% "
+"for each relic your god holds."
+
+msgid "relic_help_dominion"
+msgstr ""
+"Hold all seven relics of a region and your god dominates it: +%1% Devotion "
+"Gain and Favor Gained from Manifestations for every region dominated."
 
 msgid "relic_help_event"
 msgstr ""
-"Relics make your god's event come faster: normal at %1, %2% faster for each "
-"relic above, slower for each below."
+"Relics raise your god's Divine Essence Gain: each kill counts normally at %1 "
+"relics held, %2% more for each relic above and %2% less for each below "
+"(never under half)."
 
 msgid "relic_help_region"
 msgstr ""
@@ -22588,8 +23681,8 @@ msgstr ""
 
 msgid "relic_help_steal"
 msgstr ""
-"Steal a relic at an enemy shrine during the war hours (17:00-21:00 and "
-"00:00-04:00 UTC): a 30 s rite you must stand still for."
+"Steal a relic at an enemy shrine during the war hours: a 30 s rite you must "
+"stand still for."
 
 msgid "relic_help_title"
 msgstr "How shrines work"
@@ -22642,9 +23735,6 @@ msgstr "%1: captured - in %2 shrine"
 msgid "relic_own_carried"
 msgstr "%1: carried by %2"
 
-msgid "relic_own_fallen"
-msgstr "%1: fallen, home in %2"
-
 msgid "relic_own_relics"
 msgstr "%1 own relics"
 
@@ -22674,6 +23764,11 @@ msgstr "This relic belongs to another land."
 
 msgid "relic_refusal_own_god"
 msgstr "This is your own god's shrine."
+
+msgid "relic_refusal_recently_secured"
+msgstr ""
+"That relic was delivered to this shrine within the hour and cannot be taken "
+"yet (%1 min left)."
 
 msgid "relic_refusal_shrine_empty"
 msgstr "The shrine is empty."
@@ -22711,6 +23806,12 @@ msgstr "The relic is home. +%1 %2."
 msgid "relic_reward_devotion"
 msgstr "The relic is home. +%1 %2, +%3 devotion."
 
+msgid "relic_reward_devotion_only"
+msgstr "The relic is home. +%1 devotion."
+
+msgid "relic_reward_none"
+msgstr "The relic is home."
+
 msgid "relic_rite_broken"
 msgstr "The rite is broken."
 
@@ -22741,8 +23842,91 @@ msgstr "Stand at that shrine to take from it."
 msgid "relic_steal_button"
 msgstr "Steal"
 
+msgid "relic_summary_devotion"
+msgstr "Devotion Gain:"
+
+msgid "relic_summary_drops"
+msgstr "Rare Reward Chance from Manifestations:"
+
+msgid "relic_summary_event"
+msgstr "Divine Essence Gain:"
+
+msgid "relic_summary_favor"
+msgstr "Favor Gained from Manifestations:"
+
+msgid "relic_summary_held"
+msgstr "Relics held:"
+
+msgid "relic_summary_held_value"
+msgstr "%1 (%2 home, %3 captured)"
+
+msgid "relic_summary_regions"
+msgstr "Regions dominated:"
+
+msgid "relic_summary_regions_value"
+msgstr "%1/%2"
+
+msgid "relic_summary_title"
+msgstr "%1 Divine Influence"
+
 msgid "relic_taken_from_shrine"
 msgstr "%1 relic has been taken from your shrine in %2."
+
+msgid "relic_tip_card_holder_map"
+msgstr "Click to show %1 shrine in %2, where %3 is held, on the world map."
+
+msgid "relic_tip_card_map"
+msgstr "Click to show %1 shrine in %2 on the world map."
+
+msgid "relic_tip_devotion"
+msgstr ""
+"Devotion from every monster your god's followers kill.\n"
+"Relics held (home and captured): %1 x %2 = %3\n"
+"Regional domination: %4 regions x %5 = %6\n"
+"Total: %7. One more relic: %8. Maximum: %9."
+
+msgid "relic_tip_drops"
+msgstr ""
+"Rare Reward Chance from %1 manifestations, x each follower's rank.\n"
+"Now: %2 relics = %3. One more relic: %4.\n"
+"By relics held: %5, straight between.\n"
+"%6\n"
+"Dominated regions do not change it. Each item stays under its own ceiling."
+
+msgid "relic_tip_drops_example"
+msgstr ""
+"This is a relative increase, not percentage points: a %1 drop chance becomes "
+"%2."
+
+msgid "relic_tip_drops_step"
+msgstr "%1 at %2"
+
+msgid "relic_tip_event"
+msgstr ""
+"Divine Essence each kill by %1's followers generates for %1.\n"
+"Normal at %2 relics held, %3 per relic above or below, never less than -%4.\n"
+"Now: %5 relics = %6. One more relic: %7. Maximum: %8.\n"
+"Dominated regions do not change it, nor the warning, the event's length or "
+"its cooldown."
+
+msgid "relic_tip_favor"
+msgstr ""
+"Favor from kills in manifestations, on top of each follower's rank share.\n"
+"Relics held (home and captured): %1 x %2 = %3\n"
+"Regional domination: %4 regions x %5 = %6\n"
+"Total: %7. One more relic: %8. Maximum: %9."
+
+msgid "relic_tip_held"
+msgstr ""
+"%2 relics sit at %1's shrines: %3 of its own at home and %4 captured from "
+"other gods. Carried and fallen relics count for no one. Every relic held "
+"counts toward the bonuses."
+
+msgid "relic_tip_regions"
+msgstr ""
+"A region is dominated when %1's shrine there holds all seven of its relics: "
+"its own and the six others. Each dominated region adds %2 Devotion Gain and "
+"Favor Gained from Manifestations."
 
 msgid "relic_value_line"
 msgstr "%1: %2 - %3"
@@ -23190,6 +24374,159 @@ msgstr "%1 only"
 msgid "right_arrow"
 msgstr "->"
 
+msgid "rtip_allegiance_desc"
+msgstr "Your personal standing with %1."
+
+msgid "rtip_allegiance_none_title"
+msgstr "No allegiance"
+
+msgid "rtip_balance"
+msgstr "Balance"
+
+msgid "rtip_blessing_gem"
+msgstr "Divine Blessing Gem"
+
+msgid "rtip_blessing_where"
+msgstr ""
+"For followers inside %1 manifestations and where their clan burns Sacred "
+"Incense to the god. A worn gem works anywhere."
+
+msgid "rtip_contribution_sources"
+msgstr "Contribution Sources"
+
+msgid "rtip_devotion"
+msgstr "Devotion"
+
+msgid "rtip_devotion_desc"
+msgstr "Your personal progress with %1."
+
+msgid "rtip_devotion_kept"
+msgstr ""
+"Never decays. If you change gods it is frozen and returns when you come back."
+
+msgid "rtip_earned_from"
+msgstr "Earned from"
+
+msgid "rtip_effect_gem"
+msgstr "Enchantment effect"
+
+msgid "rtip_effect_max"
+msgstr "Effect at most"
+
+msgid "rtip_effect_now"
+msgstr "Effect now"
+
+msgid "rtip_essence_collective"
+msgstr ""
+"Shared by all followers. Unaffiliated players add Essence only inside a "
+"manifestation."
+
+msgid "rtip_essence_current"
+msgstr "Divine Essence"
+
+msgid "rtip_essence_desc"
+msgstr "Collective progress toward awakening %1."
+
+msgid "rtip_essence_relic_bonus"
+msgstr "Divine Essence Gain (Relic Bonus)"
+
+msgid "rtip_essence_remaining"
+msgstr "Remaining"
+
+msgid "rtip_essence_threshold"
+msgstr "Awakening threshold"
+
+msgid "rtip_favor_desc"
+msgstr ""
+"Personal currency exclusive to %1, redeemed only at %2 altars for divine "
+"rewards."
+
+msgid "rtip_favor_sources"
+msgstr "Sources of Favor"
+
+msgid "rtip_favor_spend"
+msgstr "%1 altars, regardless of your allegiance."
+
+msgid "rtip_favor_src_event"
+msgstr "Divine event participation"
+
+msgid "rtip_favor_src_manifest"
+msgstr "PvE killing blows inside manifestations"
+
+msgid "rtip_favor_src_offerings"
+msgstr "Redeeming Sacred Offerings"
+
+msgid "rtip_favor_src_pilgrimage"
+msgstr "Completed pilgrimages"
+
+msgid "rtip_favor_src_tithing"
+msgstr "Tithing at %1 altars while following the god"
+
+msgid "rtip_fixed"
+msgstr "Fixed"
+
+msgid "rtip_fixed_amount"
+msgstr "Fixed, +%1"
+
+msgid "rtip_gem_adds"
+msgstr "Adds"
+
+msgid "rtip_gem_anywhere"
+msgstr "Active anywhere while the enchanted equipment is worn."
+
+msgid "rtip_gem_stacking"
+msgstr ""
+"The gem adds to your rank's share. Only one Divine Blessing enchantment can "
+"be active at a time."
+
+msgid "rtip_next_rank"
+msgstr "To %1"
+
+msgid "rtip_rank"
+msgstr "Rank"
+
+msgid "rtip_rank_value"
+msgstr "%1 %2"
+
+msgid "rtip_relics_no_blessing"
+msgstr "Relics have no effect on blessing strength."
+
+msgid "rtip_sources"
+msgstr "Sources"
+
+msgid "rtip_spent_at"
+msgstr "Spent at"
+
+msgid "rtip_src_delivery"
+msgstr "Relic deliveries"
+
+msgid "rtip_src_followers"
+msgstr "PvE kills by followers of %1"
+
+msgid "rtip_src_kills"
+msgstr "PvE kills"
+
+msgid "rtip_src_manifest"
+msgstr "Followers' PvE kills inside %1 manifestations"
+
+msgid "rtip_src_pilgrimage"
+msgstr "Pilgrimage prayers"
+
+msgid "rtip_src_unaffiliated"
+msgstr "Unaffiliated PvE kills inside %1 manifestations"
+
+msgid "rtip_strength_max"
+msgstr "Strength at Rank %1"
+
+msgid "rtip_strength_now"
+msgstr "Strength at Rank %1"
+
+msgid "rtip_times"
+msgstr "x%1"
+
+msgid "rtip_tithe_relics"
+msgstr "Relics have no effect on tithing costs."
+
 msgid "rune_declare_no_answer"
 msgstr ""
 "The rune glyph did not answer in time. Nothing was started and your Glyph "
@@ -23246,6 +24583,18 @@ msgstr "Rune battle: %1"
 #. Target plate of a rune glyph whose battle is running.
 msgid "rune_target_battle"
 msgstr "A rune battle is under way: capture the altars around this glyph."
+
+msgid "sacred_offering_busy"
+msgstr "Your Sacred Offering is in use right now. Try again in a moment."
+
+msgid "sacred_offering_none"
+msgstr "You carry no Sacred Offering of %1."
+
+msgid "sacred_offering_offer_button"
+msgstr "Offer Sacred Offering"
+
+msgid "sacred_offering_redeemed"
+msgstr "%1 accepts your Sacred Offering: +%2 %3 (%4 held)."
 
 msgid "screen05_button_check_name"
 msgstr "Check Name"
@@ -23606,6 +24955,286 @@ msgstr "Playback"
 
 msgid "settings_voice_heading_transmission"
 msgstr "Transmission"
+
+msgid "shrine_bonus_line"
+msgstr "%1 %2"
+
+msgid "shrine_capture_button"
+msgstr "Capture"
+
+msgid "shrine_capture_closed"
+msgstr "Capture Closed"
+
+msgid "shrine_capture_closes"
+msgstr "Closes in %1"
+
+msgid "shrine_capture_open"
+msgstr "Capture Open"
+
+msgid "shrine_capture_opens"
+msgstr "Opens in %1"
+
+msgid "shrine_captured_count"
+msgstr "%1 held"
+
+msgid "shrine_captured_heading"
+msgstr "Captured Relics"
+
+msgid "shrine_captured_none"
+msgstr "No captured relics held here."
+
+msgid "shrine_carrying"
+msgstr "You carry %1 (%2)"
+
+msgid "shrine_change"
+msgstr "%1 -> %2"
+
+msgid "shrine_col_benefit"
+msgstr "Benefit"
+
+msgid "shrine_col_current"
+msgstr "Current"
+
+msgid "shrine_col_next"
+msgstr "Next Relic"
+
+msgid "shrine_collective"
+msgstr "Collective benefits after delivery"
+
+msgid "shrine_control_heading"
+msgstr "Regional Relic Control"
+
+msgid "shrine_deliver_button"
+msgstr "Deliver Relic"
+
+msgid "shrine_deliver_nav_button"
+msgstr "Deliver to your shrine"
+
+msgid "shrine_delivery_reward_heading"
+msgstr "Relic Delivery Reward"
+
+msgid "shrine_deposit_heading"
+msgstr "Deposit %1"
+
+msgid "shrine_domination_reward_heading"
+msgstr "Regional Domination Reward"
+
+msgid "shrine_fb_capturing"
+msgstr "Capturing... %1 s"
+
+msgid "shrine_fb_delivering"
+msgstr "Delivering... %1 s"
+
+msgid "shrine_fb_lifting"
+msgstr "Lifting the relic... %1 s"
+
+msgid "shrine_home_at_home"
+msgstr "At home"
+
+msgid "shrine_home_captured"
+msgstr "Captured by %1"
+
+msgid "shrine_home_carried"
+msgstr "Carried by %1"
+
+msgid "shrine_home_fallen"
+msgstr "Fallen - home in %1"
+
+msgid "shrine_influence_heading"
+msgstr "Collective Influence"
+
+msgid "shrine_influence_sub"
+msgstr "God-wide bonuses from all of %1's relics"
+
+msgid "shrine_influence_tip"
+msgstr ""
+"This shrine holds %1 of the %4 relics that count for %5 (%2 home, %3 "
+"captured). The bonuses are god-wide: every relic at any of %5's shrines "
+"counts, its own and captured ones alike."
+
+msgid "shrine_influence_title"
+msgstr "Divine Influence"
+
+msgid "shrine_influence_totals"
+msgstr ""
+"%1 relics: %2 home, %3 captured, %4 home missing. Regions dominated: %5/%6"
+
+msgid "shrine_label_carrying"
+msgstr "Carrying"
+
+msgid "shrine_label_checking"
+msgstr "Checking"
+
+msgid "shrine_label_far"
+msgstr "Too far"
+
+msgid "shrine_label_protected"
+msgstr "Protected"
+
+msgid "shrine_map_button"
+msgstr "Map"
+
+msgid "shrine_on_delivery"
+msgstr "Paid only when the deposit rite completes:"
+
+msgid "shrine_pilgrim_heading"
+msgstr "Pilgrimage"
+
+msgid "shrine_pilgrim_next"
+msgstr "Your pilgrimage leads to %1 shrine in %2 (shrine %3 of %4)."
+
+msgid "shrine_pilgrim_stop"
+msgstr "Shrine %1 of %2"
+
+msgid "shrine_reason_checking"
+msgstr "Checking the capture hours with the server."
+
+msgid "shrine_reason_closed"
+msgstr "Capture is closed. Relics can only be taken while capture is open."
+
+msgid "shrine_reason_secured"
+msgstr "Delivered here within the hour: protected for now."
+
+msgid "shrine_recover_button"
+msgstr "Recover"
+
+msgid "shrine_relation_foreign"
+msgstr "Foreign shrine - you follow %1"
+
+msgid "shrine_relation_none"
+msgstr "You follow no god"
+
+msgid "shrine_relation_own"
+msgstr "Your god's shrine"
+
+msgid "shrine_reward_devotion"
+msgstr "+%1 Devotion"
+
+msgid "shrine_reward_favor"
+msgstr "+%1 Favor"
+
+msgid "shrine_reward_heading"
+msgstr "Personal reward"
+
+msgid "shrine_reward_once"
+msgstr ""
+"Paid once per relic every %1 h; a relic paid sooner moves but pays nothing."
+
+msgid "shrine_st_captured"
+msgstr "Captured by %1"
+
+msgid "shrine_st_carried"
+msgstr "Carried by %1"
+
+msgid "shrine_st_here"
+msgstr "At this shrine"
+
+msgid "shrine_st_original"
+msgstr "At its original shrine"
+
+msgid "shrine_st_possession"
+msgstr "In your possession"
+
+msgid "shrine_st_secured"
+msgstr "Secured"
+
+msgid "shrine_st_unknown"
+msgstr "Not reported"
+
+msgid "shrine_stat_enemy"
+msgstr "Enemy relics captured"
+
+msgid "shrine_stat_home"
+msgstr "Home relics"
+
+msgid "shrine_stat_regions"
+msgstr "Regions dominated"
+
+msgid "shrine_stat_secured"
+msgstr "Relics secured"
+
+msgid "shrine_status_secured"
+msgstr "Secured"
+
+msgid "shrine_status_your_god"
+msgstr "Your god's relic"
+
+msgid "shrine_tip_carry"
+msgstr ""
+"While you carry it you cannot mount, recall or teleport. Leaving %1 sends it "
+"home; if you fall it drops and goes home after %2."
+
+msgid "shrine_tip_deliver_nav"
+msgstr ""
+"Open the world map on %1 shrine in %2: deliver the relic there.\n"
+"No mount, recall, teleport or portal while carrying it. Leaving %2 sends it "
+"home; if you fall it drops and goes home after %3."
+
+msgid "shrine_tip_delivery_reward"
+msgstr ""
+"Paid when the delivery rite completes at your god's shrine, not when the "
+"relic is taken. A recovered relic (your own god's, brought home) pays "
+"nothing. Paid once per relic every %1 h."
+
+msgid "shrine_tip_deposit"
+msgstr "A %1 s rite at this shrine: damage, mounting or death breaks it."
+
+msgid "shrine_tip_map"
+msgstr "Open the world map on %1 shrine in %2, where %3 is held."
+
+msgid "shrine_tip_next"
+msgstr "After securing %1 at %2 shrine in %3."
+
+msgid "shrine_tip_next_domination"
+msgstr ""
+"After securing %1 at %2 shrine in %3, which completes the domination of %3."
+
+msgid "shrine_tip_pray"
+msgstr "Pray here for %1 s; the use bar shows the prayer."
+
+msgid "shrine_tip_rite"
+msgstr ""
+"A %1 s rite: damage, mounting or death breaks it, and %2 followers are "
+"warned. Only during the war hours."
+
+msgid "shrine_tip_take"
+msgstr "Take %1 (%2, %3). Deliver it to %4 shrine in %3."
+
+msgid "shrine_title"
+msgstr "Shrine of %1"
+
+msgid "shrine_view_influence"
+msgstr "View Divine Influence"
+
+msgid "shrine_vuln_checking"
+msgstr "Checking..."
+
+msgid "shrine_vuln_closed"
+msgstr "Protected"
+
+msgid "shrine_vuln_daily"
+msgstr "Daily (your local time): %1"
+
+msgid "shrine_vuln_heading"
+msgstr "Relic Vulnerability"
+
+msgid "shrine_vuln_line"
+msgstr "Relic Vulnerability - %1"
+
+msgid "shrine_vuln_open"
+msgstr "Vulnerable"
+
+msgid "shrine_window_closes"
+msgstr "Capture window closes in: %1"
+
+msgid "shrine_window_fixed"
+msgstr "No scheduled change (set by a GM)"
+
+msgid "shrine_window_opens"
+msgstr "Capture window opens in: %1"
+
+msgid "shrine_window_title"
+msgstr "Shrine"
 
 msgid "silvertongue_board_longest_hold"
 msgstr "Longest Hold"
@@ -25460,8 +27089,8 @@ msgstr "Dye: %1"
 
 msgid "so_journal_empty"
 msgstr ""
-"You hold no accepted special orders. Read a Crafters' Union Special Order "
-"scroll to accept one."
+"You hold no accepted special orders. Read a Special Order scroll to accept "
+"one."
 
 msgid "so_journal_enchant"
 msgstr "Enchant: %1"
@@ -25985,6 +27614,72 @@ msgstr ""
 msgid "stats_unspent_points_shared"
 msgstr "Unspent Points: %1"
 
+msgid "stip_capture_hours"
+msgstr "Only while capture is open."
+
+msgid "stip_capture_time"
+msgstr "Capture time"
+
+msgid "stip_capture_title"
+msgstr "Capture %1"
+
+msgid "stip_carry_death"
+msgstr "If you die it drops and goes home after %1."
+
+msgid "stip_carry_no_travel"
+msgstr "While carrying it: no mount, recall, teleport or portal."
+
+msgid "stip_carry_region"
+msgstr "Leaving %1 sends it home."
+
+msgid "stip_deliver_title"
+msgstr "Deliver %1"
+
+msgid "stip_deliver_to"
+msgstr "Deliver to"
+
+msgid "stip_delivery_time"
+msgstr "Delivery time"
+
+msgid "stip_followers_warned"
+msgstr "%1 followers are warned when you start."
+
+msgid "stip_once_every"
+msgstr "Once every %1 h"
+
+msgid "stip_opens_in"
+msgstr "Capture opens in"
+
+msgid "stip_paid"
+msgstr "Paid"
+
+msgid "stip_paid_on_delivery"
+msgstr "On delivery"
+
+msgid "stip_per_relic"
+msgstr "Per relic"
+
+msgid "stip_recover_title"
+msgstr "Recover %1"
+
+msgid "stip_reward_devotion"
+msgstr "Devotion on delivery"
+
+msgid "stip_reward_favor"
+msgstr "Favor on delivery"
+
+msgid "stip_rite_breaks"
+msgstr "Taking damage, mounting or dying breaks the rite."
+
+msgid "stip_same_pay"
+msgstr "Recovering your own god's relic pays nothing."
+
+msgid "stip_seconds"
+msgstr "%1 s"
+
+msgid "stip_shrine_in"
+msgstr "%1 shrine, %2"
+
 msgid "store_claim_after_arena"
 msgstr ""
 "Deliveries can't be claimed inside Beneath the Roots. Your purchase is safe "
@@ -26343,7 +28038,7 @@ msgid "text"
 msgstr "text"
 
 msgid "tithe_bad_amount"
-msgstr "Tithe in multiples of 100 gold."
+msgstr "Tithe at least one Favor's worth of gold."
 
 msgid "tithe_balance_favor"
 msgstr "%1 you hold: %2"
@@ -26371,6 +28066,9 @@ msgstr "You must serve a god to tithe."
 
 msgid "tithe_not_enough_gold"
 msgstr "Your wallet does not hold that much gold."
+
+msgid "tithe_rate"
+msgstr "%1 gold per %2 at your rank (%3)"
 
 msgid "tithe_title"
 msgstr "Tithe to %1"
@@ -26499,6 +28197,9 @@ msgstr "Hold Ctrl for advanced info and to compare"
 #. Item tooltip: set armor that a blacksmith never repairs
 msgid "tooltip_item_cannot_be_repaired"
 msgstr "Cannot be repaired"
+
+msgid "tooltip_item_divine_gift"
+msgstr "Divine gift: cannot be repaired"
 
 msgid "tooltip_item_no_requirements"
 msgstr "No Requirements"

@@ -15002,6 +15002,45 @@ msgstr "A device number, all, on or off."
 msgid "chatcommand_play_instrument"
 msgstr "Draw or put away your equipped instrument."
 
+msgid "clan_divine_busy"
+msgstr "Your clan's records are still being read. Try again in a moment."
+
+msgid "clan_invocation_started"
+msgstr "Your clan has burned Sacred Incense: %1 watches over %2 for one hour."
+
+msgid "clan_patron_cleared"
+msgstr "Your clan no longer honours a patron god."
+
+# END CRAFTERS' UNION
+msgid "clan_patron_cmd"
+msgstr "Choose your clan's patron god (Supreme General only)."
+
+msgid "clan_patron_cmd_god"
+msgstr ""
+"0 for no patron, or a god: 1 Malaut, 2 Ymir, 3 Melek, 4 Auros, 5 Valdazeer, "
+"6 Lorathai, 7 Ashaka"
+
+msgid "clan_patron_cooldown"
+msgstr ""
+"Your clan changed its patron recently. It can change again in %1 hours."
+
+msgid "clan_patron_invocation_active"
+msgstr ""
+"The patron cannot change while the clan's Sacred Incense invocation is "
+"active."
+
+msgid "clan_patron_no_clan"
+msgstr "You are not in a clan."
+
+msgid "clan_patron_not_leader"
+msgstr "Only the Supreme General can choose the clan's patron god."
+
+msgid "clan_patron_set"
+msgstr "Your clan now honours %1 as its patron god."
+
+msgid "clan_patron_unchanged"
+msgstr "That is already your clan's patron."
+
 msgid "component_crafting_error_no_mastery_crafting_allowed_here"
 msgstr "You cannot craft mastery items here."
 
@@ -15100,6 +15139,46 @@ msgstr "Mana per second"
 
 msgid "food_rate_stamina_per_second"
 msgstr "Stamina per second"
+
+msgid "incense_active"
+msgstr "Your clan's invocation is already active. Incense cannot extend it."
+
+msgid "incense_bad_region"
+msgstr ""
+"This holding is not in one of Agon's lawless regions, so no god will answer "
+"incense burned here."
+
+msgid "incense_busy"
+msgstr "Sacred Incense is already being burned. Wait a moment."
+
+msgid "incense_cooldown"
+msgstr ""
+"Your clan has burned incense too recently. It can burn incense again in %1 h "
+"%2 min."
+
+msgid "incense_failed"
+msgstr "The incense could not be burned. Nothing was used."
+
+msgid "incense_no_answer"
+msgstr "Your clan did not answer. The incense was not used."
+
+msgid "incense_no_clan"
+msgstr "Sacred Incense can only be burned for a clan."
+
+msgid "incense_no_patron"
+msgstr ""
+"Your clan honours no patron god. The Supreme General can choose one in "
+"Manage Clan."
+
+msgid "incense_not_at_structure"
+msgstr ""
+"Stand at your holding's church or obelisk altar to burn Sacred Incense."
+
+msgid "incense_not_holding"
+msgstr "Burn Sacred Incense at a city or hamlet your clan owns."
+
+msgid "incense_not_rank"
+msgstr "Only Generals and the Supreme General may burn Sacred Incense."
 
 #. /kit, for a one-time kit this account has already claimed. Runtime parameters: the kit name.
 msgid "kit_already_claimed"
@@ -15295,6 +15374,9 @@ msgstr "You may not set out on another pilgrimage yet."
 
 msgid "pilgrimage_refusal_dismount"
 msgstr "Dismount first."
+
+msgid "pilgrimage_refusal_downed"
+msgstr "You cannot pray while downed."
 
 msgid "pilgrimage_refusal_lay_down_relic"
 msgstr "Lay down your relic before you set out on a pilgrimage."
