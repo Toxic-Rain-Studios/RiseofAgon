@@ -24172,6 +24172,9 @@ msgstr "Arrows"
 msgid "research_tree_cat_axes"
 msgstr "Axes"
 
+msgid "research_tree_cat_bloodcraft"
+msgstr "Bloodcraft"
+
 msgid "research_tree_cat_bows"
 msgstr "Bows"
 
@@ -24201,6 +24204,9 @@ msgstr "Knives"
 
 msgid "research_tree_cat_polearms"
 msgstr "Polearms"
+
+msgid "research_tree_cat_shadecraft"
+msgstr "Shadecraft"
 
 msgid "research_tree_cat_shields"
 msgstr "Shields"
@@ -24376,6 +24382,15 @@ msgstr "Research time"
 #. Research book: a research that has used what was donated.
 msgid "research_tree_waiting"
 msgstr "Paused: donate more materials to carry on."
+
+msgid "research_view_go"
+msgstr "Go to %1"
+
+msgid "research_view_in"
+msgstr "%1 in %2"
+
+msgid "research_view_needs"
+msgstr "%1 researched in %2"
 
 msgid "research_way_closed"
 msgstr "not open to you"
