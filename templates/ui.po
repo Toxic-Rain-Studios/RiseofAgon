@@ -27115,6 +27115,9 @@ msgstr "...and %1 more accepted special orders"
 msgid "so_journal_reward"
 msgstr "%1 vouchers"
 
+msgid "so_journal_scroll_count"
+msgstr "%1 of %2 earned"
+
 msgid "so_journal_scroll_not_earned"
 msgstr "not earned yet"
 
@@ -27126,8 +27129,8 @@ msgstr "sent to your mailbox"
 
 msgid "so_journal_week"
 msgstr ""
-"This week: %1 of %2 crafting tasks of level 75 or above. Special order "
-"scroll: %3."
+"Next special order: %1 of %2 crafting tasks of level 75 or above. Special "
+"orders this week: %3."
 
 msgid "so_mail_scroll_text"
 msgstr ""
