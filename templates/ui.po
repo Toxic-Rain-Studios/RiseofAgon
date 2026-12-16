@@ -1835,6 +1835,9 @@ msgstr "Road Speed"
 msgid "buff_road_speed_desc"
 msgstr "Your mount is moving faster on a paved road."
 
+msgid "buff_road_speed_wagon_desc"
+msgstr "Your wagon is moving faster on a paved road."
+
 msgid "button_accept"
 msgstr "Accept"
 
@@ -22265,6 +22268,9 @@ msgstr "%1 territory (%2)"
 msgid "paperdoll_territory_section_title"
 msgstr "Territory Control"
 
+msgid "paperdoll_window_title_with_id"
+msgstr "%1 - ID %2"
+
 msgid "paragraph_break"
 msgstr " \n"
 
@@ -24671,6 +24677,9 @@ msgstr "None Available"
 
 msgid "screen4_select_appearance"
 msgstr "Customize your appearance"
+
+msgid "sea_current_tooltip_bonus"
+msgstr "Swimming, mounts and ships move %1% faster."
 
 msgid "selector_of"
 msgstr "of"
