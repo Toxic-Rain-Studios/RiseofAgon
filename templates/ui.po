@@ -11342,6 +11342,9 @@ msgid "faction_siege_refused_faction_on_cooldown"
 msgstr ""
 "this faction was besieged recently and cannot be besieged again for %1."
 
+msgid "faction_siege_refused_holding_besieged_tonight"
+msgstr "this holding has already been besieged during this siege night."
+
 msgid "faction_siege_refused_neutral_holding"
 msgstr ""
 "neutral holdings need no stone; capture it during a vulnerability window."
