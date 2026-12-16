@@ -3892,6 +3892,18 @@ msgstr "  "
 msgid "desc_r_Bone Knight"
 msgstr " "
 
+msgid "desc_r_Bone_Roll_Pile_Large"
+msgstr "A heap of bones. Walk over it to gather it."
+
+msgid "desc_r_Bone_Roll_Pile_Medium"
+msgstr "Bones thrown by Valdazeer. Walk over them to gather them."
+
+msgid "desc_r_Bone_Roll_Pile_Small"
+msgstr "A bone thrown by Valdazeer. Walk over it to gather it."
+
+msgid "desc_r_Bone_Roll_Skull"
+msgstr "Valdazeer's skull rolls the bones across the arena."
+
 msgid "desc_r_Boneblade"
 msgstr "This greatsword looks like it was made from pieces of bone. "
 
@@ -13140,6 +13152,11 @@ msgstr " "
 msgid "desc_r_Marker Bindstone"
 msgstr " "
 
+msgid "desc_r_Marker Bone Roll"
+msgstr ""
+"Valdazeer's Rolling of the Bones: attack his skull, gather the bones it "
+"throws, hold them until the end. Stand inside the arena to take part."
+
 msgid "desc_r_Marker Campfire"
 msgstr " Shows the position of a Camp Fire."
 
@@ -15495,6 +15512,36 @@ msgid "desc_r_Potion Panacea"
 msgstr ""
 "A potent elixir capable of instantly removing any harmful effects, as well "
 "as granting fair amounts of Health, Mana and Stamina."
+
+msgid "desc_r_Potion Polymorph Easy"
+msgstr ""
+"Drink it and hold still for 30 seconds to take the shape of a random easy "
+"monster. Harm or a PvP flag breaks the change, and while you wear the shape "
+"it is your death."
+
+msgid "desc_r_Potion Polymorph Hard"
+msgstr ""
+"Drink it and hold still for 30 seconds to take the shape of a random hard "
+"monster. Harm or a PvP flag breaks the change, and while you wear the shape "
+"it is your death."
+
+msgid "desc_r_Potion Polymorph Medium"
+msgstr ""
+"Drink it and hold still for 30 seconds to take the shape of a random medium "
+"monster. Harm or a PvP flag breaks the change, and while you wear the shape "
+"it is your death."
+
+msgid "desc_r_Potion Polymorph Very Easy"
+msgstr ""
+"Drink it and hold still for 30 seconds to take the shape of a random very "
+"easy monster. Harm or a PvP flag breaks the change, and while you wear the "
+"shape it is your death."
+
+msgid "desc_r_Potion Polymorph Very Hard"
+msgstr ""
+"Drink it and hold still for 30 seconds to take the shape of a random very "
+"hard monster. Harm or a PvP flag breaks the change, and while you wear the "
+"shape it is your death."
 
 msgid "desc_r_Potion Rejuvenation"
 msgstr ""

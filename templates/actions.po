@@ -101,6 +101,9 @@ msgstr "Ping_Commander_Waypoint"
 msgid "a_Ping_Waypoint"
 msgstr "Ping_Waypoint"
 
+msgid "a_Polymorph_Switch_Weapon"
+msgstr "Polymorph: switch weapon"
+
 msgid "a_Request_EngineData"
 msgstr "Request_EngineData"
 
@@ -381,6 +384,9 @@ msgstr "Marks the commander waypoint for all linked parties. Commander only."
 
 msgid "desc_a_Ping_Waypoint"
 msgstr "Description of a_Ping_Waypoint Object"
+
+msgid "desc_a_Polymorph_Switch_Weapon"
+msgstr "While polymorphed, puts the shape's next weapon in hand."
 
 msgid "desc_a_Request_EngineData"
 msgstr ""

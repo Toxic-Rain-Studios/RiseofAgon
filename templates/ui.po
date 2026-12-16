@@ -1561,6 +1561,245 @@ msgstr "Movement"
 msgid "boards_window_title"
 msgstr "Boards"
 
+msgid "bone_roll_arena_leash"
+msgstr "You cannot leave the arena while the Rolling of the Bones runs."
+
+msgid "bone_roll_bar_full"
+msgstr ""
+"Valdazeer's bones rattle: the Rolling of the Bones will manifest at %1 in %2 "
+"min."
+
+msgid "bone_roll_begins"
+msgstr ""
+"The Rolling of the Bones has begun at %1 with %2 players. The first to hold "
+"%3 bones wins. Walk up to the arena's edge to join with 0 bones."
+
+msgid "bone_roll_begins_in"
+msgstr "The Rolling of the Bones begins in %1 s."
+
+msgid "bone_roll_begins_you"
+msgstr ""
+"The arena is sealed: every rival is your enemy. Gather bones - the first to "
+"hold %1 wins."
+
+msgid "bone_roll_cancelled"
+msgstr "The Rolling of the Bones was cancelled. No Favor is awarded."
+
+msgid "bone_roll_cancelled_world"
+msgstr "The Rolling of the Bones was cancelled."
+
+msgid "bone_roll_cmd"
+msgstr ""
+"Controls Valdazeer's Rolling of the Bones: help | status | config | start "
+"[here] | stop | advance | set <Key> <value> | defaults | give <name> <n> | "
+"bar fill|now|reset"
+
+msgid "bone_roll_cmd_action"
+msgstr "status, start here, stop, advance, give <name> <n>"
+
+msgid "bone_roll_died"
+msgstr ""
+"You died and lost %1 bones. Valdazeer returns you to the arena in %2 s."
+
+msgid "bone_roll_double_spent"
+msgstr "Valdazeer has no bones left to double: this pickup counted once."
+
+msgid "bone_roll_favor"
+msgstr "You gain %1 Occult Favor from the Rolling of the Bones."
+
+msgid "bone_roll_favor_winner"
+msgstr "You won the Rolling of the Bones and gain %1 Occult Favor."
+
+msgid "bone_roll_gather_reminder"
+msgstr ""
+"The Rolling of the Bones begins at %1 in %2 min. Stand inside the arena to "
+"take part."
+
+msgid "bone_roll_hud_active"
+msgstr "%1 left"
+
+msgid "bone_roll_hud_ended"
+msgstr "Final results"
+
+msgid "bone_roll_hud_favor"
+msgstr "Occult Favor earned: %1"
+
+msgid "bone_roll_hud_gather"
+msgstr "Begins in %1"
+
+msgid "bone_roll_hud_hunt_other"
+msgstr "Valdazeer hunts %1"
+
+msgid "bone_roll_hud_hunt_you"
+msgstr "Marked for Death - Hit the skull %1 times to repel it! (%2 s)"
+
+msgid "bone_roll_hud_hunted_row"
+msgstr "%1 (hunted)"
+
+msgid "bone_roll_hud_mine"
+msgstr "Your bones: %1 / %2"
+
+msgid "bone_roll_hud_powerup"
+msgstr "%1 %2 s"
+
+msgid "bone_roll_hud_powerup_line"
+msgstr "Power-up: %1 - %2 s"
+
+msgid "bone_roll_hud_rule_attack"
+msgstr "Attack the skull to release bones."
+
+msgid "bone_roll_hud_rule_attacks"
+msgstr "Different attacks yield different amounts of bones."
+
+msgid "bone_roll_hud_rule_collect"
+msgstr "Run over bones to collect them."
+
+msgid "bone_roll_hud_rule_death"
+msgstr "Collected bones scatter upon death."
+
+msgid "bone_roll_hud_rule_favor"
+msgstr "Earn 1 Occult Favor per bone point held when the event ends."
+
+msgid "bone_roll_hud_rule_first"
+msgstr "First to %1 wins!"
+
+msgid "bone_roll_hud_rule_prey"
+msgstr "Attack the skull or become its prey!"
+
+msgid "bone_roll_hud_rule_run"
+msgstr "Run over bones and power-ups to collect them."
+
+msgid "bone_roll_hud_rule_steal"
+msgstr "Kill other players to steal their bones!"
+
+msgid "bone_roll_hud_rule_win"
+msgstr "Collect %1 bones to win."
+
+msgid "bone_roll_hud_title"
+msgstr "The Rolling of the Bones"
+
+msgid "bone_roll_hunt_repelled_you"
+msgstr "You drove the skull back - it spills its bones!"
+
+msgid "bone_roll_hunt_you"
+msgstr ""
+"You are marked for death! Valdazeer's skull is coming for you - hit it %1 "
+"times to repel it."
+
+msgid "bone_roll_join_refused"
+msgstr "Valdazeer's arena will not take you now."
+
+msgid "bone_roll_join_refused_combat"
+msgstr ""
+"You cannot enter Valdazeer's arena while in combat with another player."
+
+msgid "bone_roll_join_refused_mounted"
+msgstr "Dismount to enter Valdazeer's arena."
+
+msgid "bone_roll_late_joined"
+msgstr ""
+"Valdazeer pulls you into his arena: you joined the Rolling of the Bones. "
+"Every rival is your enemy. The first to hold %1 bones wins."
+
+msgid "bone_roll_log_departed"
+msgstr "%1 left the Rolling of the Bones and dropped %2 bones."
+
+msgid "bone_roll_log_hunt_escaped"
+msgstr "%1 outlasted Valdazeer's charge."
+
+msgid "bone_roll_log_hunt_killed"
+msgstr "Valdazeer's skull has claimed %1!"
+
+msgid "bone_roll_log_hunt_marked"
+msgstr "Valdazeer has marked %1 for death!"
+
+msgid "bone_roll_log_hunt_repelled"
+msgstr "%1 repelled Valdazeer's skull!"
+
+msgid "bone_roll_log_joined"
+msgstr "%1 joined the Rolling of the Bones."
+
+msgid "bone_roll_log_no_victor"
+msgstr "The Rolling of the Bones is over. No one held any bones."
+
+msgid "bone_roll_log_slain"
+msgstr "%1 died and lost %2 bones."
+
+msgid "bone_roll_log_slain_by"
+msgstr "%1 was slain by %3 and lost %2 bones."
+
+msgid "bone_roll_log_victor"
+msgstr "%1 wins the Rolling of the Bones with %2 bones."
+
+msgid "bone_roll_manifest"
+msgstr ""
+"Valdazeer: \"Come, mortals, and roll the bones with Death.\" The Rolling of "
+"the Bones has manifested at %1. Travel there within %2 min and stand inside "
+"the arena to take part. No one can be harmed at the site while it waits."
+
+msgid "bone_roll_map_marker"
+msgstr "The Rolling of the Bones"
+
+msgid "bone_roll_melee_paid"
+msgstr "+%1 bones"
+
+msgid "bone_roll_no_victor"
+msgstr "The Rolling of the Bones is over. No one held any bones."
+
+msgid "bone_roll_not_inside"
+msgstr ""
+"You were not inside the arena when the Rolling of the Bones began. Walk up "
+"to the arena's edge to join with 0 bones."
+
+msgid "bone_roll_powerup_double_harvest"
+msgstr "Double Harvest"
+
+msgid "bone_roll_powerup_got"
+msgstr "You gained %1 for %2 s."
+
+msgid "bone_roll_powerup_haste"
+msgstr "Haste"
+
+msgid "bone_roll_powerup_kinetic_surge"
+msgstr "Kinetic Surge"
+
+msgid "bone_roll_powerup_refreshed"
+msgstr "%1 renewed: %2 s."
+
+msgid "bone_roll_powerup_weightless"
+msgstr "Weightless"
+
+msgid "bone_roll_registered"
+msgstr "You stand in Valdazeer's arena. The Rolling of the Bones begins in %1."
+
+msgid "bone_roll_registration_closing"
+msgstr "The Rolling of the Bones at %1 begins in %2 s."
+
+msgid "bone_roll_reward"
+msgstr "You held %1 bones at the end: %2 Occult Favor."
+
+msgid "bone_roll_too_few"
+msgstr ""
+"The Rolling of the Bones was cancelled: fewer than %1 players stood in the "
+"arena."
+
+msgid "bone_roll_too_few_you"
+msgstr ""
+"Too few players stood in the arena (at least %1 are needed): the Rolling of "
+"the Bones is cancelled."
+
+msgid "bone_roll_trip_in_refused"
+msgstr ""
+"The Rolling of the Bones has begun: you cannot travel into the arena. Walk "
+"up to its edge to join with 0 bones."
+
+msgid "bone_roll_trip_refused"
+msgstr ""
+"You cannot travel out of the arena while the Rolling of the Bones runs."
+
+msgid "bone_roll_victor"
+msgstr "The Rolling of the Bones is over: %1 wins with %2 bones."
+
 msgid "browser_home"
 msgstr "Home"
 
@@ -5326,6 +5565,285 @@ msgstr "Medium"
 msgid "clantask_window_title"
 msgstr "Clan Tasks"
 
+msgid "cleansing_arena_leash"
+msgstr "You cannot leave the arena during The Cleansing."
+
+msgid "cleansing_bar_full"
+msgstr "Lorathai's valor swells: The Cleansing will begin at %1 in %2 min."
+
+msgid "cleansing_begins"
+msgstr ""
+"The Cleansing has begun at %1 with %2 players. The Original Undead: %3."
+
+msgid "cleansing_begins_in"
+msgstr "The Cleansing begins in %1 s."
+
+msgid "cleansing_cancelled"
+msgstr "The Cleansing was cancelled. No Favor is paid."
+
+msgid "cleansing_cancelled_world"
+msgstr "The Cleansing was cancelled."
+
+msgid "cleansing_choice_body"
+msgstr "Your undead life is over. Watch the rest of The Cleansing, or leave?"
+
+msgid "cleansing_choice_title"
+msgstr "The Cleansing"
+
+msgid "cleansing_cmd"
+msgstr ""
+"controls Lorathai's The Cleansing: status | start [here] | stop | advance | "
+"end survivors|undead | set <Key> <value> | config | defaults | bar fill|now|"
+"reset"
+
+msgid "cleansing_cmd_action"
+msgstr "status, start here, stop, advance, end, set, config"
+
+msgid "cleansing_cmd_leave"
+msgstr "leave The Cleansing"
+
+msgid "cleansing_favor"
+msgstr "You gain %1 Lorathai Favor."
+
+msgid "cleansing_gather_reminder"
+msgstr ""
+"The Cleansing begins at %1 in %2 min. Stand inside the ring to take part."
+
+msgid "cleansing_height_leash"
+msgstr "Lorathai brings you back down: no one may hide out of reach."
+
+msgid "cleansing_hud_contribution"
+msgstr "Favor earned: %1 (at least; a share of the pool may add more)"
+
+msgid "cleansing_hud_counts"
+msgstr "Survivors %1   Undead %2   Destroyed %3"
+
+msgid "cleansing_hud_ended"
+msgstr "over"
+
+msgid "cleansing_hud_gather"
+msgstr "begins in %1"
+
+msgid "cleansing_hud_hunt"
+msgstr "%1 left"
+
+msgid "cleansing_hud_paid"
+msgstr "Favor paid: %1"
+
+msgid "cleansing_hud_registered"
+msgstr "%1 registered"
+
+msgid "cleansing_hud_result_survivors"
+msgstr "The survivors win."
+
+msgid "cleansing_hud_result_undead"
+msgstr "The undead win."
+
+msgid "cleansing_hud_rule_gather"
+msgstr "Stay inside the ring until it begins."
+
+msgid "cleansing_hud_rule_survivor_1"
+msgstr "Survive until time expires."
+
+msgid "cleansing_hud_rule_survivor_2"
+msgstr "Kill undead to eliminate them."
+
+msgid "cleansing_hud_rule_survivor_3"
+msgstr "Death converts you into undead."
+
+msgid "cleansing_hud_rule_undead_1"
+msgstr "Kill survivors to convert them."
+
+msgid "cleansing_hud_rule_undead_2"
+msgstr "Eliminate all survivors to win."
+
+msgid "cleansing_hud_rule_undead_3"
+msgstr "Only original undead respawn."
+
+msgid "cleansing_hud_spectating"
+msgstr "Watching. /cleansing_leave to stop."
+
+msgid "cleansing_hud_title"
+msgstr "The Cleansing"
+
+msgid "cleansing_hud_you"
+msgstr "You: %1"
+
+msgid "cleansing_join_closed"
+msgstr "The Cleansing has begun. No one can join now."
+
+msgid "cleansing_join_how"
+msgstr "To take part, stand inside the ring at %1 before The Cleansing begins."
+
+msgid "cleansing_join_refused"
+msgstr "You cannot take part in The Cleansing right now."
+
+msgid "cleansing_join_refused_combat"
+msgstr "You cannot register for The Cleansing while in combat."
+
+msgid "cleansing_join_refused_criminal"
+msgstr "Criminals cannot take part in The Cleansing."
+
+msgid "cleansing_join_refused_mounted"
+msgstr "Dismount to take part in The Cleansing."
+
+msgid "cleansing_log_converted"
+msgstr "%1 has fallen and risen undead."
+
+msgid "cleansing_log_converted_by"
+msgstr "%1 was turned by %2."
+
+msgid "cleansing_log_eliminated"
+msgstr "%1 was destroyed."
+
+msgid "cleansing_log_original_fell"
+msgstr "The Original Undead %1 fell and will rise again."
+
+msgid "cleansing_log_originals"
+msgstr "The Original Undead: %1."
+
+msgid "cleansing_log_stand_in"
+msgstr "%1 rises as an Original Undead."
+
+msgid "cleansing_log_withdrew"
+msgstr "%1 left The Cleansing."
+
+msgid "cleansing_machine_taken"
+msgstr ""
+"Another character on your machine (%1) is already registered for The "
+"Cleansing."
+
+msgid "cleansing_manifest"
+msgstr ""
+"Lorathai: \"The dead walk among you. Prove you are worthy of life.\" The "
+"Cleansing gathers at %1. Travel there within %2 min and stand inside the "
+"ring to take part."
+
+msgid "cleansing_map_marker"
+msgstr "The Cleansing"
+
+msgid "cleansing_no_machine"
+msgstr ""
+"The Cleansing cannot register you: your machine could not be identified."
+
+msgid "cleansing_not_inside"
+msgstr "You were not inside the ring when The Cleansing began."
+
+msgid "cleansing_registered"
+msgstr "You stand in Lorathai's ring. The Cleansing begins in %1."
+
+msgid "cleansing_reward"
+msgstr "The Cleansing: you earn %1 Lorathai Favor."
+
+msgid "cleansing_role_eliminated"
+msgstr "Destroyed"
+
+msgid "cleansing_role_eliminated_short"
+msgstr "Destroyed"
+
+msgid "cleansing_role_original"
+msgstr "Original Undead"
+
+msgid "cleansing_role_original_short"
+msgstr "Original"
+
+msgid "cleansing_role_registered"
+msgstr "Registered"
+
+msgid "cleansing_role_survivor"
+msgstr "Survivor"
+
+msgid "cleansing_role_survivor_short"
+msgstr "Survivor"
+
+msgid "cleansing_role_undead"
+msgstr "Undead"
+
+msgid "cleansing_role_undead_short"
+msgstr "Undead"
+
+msgid "cleansing_role_withdrawn"
+msgstr "Left"
+
+msgid "cleansing_role_withdrawn_short"
+msgstr "Left"
+
+msgid "cleansing_survivors_win"
+msgstr "The survivors held out! %1 still stand."
+
+msgid "cleansing_team_convert_bonus"
+msgstr "%1 turned %2. Every undead gains +%3 Favor."
+
+msgid "cleansing_too_few"
+msgstr "The Cleansing faded: fewer than %1 machines answered Lorathai's call."
+
+msgid "cleansing_too_few_you"
+msgstr ""
+"The Cleansing needs players on at least %1 machines. It will not begin this "
+"time."
+
+msgid "cleansing_trip_in_refused"
+msgstr "The Cleansing is under way: you cannot travel into the arena."
+
+msgid "cleansing_trip_refused"
+msgstr "You cannot travel out of the arena during The Cleansing."
+
+msgid "cleansing_undead_cannot"
+msgstr ""
+"The undead fight in melee and cast only their support and kinetic spells - "
+"no damage spells."
+
+msgid "cleansing_undead_win"
+msgstr "The undead have taken every survivor."
+
+msgid "cleansing_unregistered"
+msgstr "You left the ring: you are no longer registered for The Cleansing."
+
+msgid "cleansing_world_survivors_win"
+msgstr "The Cleansing is over: %1 survivors outlasted the undead."
+
+msgid "cleansing_world_undead_win"
+msgstr "The Cleansing is over: the undead took every survivor."
+
+msgid "cleansing_you_converted"
+msgstr ""
+"You have fallen and risen undead. Kill the survivors. You have one undead "
+"life."
+
+msgid "cleansing_you_converted_other"
+msgstr "You turned %1. +%2 Favor."
+
+msgid "cleansing_you_eliminated"
+msgstr "Your undead life is over. You keep the Favor you earned."
+
+msgid "cleansing_you_eliminated_other"
+msgstr "You destroyed %1. +%2 Favor."
+
+msgid "cleansing_you_felled_original"
+msgstr "You struck down %1. The Original Undead will rise again."
+
+msgid "cleansing_you_left"
+msgstr "You left The Cleansing. You keep the Favor you earned."
+
+msgid "cleansing_you_original"
+msgstr ""
+"You are the Original Undead. You rise in %1 s. Kill survivors to turn them. "
+"You rise again whenever you fall."
+
+msgid "cleansing_you_original_fell"
+msgstr "You fell. You rise again in %1 s."
+
+msgid "cleansing_you_spectate"
+msgstr "You are watching The Cleansing. Type /cleansing_leave to stop."
+
+msgid "cleansing_you_stand_in"
+msgstr "No undead remain to hunt: you rise as an Original Undead."
+
+msgid "cleansing_you_survivor"
+msgstr ""
+"You are a survivor. The Original Undead wakes in %1 s. Survive until time "
+"runs out."
+
 msgid "close"
 msgstr "Close"
 
@@ -5770,6 +6288,47 @@ msgstr ""
 msgid "conquest_attack_stage_two_prefix"
 msgstr " "
 
+msgid "conquest_attackers_win"
+msgstr "The attackers destroyed the Dragon Heart: they win."
+
+msgid "conquest_banned"
+msgstr ""
+"You deserted a Trial of Conquest: you may not take part in the next %1."
+
+msgid "conquest_bar_full"
+msgstr ""
+"Ashaka's flame spreads: the Trial of Conquest will begin at %1 in %2 min."
+
+msgid "conquest_begins"
+msgstr "The Trial of Conquest has begun at %1: %2 attack, %3 defend."
+
+msgid "conquest_begins_in"
+msgstr "The Trial of Conquest begins in %1 s."
+
+msgid "conquest_cancelled"
+msgstr ""
+"The Trial of Conquest was cancelled. Nobody is executed and nothing is paid."
+
+msgid "conquest_cancelled_world"
+msgstr "The Trial of Conquest was cancelled."
+
+msgid "conquest_cmd"
+msgstr ""
+"controls Ashaka's Trial of Conquest: status | start [here] | stop | advance "
+"| end attackers|defenders|draw | progress A D | fortress [here]|clear | set "
+"<Key> <value> | config | defaults | bar fill|now|reset"
+
+msgid "conquest_cmd_action"
+msgstr "status, start here, stop, advance, end, fortress here, set, config"
+
+msgid "conquest_cmd_leave"
+msgstr "leave the Trial of Conquest circle"
+
+msgid "conquest_declined"
+msgstr ""
+"You declined: you will not take part unless you accept before the siege "
+"begins."
+
 msgid "conquest_defence_challenge_defender_walls_label"
 msgstr "Walls Attackers Need Destroyed:"
 
@@ -5858,8 +6417,177 @@ msgstr ""
 msgid "conquest_defend_stage_two_prefix"
 msgstr " "
 
+msgid "conquest_defenders_win"
+msgstr "The defenders charged the Dragon Heart: they win."
+
+msgid "conquest_delivered"
+msgstr "%1 mended the Dragon Heart with Divine Essence (%2/%3)."
+
+msgid "conquest_delivered_half"
+msgstr ""
+"%1 poured Divine Essence into the Dragon Heart: one more mends a keg's "
+"damage (%2/%3)."
+
+msgid "conquest_dome_no_return"
+msgstr "Once down, there is no way back up: the dome turns you away."
+
+msgid "conquest_dome_refused"
+msgstr "Ashaka's dome turns you away: only defenders spawn on the platform."
+
+msgid "conquest_drained"
+msgstr "%1 tore Divine Essence from the Dragon Heart (Essence %2/%3)."
+
+msgid "conquest_draw"
+msgstr "The Trial of Conquest ends in a draw: nobody is executed."
+
+msgid "conquest_favor"
+msgstr "You gain %1 Ember Favor from the Trial of Conquest."
+
+msgid "conquest_gate_breached"
+msgstr "The %1 is breached!"
+
+msgid "conquest_gate_hit"
+msgstr "A keg blew at the %1: %2 more to breach it."
+
 msgid "conquest_gateway_glyph_required"
 msgstr "Your clan must control the %1 rune glyph before it can challenge %2."
+
+msgid "conquest_gather_reminder"
+msgstr ""
+"The Trial of Conquest begins at %1 in %2 min. Stand inside the ring to take "
+"part."
+
+msgid "conquest_heart_hit"
+msgstr "A keg cracked the %1: %2 left."
+
+msgid "conquest_height_leash"
+msgstr "Too high above the battlefield: you were set back down."
+
+msgid "conquest_hud_accept"
+msgstr "Accept Ashaka's terms in the dialog to take part."
+
+msgid "conquest_hud_accepted"
+msgstr "You accepted Ashaka's terms."
+
+msgid "conquest_hud_aftermath"
+msgstr "the defeated burn  %1"
+
+msgid "conquest_hud_bar_charge"
+msgstr "Heart charge  %1%  -  Essence %2/%3"
+
+msgid "conquest_hud_bar_heart"
+msgstr "Dragon Heart  %1/%2"
+
+msgid "conquest_hud_carry_essence"
+msgstr "You carry Divine Essence."
+
+msgid "conquest_hud_carry_keg"
+msgstr "You carry a powder keg."
+
+msgid "conquest_hud_contribution"
+msgstr "Your points so far: %1 (an estimate)"
+
+msgid "conquest_hud_ended"
+msgstr "over"
+
+msgid "conquest_hud_gate_breached"
+msgstr "BREACHED"
+
+msgid "conquest_hud_gate_whole"
+msgstr "whole"
+
+msgid "conquest_hud_gates"
+msgstr "Gates  N %1  E %2  S %3  W %4"
+
+msgid "conquest_hud_gather"
+msgstr "begins in %1"
+
+msgid "conquest_hud_heart"
+msgstr "Dragon Heart: integrity %1%  -  charge %2%"
+
+msgid "conquest_hud_overtime"
+msgstr "OVERTIME %1"
+
+msgid "conquest_hud_paid"
+msgstr "Ember Favor paid: %1"
+
+msgid "conquest_hud_registered"
+msgstr "%1 in the circle"
+
+msgid "conquest_hud_resolving"
+msgstr "the result"
+
+msgid "conquest_hud_respawn"
+msgstr "Respawning in %1 s (at 75% strength)"
+
+msgid "conquest_hud_result_attackers"
+msgstr "The attackers won."
+
+msgid "conquest_hud_result_defenders"
+msgstr "The defenders won."
+
+msgid "conquest_hud_result_draw"
+msgstr "A draw."
+
+msgid "conquest_hud_rule_attacker_1"
+msgstr "Collect powder kegs."
+
+msgid "conquest_hud_rule_attacker_2"
+msgstr "Breach the fortress."
+
+msgid "conquest_hud_rule_attacker_3"
+msgstr "Destroy the Dragon Heart."
+
+msgid "conquest_hud_rule_attacker_4"
+msgstr "Protect lit kegs from defenders."
+
+msgid "conquest_hud_rule_defender_1"
+msgstr "Collect Divine Essence at the towers."
+
+msgid "conquest_hud_rule_defender_2"
+msgstr "Mend the Heart with it (F at the Heart)."
+
+msgid "conquest_hud_rule_defender_3"
+msgstr "Defuse enemy powder kegs."
+
+msgid "conquest_hud_rule_defender_4"
+msgstr "Hold the Heart until time runs out."
+
+msgid "conquest_hud_sanctuary"
+msgstr "sanctuary %1"
+
+msgid "conquest_hud_tag_essence"
+msgstr "[essence]"
+
+msgid "conquest_hud_tag_keg"
+msgstr "[keg]"
+
+msgid "conquest_hud_title"
+msgstr "Trial of Conquest"
+
+msgid "conquest_hud_warning_short"
+msgstr "Full loot for the losing team."
+
+msgid "conquest_hud_you"
+msgstr "You: %1"
+
+msgid "conquest_join_refused"
+msgstr "You cannot join the Trial of Conquest right now."
+
+msgid "conquest_join_refused_combat"
+msgstr "You cannot join the Trial of Conquest while in PvP combat."
+
+msgid "conquest_join_refused_mounted"
+msgstr "Dismount to join the Trial of Conquest."
+
+msgid "conquest_keg_defused"
+msgstr "%1 defused a keg at the %2."
+
+msgid "conquest_keg_lit"
+msgstr "%1 lit a powder keg at the %2: %3 s!"
+
+msgid "conquest_kinetic_keg"
+msgstr "You cannot cast kinetic spells while holding a powder charge."
 
 msgid "conquest_label_no_challenges"
 msgstr ""
@@ -5870,8 +6598,288 @@ msgstr ""
 "in which you are directly involved\r\n"
 "will be displayed here!"
 
+msgid "conquest_leash"
+msgstr "You cannot leave the battlefield during the siege."
+
+msgid "conquest_log_denied"
+msgstr "%1 destroyed dropped Divine Essence."
+
+msgid "conquest_log_deserted"
+msgstr "%1 deserted."
+
+msgid "conquest_log_dropped"
+msgstr "%1 dropped what they carried."
+
+msgid "conquest_log_essence_taken"
+msgstr "%1 took Divine Essence."
+
+msgid "conquest_log_fell"
+msgstr "%1 fell."
+
+msgid "conquest_log_fell_by"
+msgstr "%1 fell to %2."
+
+msgid "conquest_log_keg_taken"
+msgstr "%1 took a powder keg."
+
+msgid "conquest_log_overtime"
+msgstr "Overtime: attackers %1%, defenders %2%."
+
+msgid "conquest_log_recovered"
+msgstr "%1 picked up what was dropped."
+
+msgid "conquest_loser_burn"
+msgstr "Ashaka's fire scorches the defeated: leave the battlefield or burn!"
+
+msgid "conquest_machine_taken"
+msgstr ""
+"Another character on your machine (%1) is already registered for the Trial "
+"of Conquest."
+
+msgid "conquest_manifest"
+msgstr ""
+"Ashaka: \"Take what you can hold.\" The Trial of Conquest gathers at %1. "
+"Travel there within %2 min and stand inside the ring to take part. Full loot "
+"for the losing team."
+
+msgid "conquest_map_marker"
+msgstr "Trial of Conquest"
+
+msgid "conquest_no_leaving"
+msgstr "The siege has begun: there is no leaving until it is decided."
+
+msgid "conquest_no_machine"
+msgstr ""
+"The Trial of Conquest cannot register you: your machine could not be "
+"identified."
+
+msgid "conquest_not_accepted"
+msgstr ""
+"You did not accept the full-loot terms before the Trial of Conquest began."
+
+msgid "conquest_not_inside"
+msgstr "You were not inside the ring when the Trial of Conquest began."
+
+msgid "conquest_overtime"
+msgstr "Overtime: %1 s. The next Dragon Heart blast or delivery can decide it."
+
+msgid "conquest_plate_dropped_destroy"
+msgstr "Press F to destroy it"
+
+msgid "conquest_plate_dropped_take"
+msgstr "Press F to pick it up"
+
+msgid "conquest_plate_essence_channel"
+msgstr "Hold F 15 s to draw Divine Essence"
+
+msgid "conquest_plate_essence_dropped_take"
+msgstr "Walk onto it to pick it up"
+
+msgid "conquest_plate_essence_enemy"
+msgstr "The defenders draw Divine Essence here"
+
+msgid "conquest_plate_gate_defend"
+msgstr "Defuse the kegs the attackers plant here"
+
+msgid "conquest_plate_gate_need"
+msgstr "Bring a powder keg: five breach the gate"
+
+msgid "conquest_plate_gate_plant"
+msgstr "Press F to plant your powder keg"
+
+msgid "conquest_plate_heart"
+msgstr "Charged %3% - Essence %4/%5"
+
+msgid "conquest_plate_heart_bring"
+msgstr "Bring Divine Essence from the towers to mend it"
+
+msgid "conquest_plate_heart_drain"
+msgstr "Hold F 10 s to tear Essence (%1/%2)"
+
+msgid "conquest_plate_heart_mend"
+msgstr "Hold F 5 s to mend the Heart with your Essence"
+
+msgid "conquest_plate_heart_need_keg"
+msgstr "Bring a powder keg to blow it apart"
+
+msgid "conquest_plate_heart_plant"
+msgstr "Press F to plant your powder keg"
+
+msgid "conquest_plate_heart_whole"
+msgstr "The Heart is whole: keep your Essence for later"
+
+msgid "conquest_plate_keg_enemy"
+msgstr "The attackers' powder kegs"
+
+msgid "conquest_plate_keg_take"
+msgstr "Press F to take a powder keg"
+
+msgid "conquest_plate_lit_burning"
+msgstr "Burning - it bursts in %1 s"
+
+msgid "conquest_plate_lit_burning_now"
+msgstr "Burning"
+
+msgid "conquest_plate_lit_defuse"
+msgstr "Press F to defuse it - it bursts in %1 s"
+
+msgid "conquest_plate_lit_defuse_now"
+msgstr "Press F to defuse it"
+
+msgid "conquest_registered"
+msgstr "You are in the circle. The Trial of Conquest begins in %1."
+
+msgid "conquest_reward"
+msgstr "Trial of Conquest: %1 Ember Favor."
+
+msgid "conquest_role_attacker"
+msgstr "ATTACKER"
+
+msgid "conquest_role_attacker_short"
+msgstr "ATK"
+
+msgid "conquest_role_defender"
+msgstr "DEFENDER"
+
+msgid "conquest_role_defender_short"
+msgstr "DEF"
+
+msgid "conquest_role_deserted"
+msgstr "deserted"
+
+msgid "conquest_role_deserted_short"
+msgstr "deserted"
+
+msgid "conquest_role_registered"
+msgstr "waiting"
+
+msgid "conquest_role_registered_short"
+msgstr ""
+
+msgid "conquest_role_withdrawn"
+msgstr "withdrawn"
+
+msgid "conquest_role_withdrawn_short"
+msgstr "out"
+
+msgid "conquest_sanctuary"
+msgstr "Sanctuary: %1 minutes to loot. No PvP on the battlefield."
+
+msgid "conquest_sanctuary_over"
+msgstr "The sanctuary is over: the battlefield is open."
+
+msgid "conquest_too_few"
+msgstr ""
+"The Trial of Conquest faded: fewer than %1 machines answered Ashaka's call."
+
+msgid "conquest_too_few_you"
+msgstr ""
+"The Trial of Conquest needs players on at least %1 machines. It will not "
+"begin this time."
+
+msgid "conquest_trip_in_refused"
+msgstr "The Trial of Conquest's battlefield is sealed."
+
+msgid "conquest_trip_refused"
+msgstr "You cannot travel away from the Trial of Conquest."
+
+msgid "conquest_unregistered"
+msgstr ""
+"You left the circle: stand inside it when the Trial of Conquest begins to be "
+"given a team."
+
+msgid "conquest_use_breached"
+msgstr "This gate is already breached."
+
+msgid "conquest_use_carrying"
+msgstr "You already carry something."
+
+msgid "conquest_use_heart_defender"
+msgstr "Defenders deliver Essence by walking up to the Heart."
+
+msgid "conquest_use_heart_empty"
+msgstr "The Dragon Heart holds no Essence to tear."
+
+msgid "conquest_use_heart_whole"
+msgstr "The Dragon Heart is whole: keep your Essence."
+
+msgid "conquest_use_need_essence"
+msgstr "You need Divine Essence."
+
+msgid "conquest_use_need_keg"
+msgstr "You need a powder keg."
+
+msgid "conquest_use_not_ready"
+msgstr "Not ready yet."
+
+msgid "conquest_use_nothing"
+msgstr "Nothing to do here."
+
+msgid "conquest_use_own_keg"
+msgstr "Your own team's keg - protect it."
+
+msgid "conquest_use_target_busy"
+msgstr "No room for another keg here yet."
+
+msgid "conquest_use_too_far"
+msgstr "Too far away."
+
+msgid "conquest_use_too_late"
+msgstr "Too late."
+
+msgid "conquest_use_wrong_team"
+msgstr "That is the other team's to take."
+
+msgid "conquest_warning_accept"
+msgstr "I accept"
+
+msgid "conquest_warning_body"
+msgstr ""
+"Trial of Conquest: full-loot PvP. Deaths during the siege are protected; if "
+"your team loses, you will be killed and your equipment may be looted."
+
+msgid "conquest_warning_decline"
+msgstr "Not this time"
+
+msgid "conquest_warning_title"
+msgstr "Trial of Conquest"
+
 msgid "conquest_window_title"
 msgstr "Conquest"
+
+msgid "conquest_world_attackers_win"
+msgstr "The attackers broke Ashaka's Dragon Heart at %1."
+
+msgid "conquest_world_defenders_win"
+msgstr "The defenders charged Ashaka's Dragon Heart at %1."
+
+msgid "conquest_world_draw"
+msgstr "The Trial of Conquest at %1 ended in a draw."
+
+msgid "conquest_world_gate_breached"
+msgstr "The %1 of Ashaka's fortress at %2 is breached."
+
+msgid "conquest_you_attack"
+msgstr ""
+"You ATTACK. Collect powder kegs, breach the fortress, destroy the Dragon "
+"Heart."
+
+msgid "conquest_you_defend"
+msgstr ""
+"You DEFEND. Keep the Dragon Heart standing until time runs out: mend it with "
+"Divine Essence, defuse enemy kegs."
+
+msgid "conquest_you_essence"
+msgstr "You carry Divine Essence. Bring it to the Dragon Heart."
+
+msgid "conquest_you_fell"
+msgstr "You fell. You return to your camp in %1 s."
+
+msgid "conquest_you_intercepted"
+msgstr "You stopped %1's carry (+%2)."
+
+msgid "conquest_you_keg"
+msgstr "You carry a powder keg. Plant it at a gate or the Dragon Heart."
 
 msgid "constellation_all_general"
 msgstr "All general skills"
@@ -8230,6 +9238,9 @@ msgstr "Still grants blessings, devotion, Divine Essence and rare rewards."
 msgid "devotion_activity_manifestations"
 msgstr "Active Manifestations"
 
+msgid "devotion_activity_standing"
+msgstr "%1 still standing"
+
 msgid "devotion_activity_starts"
 msgstr "%1 in %2"
 
@@ -8244,6 +9255,9 @@ msgstr "Underway at %1"
 
 msgid "devotion_activity_upcoming_events"
 msgstr "Upcoming Divine Events"
+
+msgid "devotion_activity_waiting"
+msgstr "%1 waiting at the site"
 
 msgid "devotion_already_serve"
 msgstr "You already serve %1."
@@ -11303,15 +12317,16 @@ msgstr ""
 "flaming skull"
 
 msgid "god_ashaka_event"
-msgstr "The Big Burning"
+msgstr "Trial of Conquest"
 
 msgid "god_ashaka_event_synopsis"
 msgstr ""
-"The Big Burning - Ashaka's event is still being forged. Fill the Spreading "
-"Flame to hasten it."
+"Trial of Conquest - Ashaka's siege. Attackers carry powder kegs to break the "
+"gates and the Dragon Heart; defenders carry Divine Essence to charge it. "
+"Full loot for the losing team. Fill the Spreading Flame to call it."
 
 msgid "god_ashaka_event_verb"
-msgstr "ignites"
+msgstr "calls"
 
 msgid "god_ashaka_gift_name"
 msgstr "Gift of Ashaka: Ashaka's War Cry"
@@ -11600,12 +12615,13 @@ msgstr ""
 "silver bow"
 
 msgid "god_lorathai_event"
-msgstr "The Great Hunt"
+msgstr "The Cleansing"
 
 msgid "god_lorathai_event_synopsis"
 msgstr ""
-"The Great Hunt - Lorathai's event is still being forged. Fill the Swelling "
-"Valor to hasten it."
+"The Cleansing - one of the living rises as Lorathai's foe. Survivors must "
+"outlast the spreading undead; every survivor who falls rises undead. Fill "
+"the Swelling Valor to call it."
 
 msgid "god_lorathai_event_verb"
 msgstr "begins"
@@ -14409,7 +15425,7 @@ msgid "industrial_barricade_occupied"
 msgstr "Something is in the way of the barricade."
 
 msgid "industrial_barricade_setting_up"
-msgstr "Setting up the barricade... hold still for 5 seconds."
+msgstr "Setting up the barricade... hold still for 10 seconds."
 
 msgid "industrial_breach_done"
 msgstr "The warehouse is breached: anyone can take from it for a while."
@@ -14465,7 +15481,7 @@ msgid "industrial_charge_disarmed_yours"
 msgstr "Your demolition charge was disarmed."
 
 msgid "industrial_charge_disarming"
-msgstr "Disarming the charge... hold still for 5 seconds."
+msgstr "Disarming the charge... hold still for 10 seconds."
 
 msgid "industrial_charge_exploded"
 msgstr "A demolition charge exploded at %1."
@@ -16990,6 +18006,320 @@ msgstr "Title"
 
 msgid "log_window_to_go"
 msgstr "%1 to go"
+
+msgid "long_noon_aegis_gone"
+msgstr "The Aegis of Auros has left you."
+
+msgid "long_noon_aegis_yours"
+msgstr "You hold the Aegis of Auros: no force can move you."
+
+msgid "long_noon_ascend"
+msgstr ""
+"Auros: \"Rise above the earth. Let neither strength nor cunning alone "
+"determine your fate.\" %1 ascend in the Long Noon."
+
+msgid "long_noon_ascend_you"
+msgstr ""
+"The roster is sealed. Lives: %1. No harm can reach you until the trial "
+"begins."
+
+msgid "long_noon_bar_full"
+msgstr "Auros's light gathers: the Long Noon will manifest at %1 in %2 min."
+
+msgid "long_noon_cancelled"
+msgstr "The Long Noon ended early. You keep everything; nothing is lost."
+
+msgid "long_noon_cancelled_world"
+msgstr "The Long Noon has ended early. Its participants were set down safely."
+
+msgid "long_noon_choice_body"
+msgstr ""
+"Your last life is spent. Watch the rest of the trial, unseen and "
+"untouchable, or leave the event? Your Favor is kept either way."
+
+msgid "long_noon_choice_leave"
+msgstr "Leave Event"
+
+msgid "long_noon_choice_spectate"
+msgstr "Spectate"
+
+msgid "long_noon_choice_title"
+msgstr "The Long Noon"
+
+msgid "long_noon_cmd_aegis"
+msgstr ""
+"Claim the Aegis of Auros while you stand near it at the platform's centre."
+
+msgid "long_noon_cmd_leave"
+msgstr ""
+"leaves the Long Noon (once it has risen, you are out of the trial and set "
+"down safely)"
+
+msgid "long_noon_departure_in"
+msgstr "The Long Noon rises in %1 s. Stand on the platform."
+
+msgid "long_noon_descend"
+msgstr ""
+"Auros: \"My judgment is rendered. Beyond my light, your fate is once again "
+"your own.\""
+
+msgid "long_noon_eliminated"
+msgstr ""
+"Your last life is spent. You are set down on the ground; %1 still stand."
+
+msgid "long_noon_exit_protection"
+msgstr "Auros's protection holds for %1 more seconds. Leave the platform."
+
+msgid "long_noon_favor"
+msgstr "+%1 Radiant Favor for the Long Noon."
+
+msgid "long_noon_favor_winner"
+msgstr "+%1 Radiant Favor: victorious in the Long Noon!"
+
+msgid "long_noon_gather_reminder"
+msgstr ""
+"The Long Noon at %1 rises in %2 min. Travel there now: no one can be harmed "
+"at the site while it waits."
+
+msgid "long_noon_hud_aegis_free"
+msgstr "Aegis at the center"
+
+msgid "long_noon_hud_aegis_held"
+msgstr "Aegis: %1"
+
+msgid "long_noon_hud_aegis_soon"
+msgstr "Aegis returns in %1 s"
+
+msgid "long_noon_hud_eliminated"
+msgstr "Eliminated"
+
+msgid "long_noon_hud_goal"
+msgstr "Knock them off the platform to win!"
+
+msgid "long_noon_hud_more"
+msgstr "+%1 more"
+
+msgid "long_noon_hud_phase_1"
+msgstr "Gathering"
+
+msgid "long_noon_hud_phase_2"
+msgstr "Ascending"
+
+msgid "long_noon_hud_phase_3"
+msgstr "The Trial"
+
+msgid "long_noon_hud_phase_4"
+msgstr "Judgment"
+
+msgid "long_noon_hud_phase_5"
+msgstr "Descending"
+
+msgid "long_noon_hud_phase_6"
+msgstr "Protection"
+
+msgid "long_noon_hud_rate"
+msgstr "%1 Favor/min"
+
+msgid "long_noon_hud_rules"
+msgstr "Kinetic spells: free, -%1% cooldown   Damage reduction: %2%"
+
+msgid "long_noon_hud_sanctuary"
+msgstr "Sanctuary: the event begins in %1"
+
+msgid "long_noon_hud_stage_0"
+msgstr "Stage 1 of 5"
+
+msgid "long_noon_hud_stage_1"
+msgstr "Stage 2 of 5"
+
+msgid "long_noon_hud_stage_2"
+msgstr "Stage 3 of 5"
+
+msgid "long_noon_hud_stage_3"
+msgstr "Stage 4 of 5"
+
+msgid "long_noon_hud_stage_4"
+msgstr "Stage 5 of 5"
+
+msgid "long_noon_hud_standing"
+msgstr "%1 of %2 stand"
+
+msgid "long_noon_hud_title"
+msgstr "The Long Noon"
+
+msgid "long_noon_hud_when_1"
+msgstr "Starts in %1"
+
+msgid "long_noon_hud_when_2"
+msgstr "Rising: the trial begins in %1"
+
+msgid "long_noon_hud_when_3"
+msgstr "%1 left"
+
+msgid "long_noon_hud_when_4"
+msgstr "Judgment: %1"
+
+msgid "long_noon_hud_when_5"
+msgstr "Descending: %1"
+
+msgid "long_noon_hud_when_6"
+msgstr "Protected for %1"
+
+msgid "long_noon_join_closed"
+msgstr "The Long Noon has already risen."
+
+msgid "long_noon_join_full"
+msgstr "The Long Noon's platform is full."
+
+msgid "long_noon_join_none"
+msgstr "No Long Noon is waiting."
+
+msgid "long_noon_join_outside"
+msgstr "Go to the Long Noon's platform at %1 to join it."
+
+msgid "long_noon_joined"
+msgstr ""
+"You have reached the Long Noon. Stand on the platform when it rises in %1. "
+"No one can harm you here until then."
+
+msgid "long_noon_judgment"
+msgstr "The trial is over. Auros restores you; the platform descends."
+
+msgid "long_noon_left"
+msgstr "You stepped away from the Long Noon."
+
+msgid "long_noon_left_trial"
+msgstr "You left the trial. Auros sets you down; you are out."
+
+msgid "long_noon_life_lost_combat"
+msgstr ""
+"You fell in battle. Lives left: %1. Auros lifts you back to the platform."
+
+msgid "long_noon_life_lost_fall"
+msgstr ""
+"You fell from the light. Lives left: %1. Auros lifts you back to the "
+"platform."
+
+msgid "long_noon_life_lost_pushed"
+msgstr ""
+"You were thrown from the platform. Lives left: %1. Auros lifts you back to "
+"the platform."
+
+msgid "long_noon_log_aegis_claim"
+msgstr "%1 has claimed the Aegis of Auros."
+
+msgid "long_noon_log_aegis_lost"
+msgstr "%1 has lost the Aegis of Auros."
+
+msgid "long_noon_log_aegis_manifest"
+msgstr "The Aegis of Auros has manifested at the center of the platform."
+
+msgid "long_noon_log_aegis_return"
+msgstr "The Aegis of Auros will return to the center in %1 seconds."
+
+msgid "long_noon_log_left"
+msgstr "%1 has left the trial. %2 still stand."
+
+msgid "long_noon_log_life_combat"
+msgstr "%1 was defeated by %2. Lives left: %3."
+
+msgid "long_noon_log_life_combat_unknown"
+msgstr "%1 was defeated in battle. Lives left: %3."
+
+msgid "long_noon_log_life_fall"
+msgstr "%1 fell from the platform. Lives left: %3."
+
+msgid "long_noon_log_life_pushed"
+msgstr "%1 was thrown from the platform by %2. Lives left: %3."
+
+msgid "long_noon_log_no_victor"
+msgstr "The Long Noon is over: no single victor stands."
+
+msgid "long_noon_log_out"
+msgstr "%1 has been eliminated. %2 still stand."
+
+msgid "long_noon_log_placement"
+msgstr "Final placement: %1"
+
+msgid "long_noon_log_stage_1"
+msgstr "The trial grows harsher: the floor breaks faster and shockwaves begin."
+
+msgid "long_noon_log_stage_2"
+msgstr ""
+"The trial grows harsher: the floor breaks faster and the light strikes more "
+"often."
+
+msgid "long_noon_log_stage_3"
+msgstr ""
+"The trial grows harsher: the floor breaks faster and the light strikes more "
+"often."
+
+msgid "long_noon_log_stage_4"
+msgstr ""
+"Final stage: the floor breaks fastest and the light strikes most often."
+
+msgid "long_noon_log_victor"
+msgstr "%1 has won The Long Noon."
+
+msgid "long_noon_manifest"
+msgstr ""
+"Auros: \"Come forth, mortals. Stand beneath my light, and let your worth be "
+"judged.\" The Long Noon has manifested at %1. Travel there within %2 min and "
+"stand on the platform when it rises. No one can be harmed at the site while "
+"it waits."
+
+msgid "long_noon_no_victor"
+msgstr "Auros has judged: none stood to the end of the Long Noon."
+
+msgid "long_noon_not_aboard"
+msgstr "You were not on the platform when the Long Noon rose."
+
+msgid "long_noon_outsider"
+msgstr ""
+"Only those who stood on the platform before it rose may ride the Long Noon."
+
+msgid "long_noon_protection_over"
+msgstr "Auros's protection has ended. Your fate is your own."
+
+msgid "long_noon_registration_closing"
+msgstr "The Long Noon at %1 rises in %2 seconds."
+
+msgid "long_noon_reward"
+msgstr ""
+"Long Noon results - place %1, survived %2, earned %3, multiplier %4: %5 "
+"Radiant Favor."
+
+msgid "long_noon_stage_1"
+msgstr "The trial grows harsher: the floor breaks faster and shockwaves begin"
+
+msgid "long_noon_stage_2"
+msgstr ""
+"The trial grows harsher: the floor breaks faster and the light strikes more "
+"often"
+
+msgid "long_noon_stage_3"
+msgstr ""
+"The trial grows harsher: the floor breaks faster and the light strikes more "
+"often"
+
+msgid "long_noon_stage_4"
+msgstr "Final stage: the floor breaks fastest and the light strikes most often"
+
+msgid "long_noon_too_few"
+msgstr "The Long Noon fades: fewer than %1 stood on Auros's platform."
+
+msgid "long_noon_trial"
+msgstr "The Long Noon's trial begins: %1 stand in Auros's light."
+
+msgid "long_noon_trial_begins"
+msgstr "The trial begins. Lose all your lives and you are out."
+
+msgid "long_noon_victor"
+msgstr ""
+"Auros has judged: %1 stands victorious in the Long Noon. Lives left: %2."
+
+msgid "long_noon_you_won"
+msgstr "You have won The Long Noon!"
 
 msgid "loot_all_button"
 msgstr "Loot All"
@@ -24204,6 +25534,106 @@ msgstr "Open this conversation in its own chat window."
 
 msgid "pm_strip_title"
 msgstr "Messages"
+
+msgid "polymorph_channel_broken"
+msgstr "The change is broken. The potion is still yours."
+
+msgid "polymorph_channel_start"
+msgstr "You uncork the potion. Hold still: the change takes 30 seconds."
+
+msgid "polymorph_combat_death"
+msgstr "Violence tears the borrowed shape apart, and you with it."
+
+msgid "polymorph_end_body"
+msgstr ""
+"Ending the shape kills you: an ordinary death, and everything you carry can "
+"be looted. Bank your items first."
+
+msgid "polymorph_end_cancelled"
+msgstr "You hold on to the borrowed shape."
+
+msgid "polymorph_end_no"
+msgstr "Keep it"
+
+msgid "polymorph_end_refused"
+msgstr "This shape is not yours to end."
+
+msgid "polymorph_end_start"
+msgstr "Hold still: the borrowed shape is coming apart, and you with it."
+
+msgid "polymorph_end_title"
+msgstr "End the shape?"
+
+msgid "polymorph_end_yes"
+msgstr "End it"
+
+msgid "polymorph_equip_refused"
+msgstr "In this shape you can wield only what the shape brings with it."
+
+msgid "polymorph_expired"
+msgstr "The potion wears off: you are yourself again."
+
+msgid "polymorph_hud_cancel"
+msgstr "Cancel"
+
+msgid "polymorph_hud_end"
+msgstr "End shape"
+
+msgid "polymorph_hud_ending"
+msgstr ""
+"Ending the shape: you die when the bar fills. Move or press Cancel to stop."
+
+msgid "polymorph_hud_rule_end"
+msgstr "Travel, death or logging out ends the shape."
+
+msgid "polymorph_hud_rule_gear"
+msgstr ""
+"You keep your own weapons and spells; every hit deals the shape's set damage."
+
+msgid "polymorph_hud_rule_hit"
+msgstr "Another player's hit kills you: an ordinary death."
+
+msgid "polymorph_hud_rule_key"
+msgstr "%1 switches to the shape's next weapon."
+
+msgid "polymorph_hud_rule_ride"
+msgstr "No mounts, ships or siege engines in this shape."
+
+msgid "polymorph_hud_rule_unbound"
+msgstr "Bind Polymorph: switch weapon in Options to switch by key."
+
+msgid "polymorph_hud_switch"
+msgstr "Switch weapon"
+
+msgid "polymorph_hud_title"
+msgstr "Polymorphed: %1"
+
+msgid "polymorph_hud_weapon"
+msgstr "Weapon: %1"
+
+msgid "polymorph_potion_refused"
+msgstr "You cannot drink that right now."
+
+msgid "polymorph_potion_refused_channel"
+msgstr "You are already drinking a polymorph potion."
+
+msgid "polymorph_potion_refused_combat"
+msgstr "You cannot drink that while in PvP combat."
+
+msgid "polymorph_potion_refused_relic"
+msgstr "You cannot drink that while carrying a relic."
+
+msgid "polymorph_potion_refused_riding"
+msgstr "You cannot drink that while riding."
+
+msgid "polymorph_potion_refused_shape"
+msgstr "You already wear a borrowed shape."
+
+msgid "polymorph_ride_refused"
+msgstr "Nothing will carry you in this shape."
+
+msgid "polymorph_travel_ended"
+msgstr "The journey shakes the borrowed shape loose: you are yourself again."
 
 msgid "portal_warden_closed"
 msgstr "Not open:"

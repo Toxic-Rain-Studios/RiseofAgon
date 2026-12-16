@@ -5,6 +5,47 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid "desc_r_Conquest_Dragon_Heart"
+msgstr ""
+"Attackers destroy it with powder kegs; defenders mend it with Divine Essence "
+"from the towers."
+
+msgid "desc_r_Conquest_Essence_Dropped"
+msgstr "Defenders: walk onto it to pick it up."
+
+msgid "desc_r_Conquest_Essence_Spot"
+msgstr ""
+"Defenders: hold F for 15 seconds to draw Divine Essence, then hold F at the "
+"Dragon Heart to mend it (two mend one keg's damage)."
+
+msgid "desc_r_Conquest_Gate_Door"
+msgstr "Five powder kegs breach it."
+
+msgid "desc_r_Conquest_Gatehouse"
+msgstr "Ashaka's fortress. Its gate falls to five powder kegs."
+
+msgid "desc_r_Conquest_Keg_Dropped"
+msgstr "Attackers: press F to pick it up."
+
+msgid "desc_r_Conquest_Keg_Lit"
+msgstr "Defenders: press F to defuse it before it blows."
+
+msgid "desc_r_Conquest_Keg_Spot"
+msgstr ""
+"Attackers: press F to take a powder keg, then plant it at a gate or the "
+"Dragon Heart."
+
+msgid "desc_r_Conquest_Spawn_Platform"
+msgstr ""
+"Where Ashaka's defenders rise again, sealed in her dome. Step off to join "
+"the fight - there is no way back up."
+
+msgid "desc_r_Conquest_Tower_A"
+msgstr "Ashaka's fortress."
+
+msgid "desc_r_Conquest_Wall_Ramp"
+msgstr "Ashaka's fortress. The ramps inside lead up to the wall walk."
+
 msgid "display_name_Resource"
 msgstr "Resource"
 
@@ -1603,6 +1644,18 @@ msgstr "Bone Exarch"
 
 msgid "display_name_r_Bone Knight"
 msgstr "Bone Knight"
+
+msgid "display_name_r_Bone_Roll_Pile_Large"
+msgstr "Heap of Bones"
+
+msgid "display_name_r_Bone_Roll_Pile_Medium"
+msgstr "Bones"
+
+msgid "display_name_r_Bone_Roll_Pile_Small"
+msgstr "Bone"
+
+msgid "display_name_r_Bone_Roll_Skull"
+msgstr "Valdazeer's Skull"
 
 msgid "display_name_r_Boneblade"
 msgstr "Boneblade"
@@ -4157,6 +4210,9 @@ msgstr "Claw Blade"
 msgid "display_name_r_Clay"
 msgstr "Clay"
 
+msgid "display_name_r_Cleansing_Obstacle"
+msgstr "Lorathai's Wilds"
+
 msgid "display_name_r_Cleaver"
 msgstr "Cleaver"
 
@@ -4270,6 +4326,9 @@ msgstr "Conqueror"
 
 msgid "display_name_r_Conquest Markers"
 msgstr "Conquest Markers"
+
+msgid "display_name_r_Conquest_Fortress"
+msgstr "Ashaka's fortress"
 
 msgid "display_name_r_Conscript Bow"
 msgstr "Conscript Bow"
@@ -12446,6 +12505,21 @@ msgstr "Moderate Mana Potion"
 
 msgid "display_name_r_Potion Panacea"
 msgstr "Panacea Potion"
+
+msgid "display_name_r_Potion Polymorph Easy"
+msgstr "Polymorph Potion (Easy)"
+
+msgid "display_name_r_Potion Polymorph Hard"
+msgstr "Polymorph Potion (Hard)"
+
+msgid "display_name_r_Potion Polymorph Medium"
+msgstr "Polymorph Potion (Medium)"
+
+msgid "display_name_r_Potion Polymorph Very Easy"
+msgstr "Polymorph Potion (Very Easy)"
+
+msgid "display_name_r_Potion Polymorph Very Hard"
+msgstr "Polymorph Potion (Very Hard)"
 
 msgid "display_name_r_Potion Rejuvenation"
 msgstr "Potion of Rejuvenation"
@@ -23021,3 +23095,36 @@ msgstr "Zombie Shambler"
 
 msgid "display_name_r_zunder tombstone"
 msgstr "RIP Zunder Zolots"
+
+msgid "r_Conquest_Dragon_Heart"
+msgstr "Dragon Heart"
+
+msgid "r_Conquest_Essence_Dropped"
+msgstr "Dropped Divine Essence"
+
+msgid "r_Conquest_Essence_Spot"
+msgstr "Divine Essence"
+
+msgid "r_Conquest_Gate_Door"
+msgstr "Fortress Gate"
+
+msgid "r_Conquest_Gatehouse"
+msgstr "Gatehouse"
+
+msgid "r_Conquest_Keg_Dropped"
+msgstr "Dropped Powder Keg"
+
+msgid "r_Conquest_Keg_Lit"
+msgstr "Burning Powder Keg"
+
+msgid "r_Conquest_Keg_Spot"
+msgstr "Powder Kegs"
+
+msgid "r_Conquest_Spawn_Platform"
+msgstr "Ember Rock"
+
+msgid "r_Conquest_Tower_A"
+msgstr "Fortress Tower"
+
+msgid "r_Conquest_Wall_Ramp"
+msgstr "Fortress Wall"
