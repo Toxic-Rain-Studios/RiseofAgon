@@ -336,6 +336,11 @@ msgstr ""
 "Scarred iron plates and bone spikes over Raider red quilting, a fur collar "
 "at its neck and the chevron on its chanfron and pennant."
 
+msgid "cosmetic_desc_bluetail_runner_reindeer"
+msgstr ""
+"Antlers, harness bells and a red winter blanket. It once pulled the Yule "
+"sleigh."
+
 msgid "cosmetic_desc_bluetail_runner_trinity"
 msgstr ""
 "Battered steel barding over Trinity blue quilting, the three-pointed star on "
@@ -1615,6 +1620,9 @@ msgstr "Nagast Barded Bluetail Runner"
 
 msgid "cosmetic_name_bluetail_runner_raiders"
 msgstr "Raider Barded Bluetail Runner"
+
+msgid "cosmetic_name_bluetail_runner_reindeer"
+msgstr "Reindeer Bluetail"
 
 msgid "cosmetic_name_bluetail_runner_trinity"
 msgstr "Trinity Barded Bluetail Runner"
@@ -4467,6 +4475,15 @@ msgstr " "
 msgid "desc_r_Christmas Red Dye"
 msgstr ""
 "Express your style with this armor coloring dye. Cannot be used for research."
+
+msgid "desc_r_Christmas Wreath"
+msgstr ""
+"A wreath of evergreen, holly and pine cones tied with a red and gold bow."
+
+msgid "desc_r_Christmas Wreath Item"
+msgstr ""
+"A wreath of evergreen, holly and pine cones tied with a red and gold bow. "
+"Double-click to hang it in your home."
 
 msgid "desc_r_Ciel Fey"
 msgstr " "
@@ -9367,6 +9384,11 @@ msgstr "This figurine may be used to magically summon a garmir."
 msgid "desc_r_Figurine Headshot"
 msgstr "Summons a true metal cannon."
 
+msgid "desc_r_Figurine Holiday Sled"
+msgstr ""
+"Use it to set the Gift-Warden's sled of presents behind you. Walk, and it "
+"follows you to its Gift-Warden."
+
 msgid "desc_r_Figurine Horse"
 msgstr "This figurine may magically summon a horse."
 
@@ -11293,8 +11315,132 @@ msgstr " "
 msgid "desc_r_Hobgoblins"
 msgstr "Description of r_Hobgoblins"
 
+msgid "desc_r_Holiday Box of Ornaments"
+msgstr ""
+"A box of bright festive ornaments. Use at the camp Yule Tree to decorate its "
+"branches."
+
+msgid "desc_r_Holiday Brimstone"
+msgstr ""
+"Yellow brimstone for the bait fires. Carry it to a fire pit to light it."
+
+msgid "desc_r_Holiday Chain Link"
+msgstr "A heavy black link from a Krampus chain."
+
+msgid "desc_r_Holiday Coal Sled"
+msgstr "A heavy iron-shod sled loaded with black coal for the Krampus trap."
+
+msgid "desc_r_Holiday Empty Krampus Basket"
+msgstr "A battered wicker basket dropped at the end of Krampus's soot trail."
+
+msgid "desc_r_Holiday Festive Essence"
+msgstr ""
+"A shimmering phial of condensed Yule energy claimed from a Seidbound or Lava "
+"Golem."
+
 msgid "desc_r_Holiday Food"
 msgstr "Seasonal treats from holiday events."
+
+msgid "desc_r_Holiday Gingerbread Shield"
+msgstr "A round shield baked hard as oak and iced in the colours of Yule."
+
+msgid "desc_r_Holiday Gingerbread Table"
+msgstr ""
+"Warm spiced gingerbread cookies laid out to share. Press [F] to receive a 25-"
+"minute nourishment buff."
+
+msgid "desc_r_Holiday Hunt Trophy"
+msgstr "Proof of a beast that came for the bait and was put down."
+
+msgid "desc_r_Holiday Krampus Bait"
+msgstr ""
+"A pungent lure prepared by the Krampus Hunter to rebait the Great Snare."
+
+msgid "desc_r_Holiday Krampus Coal"
+msgstr ""
+"A lump of the black coal Krampus hands to the wicked. It smells of brimstone."
+
+msgid "desc_r_Holiday Lantern"
+msgstr "A sturdy winter lantern ready to be hung along the dark camp roads."
+
+msgid "desc_r_Holiday Naughty Page"
+msgstr "A torn page of the naughty list. The names are still legible."
+
+msgid "desc_r_Holiday Quest Credit"
+msgstr "Internal holiday quest objective credit."
+
+msgid "desc_r_Holiday Quest Gravestone"
+msgstr "Something in this grave is meant for you alone."
+
+msgid "desc_r_Holiday Quest Wreath"
+msgstr "A bitter evergreen wreath woven to mark the Krampus hunting grounds."
+
+msgid "desc_r_Holiday Raider Trophy"
+msgstr ""
+"A gilded Yule star-medallion adorned with frost crystal, holly berries, and "
+"crimson ribbon, stolen from the Gift-Warden's camp by winter raiders."
+
+msgid "desc_r_Holiday Reindeer Droppings"
+msgstr ""
+"Fresh reindeer droppings recovered at the end of the sleigh tracks. Proof of "
+"where the sleigh passed."
+
+msgid "desc_r_Holiday Ribbon"
+msgstr "A red ribbon with a little silver bell, torn from the camp's garlands."
+
+msgid "desc_r_Holiday Sled"
+msgstr "The Gift-Warden's sled, piled high with wrapped presents."
+
+msgid "desc_r_Holiday Sled Delivery Note"
+msgstr "The Gift-Warden's note that the sled of presents arrived whole."
+
+msgid "desc_r_Holiday Snowball Bag"
+msgstr ""
+"A festive fur-trimmed basket brimming with snowballs. Ready it and throw "
+"snowballs at other players; it never runs out."
+
+msgid "desc_r_Holiday Stolen Present"
+msgstr ""
+"A present the raiders carried off from the Gift-Warden's camp. Still tied "
+"with its ribbon."
+
+msgid "desc_r_Holiday Store Key"
+msgstr ""
+"One of the three keys to the Gift-Warden's store, taken back from the "
+"raiders."
+
+msgid "desc_r_Holiday Strand of Lights"
+msgstr ""
+"A glowing strand of festive lights. Use at the camp Yule Tree to drape its "
+"boughs."
+
+msgid "desc_r_Holiday Trap Bait"
+msgstr "Coal and bones in a sack: the bait for the Krampus trap."
+
+msgid "desc_r_Holiday Trap Chain"
+msgstr "A length of chain for the Krampus trap."
+
+msgid "desc_r_Holiday Trap Stake"
+msgstr "An iron-shod stake for the Krampus trap."
+
+msgid "desc_r_Holiday Wrapped Present Large"
+msgstr ""
+"A big holiday present, heavy with promise. Open it from your pack to see "
+"what is inside."
+
+msgid "desc_r_Holiday Wrapped Present Medium"
+msgstr ""
+"A holiday present of a decent size. Open it from your pack to see what is "
+"inside."
+
+msgid "desc_r_Holiday Wrapped Present Small"
+msgstr "A small holiday present. Open it from your pack to see what is inside."
+
+msgid "desc_r_Holiday Yule Log"
+msgstr "Seasoned Yule logs bound for the Great Campfire."
+
+msgid "desc_r_Holiday Yule Star"
+msgstr "A star of polished tin for the top of the Yule tree."
 
 msgid "desc_r_Hood Acolyte"
 msgstr "A hood that's popular among the acolytes of the watcher."
@@ -12836,6 +12982,17 @@ msgid "desc_r_Mahirim War Shield"
 msgstr ""
 "A large kite shield, decorated with traditional Mahirim colors and patterns."
 
+msgid "desc_r_Mahogany Christmas Tree"
+msgstr ""
+"A strange Agonian hybrid mahogany pine crossbreed tree. Press Use while "
+"targeting to equip a wood axe and harvest mahogany timber."
+
+msgid "desc_r_Mahogany Christmas Tree Item"
+msgstr ""
+"A strange Agonian hybrid mahogany pine crossbreed tree wound with festive "
+"lights. Double-click to plant it at your home, where it grows rich mahogany "
+"each day."
+
 msgid "desc_r_Mailbox"
 msgstr " "
 
@@ -13052,6 +13209,23 @@ msgstr " "
 
 msgid "desc_r_Marker Greaterstone"
 msgstr " "
+
+msgid "desc_r_Marker Holiday Gift Warden"
+msgstr "A holiday Gift-Warden with Yule quests."
+
+msgid "desc_r_Marker Holiday Krampus"
+msgstr "Marks where the Krampus World Boss has appeared."
+
+msgid "desc_r_Marker Holiday Krampus Hunter"
+msgstr ""
+"The Krampus Hunter, with quests for those who finished the Gift-Warden's "
+"tasks."
+
+msgid "desc_r_Marker Holiday Krampus Pillar"
+msgstr "An ice pillar that shelters one player from the Krampus Mist."
+
+msgid "desc_r_Marker Holiday Sleigh"
+msgstr "Tracks the active Yule Sleigh as it circles and drops presents."
 
 msgid "desc_r_Marker Kill"
 msgstr " "
@@ -20068,6 +20242,16 @@ msgstr " "
 msgid "desc_r_Yssam Sunset Item"
 msgstr "A painting with a nature motif. Double-click to place in your home."
 
+msgid "desc_r_Yuletide Hood"
+msgstr ""
+"A matching winter-blue velvet hood trimmed in gilded brocade and crimson "
+"lining."
+
+msgid "desc_r_Yuletide Robe"
+msgstr ""
+"An opulent winter-blue velvet robe woven with silver frost damask and "
+"burnished gold scrollwork."
+
 msgid "desc_r_Zombie"
 msgstr ""
 "Using the most twisted forms of necromantic magic, evil spellcasters "
@@ -20399,6 +20583,306 @@ msgstr " "
 msgid "desc_r_herbal salves"
 msgstr " delete when possible"
 
+msgid "desc_r_holiday_cape_lights"
+msgstr ""
+"A heavy cape hung with lanterns from the Krampus hunt. Their lights never go "
+"out."
+
+msgid "desc_r_holiday_cape_winter"
+msgstr ""
+"A simple red cape trimmed with white fur, given by the Gift-Warden to those "
+"who found presents in the wild after the Great Yule Fire."
+
+msgid "desc_r_holiday_coal_sack"
+msgstr "A sack of coal and ashes, the Krampus Hunter's bait."
+
+msgid "desc_r_holiday_drop_present_large_cube_blue"
+msgstr ""
+"A medium present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_large_cube_green"
+msgstr ""
+"A medium present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_large_cube_purple"
+msgstr ""
+"A medium present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_large_cube_red"
+msgstr ""
+"A medium present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_large_tiered_blue"
+msgstr ""
+"A large present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_large_tiered_green"
+msgstr ""
+"A large present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_large_tiered_purple"
+msgstr ""
+"A large present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_large_tiered_red"
+msgstr ""
+"A large present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_cube_blue"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_cube_green"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_cube_purple"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_cube_red"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_flat_blue"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_flat_green"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_flat_purple"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_flat_red"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_tall_blue"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_tall_green"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_tall_purple"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_drop_present_small_tall_red"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_giant_present"
+msgstr ""
+"A present the size of a cart, fallen from the Yule sleigh. It is about to "
+"burst open."
+
+msgid "desc_r_holiday_giant_present_open"
+msgstr ""
+"The giant present lies open. Everyone nearby may take one gift from it."
+
+msgid "desc_r_holiday_gift_parcel"
+msgstr ""
+"A parcel from the Gift-Warden, wrapped in red cloth and tied with ribbon."
+
+msgid "desc_r_holiday_gift_warden_driver"
+msgstr "The Gift Warden, driving the Yule sleigh."
+
+msgid "desc_r_holiday_gingerbread_plate"
+msgstr ""
+"Double click to place it in the world for all to feast on, unlimited uses "
+"during 15 minute window and then vanishes."
+
+msgid "desc_r_holiday_krampus"
+msgstr ""
+"The dread winter demon of Agon. Defeat him to claim his Horn and loot his "
+"fallen gift basket."
+
+msgid "desc_r_holiday_krampus_horn"
+msgstr ""
+"A twisted black horn, still warm. Proof that Krampus has been brought down."
+
+msgid "desc_r_holiday_krampus_mask"
+msgstr ""
+"A full-head rubber mask of Krampus himself: snarling fangs, lolling tongue, "
+"shaggy fur and curling horns. Worn on Krampusnacht to frighten naughty "
+"children."
+
+msgid "desc_r_holiday_krampus_slippers"
+msgstr ""
+"Soft red slippers with a fur cuff, little black horns and jingling bells. "
+"Warm toes, wicked heart."
+
+msgid "desc_r_holiday_lump_of_coal"
+msgstr ""
+"A lump of coal from the Yule sleigh. Someone has been naughty this year."
+
+msgid "desc_r_holiday_npc_body_giftwarden"
+msgstr ""
+
+msgid "desc_r_holiday_npc_body_krampushunter"
+msgstr ""
+
+msgid "desc_r_holiday_npc_body_krampushunter_niff"
+msgstr ""
+
+msgid "desc_r_holiday_npc_snow_mound"
+msgstr ""
+"A bank of packed snow dressed with candy canes, garland and wrapped presents."
+
+msgid "desc_r_holiday_pants_green"
+msgstr "Fine pants dyed festive green, with white fur cuffs."
+
+msgid "desc_r_holiday_pants_red"
+msgstr "Fine pants dyed festive red, with white fur cuffs."
+
+msgid "desc_r_holiday_pants_white"
+msgstr "Fine pants dyed festive white, with white fur cuffs."
+
+msgid "desc_r_holiday_parachute_large_open"
+msgstr "A festive parachute that carries a Yule present gently to the ground."
+
+msgid "desc_r_holiday_parachute_large_opening"
+msgstr "A festive parachute that carries a Yule present gently to the ground."
+
+msgid "desc_r_holiday_parachute_large_packed"
+msgstr "A festive parachute that carries a Yule present gently to the ground."
+
+msgid "desc_r_holiday_parachute_small_open"
+msgstr "A festive parachute that carries a Yule present gently to the ground."
+
+msgid "desc_r_holiday_parachute_small_opening"
+msgstr "A festive parachute that carries a Yule present gently to the ground."
+
+msgid "desc_r_holiday_parachute_small_packed"
+msgstr "A festive parachute that carries a Yule present gently to the ground."
+
+msgid "desc_r_holiday_present_large"
+msgstr ""
+"A large present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_present_small"
+msgstr ""
+"A small present dropped from the Yule sleigh. Everyone nearby may take one "
+"gift from it."
+
+msgid "desc_r_holiday_prop_krampus_basket"
+msgstr "A dark wicker basket carried by Krampus."
+
+msgid "desc_r_holiday_prop_krampus_chains"
+msgstr "Heavy iron chains rattled by Krampus."
+
+msgid "desc_r_holiday_prop_krampus_cleaver"
+msgstr "A jagged winter cleaver wielded by Krampus."
+
+msgid "desc_r_holiday_prop_krampus_coal"
+msgstr "A burning lump of underworld coal hurled by Krampus."
+
+msgid "desc_r_holiday_prop_krampus_head"
+msgstr "The horned visage of Krampus."
+
+msgid "desc_r_holiday_prop_krampus_warbell"
+msgstr "A black iron warbell carried by Krampus."
+
+msgid "desc_r_holiday_prop_shearsword"
+msgstr "A ceremonial winter shearsword."
+
+msgid "desc_r_holiday_prop_yule_tree"
+msgstr "A snow-dusted evergreen Yule tree."
+
+msgid "desc_r_holiday_quartermaster"
+msgstr ""
+"Eldrik Snowmantle, a hardy Yule quartermaster tending the wilderness "
+"delivery cabin."
+
+msgid "desc_r_holiday_reindeer"
+msgstr ""
+"A bluetail in reindeer harness, pulling the Yule sleigh through the winter "
+"sky."
+
+msgid "desc_r_holiday_reindeer_rednose"
+msgstr "The lead of the Yule sleigh team. Its nose glows red through the snow."
+
+msgid "desc_r_holiday_shirt_green"
+msgstr ""
+"A fine shirt dyed festive green, trimmed with white fur at the collar, hem "
+"and cuffs."
+
+msgid "desc_r_holiday_shirt_red"
+msgstr ""
+"A fine shirt dyed festive red, trimmed with white fur at the collar, hem and "
+"cuffs."
+
+msgid "desc_r_holiday_shirt_white"
+msgstr ""
+"A fine shirt dyed festive white, trimmed with white fur at the collar, hem "
+"and cuffs."
+
+msgid "desc_r_holiday_skin_scroll_frostribbon_blade"
+msgstr "Use to unlock the Frostribbon Blade skin for your account."
+
+msgid "desc_r_holiday_skin_scroll_holly_bow"
+msgstr "Use to unlock the Holly Bow skin for your account."
+
+msgid "desc_r_holiday_skin_scroll_krampus_greatsword"
+msgstr "Use to unlock the Krampus Greatsword skin for your account."
+
+msgid "desc_r_holiday_skin_scroll_yulewood_staff"
+msgstr "Use to unlock the Yulewood Staff skin for your account."
+
+msgid "desc_r_holiday_skin_scrolls"
+msgstr ""
+
+msgid "desc_r_holiday_sleigh"
+msgstr ""
+"A sleigh drawn through the winter sky by bluetails in reindeer harness, its "
+"sack heavy with gifts."
+
+msgid "desc_r_holiday_snow_globe"
+msgstr ""
+"A glass globe on a turned wooden base, holding a tiny snowy spruce. Shake it "
+"and the snow falls again."
+
+msgid "desc_r_holiday_title_scroll_festive_executioner"
+msgstr ""
+"Double-click to unlock the suffix title \"the Festive Executioner\" across "
+"your account. Untradable, bankable. Awarded for defeating Krampus and "
+"claiming his Horn in the Lawless Yule 2026 questline."
+
+msgid "desc_r_holiday_title_scroll_winter_herald"
+msgstr ""
+"Double-click to unlock the suffix title \"the Winter Herald\" across your "
+"account. Untradable, bankable. Awarded for finding presents in the world in "
+"the last quest of the Lawful Yule 2026 questline."
+
+msgid "desc_r_holiday_title_scrolls"
+msgstr ""
+
 msgid "desc_r_i11 chest for names list"
 msgstr " "
 
@@ -20507,6 +20991,16 @@ msgstr " "
 
 msgid "desc_r_large trade pack"
 msgstr "A large resource sack used to start the Orshak route."
+
+msgid "desc_r_lawful_yule_2026"
+msgstr ""
+"Lawful Yule 2026 quests offered by Gift-Warden Frostbeard outside Sanguine, "
+"Flaming Skull, and Shoal."
+
+msgid "desc_r_lawless_yule_2026"
+msgstr ""
+"Lawless Yule 2026 Krampus-hunting quests offered at Whiteview and Simiran "
+"(open to all races)."
 
 msgid "desc_r_lesser essence"
 msgstr ""
@@ -31221,6 +31715,9 @@ msgstr "Figurine Garmir"
 msgid "r_Figurine Headshot"
 msgstr "Figurine Headshot"
 
+msgid "r_Figurine Holiday Sled"
+msgstr "Gift Sled Figurine"
+
 msgid "r_Figurine Horse"
 msgstr "Figurine Horse"
 
@@ -32712,8 +33209,125 @@ msgstr "Hobgoblin Veteran"
 msgid "r_Hobgoblins"
 msgstr "Hobgoblins"
 
+msgid "r_Holiday Box of Ornaments"
+msgstr "Box of Holiday Ornaments"
+
+msgid "r_Holiday Brimstone"
+msgstr "Brimstone Lump"
+
+msgid "r_Holiday Chain Link"
+msgstr "Krampus Chain Link"
+
+msgid "r_Holiday Coal Sled"
+msgstr "Coal Sled"
+
+msgid "r_Holiday Empty Krampus Basket"
+msgstr "Empty Krampus Basket"
+
+msgid "r_Holiday Festive Essence"
+msgstr "Festive Essence"
+
 msgid "r_Holiday Food"
 msgstr "Holiday Food"
+
+msgid "r_Holiday Giant Present"
+msgstr "Giant Present"
+
+msgid "r_Holiday Giant Present Open"
+msgstr "Opened Giant Present"
+
+msgid "r_Holiday Gingerbread Shield"
+msgstr "Gingerbread Bulwark"
+
+msgid "r_Holiday Gingerbread Table"
+msgstr "Gingerbread Cookie Table"
+
+msgid "r_Holiday Hunt Trophy"
+msgstr "Hunter's Token"
+
+msgid "r_Holiday Krampus"
+msgstr "Krampus"
+
+msgid "r_Holiday Krampus Bait"
+msgstr "Krampus Bait"
+
+msgid "r_Holiday Krampus Coal"
+msgstr "Krampus Coal"
+
+msgid "r_Holiday Lantern"
+msgstr "Holiday Lantern"
+
+msgid "r_Holiday Lump of Coal"
+msgstr "Lump of Coal"
+
+msgid "r_Holiday Naughty Page"
+msgstr "Page of the Naughty List"
+
+msgid "r_Holiday Quest Credit"
+msgstr "Holiday Quest Credit"
+
+msgid "r_Holiday Quest Gravestone"
+msgstr "Gravestone"
+
+msgid "r_Holiday Quest Wreath"
+msgstr "Holiday Quest Wreath"
+
+msgid "r_Holiday Raider Trophy"
+msgstr "Stolen Yule Charm"
+
+msgid "r_Holiday Reindeer Droppings"
+msgstr "Reindeer Droppings"
+
+msgid "r_Holiday Ribbon"
+msgstr "Red Yule Ribbon"
+
+msgid "r_Holiday Sled"
+msgstr "Gift Sled"
+
+msgid "r_Holiday Sled Delivery Note"
+msgstr "Sled Delivery Note"
+
+msgid "r_Holiday Sleigh"
+msgstr "Yule Sleigh"
+
+msgid "r_Holiday Sleigh Portal"
+msgstr "Yule Portal"
+
+msgid "r_Holiday Snowball Bag"
+msgstr "Snowball Basket"
+
+msgid "r_Holiday Stolen Present"
+msgstr "Stolen Present"
+
+msgid "r_Holiday Store Key"
+msgstr "Gift Store Key"
+
+msgid "r_Holiday Strand of Lights"
+msgstr "Strand of Holiday Lights"
+
+msgid "r_Holiday Trap Bait"
+msgstr "Sack of Bait"
+
+msgid "r_Holiday Trap Chain"
+msgstr "Trap Chain"
+
+msgid "r_Holiday Trap Stake"
+msgstr "Trap Stake"
+
+msgid "r_Holiday Wrapped Present Large"
+msgstr "Large Wrapped Present"
+
+msgid "r_Holiday Wrapped Present Medium"
+msgstr "Medium Wrapped Present"
+
+msgid "r_Holiday Wrapped Present Small"
+msgstr "Small Wrapped Present"
+
+msgid "r_Holiday Yule Log"
+msgstr "Holiday Yule Logs"
+
+msgid "r_Holiday Yule Star"
+msgstr "Yule Star"
 
 msgid "r_Hood Acolyte"
 msgstr "Hood Acolyte"
@@ -33179,6 +33793,12 @@ msgstr "Lava Red Dye"
 
 msgid "r_Lava Red Pigment"
 msgstr "Lava Red Pigment"
+
+msgid "r_Lawful Yule 2026"
+msgstr "Lawful Yule 2026"
+
+msgid "r_Lawless Yule 2026"
+msgstr "Lawless Yule 2026"
 
 msgid "r_Leafblade"
 msgstr "Leafblade"
@@ -33729,6 +34349,12 @@ msgstr "Mahirim Two-handed Sword"
 msgid "r_Mahirim War Shield"
 msgstr "Mahirim War Shield"
 
+msgid "r_Mahogany Christmas Tree"
+msgstr "2026 Yule Mahogany Christmas Tree"
+
+msgid "r_Mahogany Christmas Tree Item"
+msgstr "Mahogany Christmas Tree"
+
 msgid "r_Mailbox"
 msgstr "Mailbox"
 
@@ -33864,6 +34490,18 @@ msgstr "Marker Gather"
 
 msgid "r_Marker Greaterstone"
 msgstr "Marker Greaterstone"
+
+msgid "r_Marker Holiday Gift Warden"
+msgstr "Gift-Warden"
+
+msgid "r_Marker Holiday Krampus"
+msgstr "Krampus"
+
+msgid "r_Marker Holiday Krampus Hunter"
+msgstr "Krampus Hunter"
+
+msgid "r_Marker Holiday Sleigh"
+msgstr "Yule Sleigh"
 
 msgid "r_Marker Kill"
 msgstr "Marker Kill"
@@ -39853,6 +40491,12 @@ msgstr "Yssam Sunset"
 msgid "r_Yssam Sunset Item"
 msgstr "Yssam Sunset Item"
 
+msgid "r_Yuletide Hood"
+msgstr "Yuletide Hood"
+
+msgid "r_Yuletide Robe"
+msgstr "Yuletide Robe"
+
 msgid "r_Zombie"
 msgstr "Zombie"
 
@@ -40098,6 +40742,78 @@ msgstr "h20 magic gravestone"
 
 msgid "r_herbal salves"
 msgstr "herbal salves"
+
+msgid "r_holiday_cape_lights"
+msgstr "Krampusnacht Lantern Cape"
+
+msgid "r_holiday_cape_winter"
+msgstr "Winterhold Cape"
+
+msgid "r_holiday_coal_sack"
+msgstr "Sack of Coal"
+
+msgid "r_holiday_gift_parcel"
+msgstr "Yule Parcel"
+
+msgid "r_holiday_gingerbread_plate"
+msgstr "Gingerbread Cookie Table"
+
+msgid "r_holiday_krampus_horn"
+msgstr "Horn of Krampus"
+
+msgid "r_holiday_krampus_mask"
+msgstr "Krampus Mask"
+
+msgid "r_holiday_krampus_slippers"
+msgstr "Krampus Slippers"
+
+msgid "r_holiday_npc_body_giftwarden"
+msgstr "Frostbeard the Gift-Warden"
+
+msgid "r_holiday_npc_body_krampushunter"
+msgstr "Nix Blackbell the Krampus Hunter"
+
+msgid "r_holiday_npc_body_krampushunter_niff"
+msgstr "Rimefang the Frost-Stalker"
+
+msgid "r_holiday_npc_snow_mound"
+msgstr "Yuletide Snowbank"
+
+msgid "r_holiday_quartermaster"
+msgstr "Eldrik Snowmantle"
+
+msgid "r_holiday_skin_scroll_frostribbon_blade"
+msgstr "Frostribbon Blade"
+
+msgid "r_holiday_skin_scroll_gingerbread_shield"
+msgstr "Gingerbread Bulwark"
+
+msgid "r_holiday_skin_scroll_holly_bow"
+msgstr "Holly Bow"
+
+msgid "r_holiday_skin_scroll_krampus_greatsword"
+msgstr "Krampus Greatsword"
+
+msgid "r_holiday_skin_scroll_yulewood_staff"
+msgstr "Yulewood Staff"
+
+msgid "r_holiday_skin_scrolls"
+msgstr "Holiday Skin Scrolls"
+
+msgid "r_holiday_title_festive_executioner"
+msgstr "The Festive Executioner"
+
+msgid "r_holiday_title_scroll_festive_executioner"
+msgstr "Title Scroll: the Festive Executioner"
+
+msgid "r_holiday_title_scroll_winter_herald"
+msgstr "Title Scroll: the Winter Herald"
+
+msgid "r_holiday_title_scrolls"
+msgstr "Holiday Title Scrolls"
+
+msgid "r_holiday_title_yulebringer"
+msgstr "The Winter Herald"
 
 msgid "r_i11 chest for names list"
 msgstr "i11 chest for names list"

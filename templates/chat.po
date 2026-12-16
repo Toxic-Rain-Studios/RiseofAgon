@@ -15154,6 +15154,131 @@ msgstr "Mana per second"
 msgid "food_rate_stamina_per_second"
 msgstr "Stamina per second"
 
+msgid "holiday_dir_east"
+msgstr "east"
+
+msgid "holiday_dir_north"
+msgstr "north"
+
+msgid "holiday_dir_northeast"
+msgstr "northeast"
+
+msgid "holiday_dir_northwest"
+msgstr "northwest"
+
+msgid "holiday_dir_south"
+msgstr "south"
+
+msgid "holiday_dir_southeast"
+msgstr "southeast"
+
+msgid "holiday_dir_southwest"
+msgstr "southwest"
+
+msgid "holiday_dir_unknown"
+msgstr "heart"
+
+msgid "holiday_dir_west"
+msgstr "west"
+
+msgid "holiday_krampus_announce"
+msgstr ""
+"[Yule] Bells are ringing in the dark. Krampus will rise in %1 minutes in the "
+"%3 of %2. The wicked should hide."
+
+msgid "holiday_krampus_escaped"
+msgstr ""
+"[Yule] Krampus has slipped back into the dark with his sack. He will return."
+
+msgid "holiday_krampus_risen"
+msgstr ""
+"[Yule] Krampus has risen in the %2 of %1! Bring him down and take his horns."
+
+msgid "holiday_marker_krampus_live"
+msgstr "Krampus"
+
+msgid "holiday_marker_krampus_soon"
+msgstr "Krampus (Arriving)"
+
+msgid "holiday_marker_sleigh_live"
+msgstr "Yule Sleigh"
+
+msgid "holiday_marker_sleigh_soon"
+msgstr "Yule Sleigh (Arriving)"
+
+msgid "holiday_sleigh_drop_soon"
+msgstr ""
+"[Yule] Sleigh bells on the wind! The Yule sleigh will drop gifts over the %3 "
+"of %2 in %1 minutes."
+
+msgid "holiday_sleigh_drop_starting"
+msgstr "[Yule] The Yule sleigh is starting to drop gifts over the %2 of %1!"
+
+msgid "holiday_test_cleared"
+msgstr "[Holiday test] Cleared: %1 (run the same command again to spawn it)"
+
+msgid "holiday_test_done"
+msgstr "[Holiday test] Done: %1"
+
+msgid "holiday_test_failed"
+msgstr "[Holiday test] Could not do \"%1\": %2"
+
+msgid "holiday_test_reason_bad_item"
+msgstr "no such item or skin scroll"
+
+msgid "holiday_test_reason_bad_tile"
+msgstr "no such tile (use an id like e12)"
+
+msgid "holiday_test_reason_busy"
+msgstr "that event is already running"
+
+msgid "holiday_test_reason_no_resource"
+msgstr "that resource is not in the data"
+
+msgid "holiday_test_reason_not_ready"
+msgstr "the holiday events are not ready yet (switch off, or no position)"
+
+msgid "holiday_test_reason_npc_kind"
+msgstr ""
+"use: npc giftwarden, npc krampushunter (add mound to stand it on a snow "
+"mound) or npc clear"
+
+msgid "holiday_test_reason_npc_none"
+msgstr "no test holiday NPCs to clear on this node"
+
+msgid "holiday_test_reason_snow_mode"
+msgstr "use snow on, off, fall or auto"
+
+msgid "holiday_test_reason_unknown"
+msgstr "unknown action"
+
+msgid "holiday_test_state_announced"
+msgstr "announced"
+
+msgid "holiday_test_state_finding"
+msgstr "looking for a spot"
+
+msgid "holiday_test_state_idle"
+msgstr "idle (admin command only)"
+
+msgid "holiday_test_state_live"
+msgstr "live"
+
+msgid "holiday_test_state_surveying"
+msgstr "surveying its flight"
+
+msgid "holiday_test_status"
+msgstr ""
+"[Holiday test] Krampus: %1. Sleigh: %2. Test timers: %3. Presents out: %4."
+
+msgid "holiday_test_usage"
+msgstr ""
+"[Holiday test] /holiday_test sleigh [here|<tile id>] | krampus | present "
+"small|large [height] | spawn \"<resource>\" | give [qty] \"<item>\" or "
+"<scroll>:<skin> | npc giftwarden|krampushunter [mound] | npc clear | snow on|"
+"off|fall|auto | timers on|off | status (sleigh, krampus, present, spawn and "
+"npc toggle: the same command again clears it)"
+
 msgid "incense_active"
 msgstr "Your clan's invocation is already active. Incense cannot extend it."
 

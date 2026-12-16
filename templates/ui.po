@@ -179,6 +179,9 @@ msgstr "Health Gain"
 msgid "Health Max"
 msgstr "Maximum Health"
 
+msgid "Holiday Cold"
+msgstr "Cold"
+
 #. Attribute label inserted into combat boost/damage/drain/heal notifications.
 #. The key is the registered SFAttributeTypes name; preserve it exactly.
 #. Translate the label, informed by listed effect names.
@@ -437,6 +440,9 @@ msgstr "Willpower"
 
 msgid "Witchcraft Transmutation"
 msgstr "Witchcraft Transmutation"
+
+msgid "Yule Damage"
+msgstr "Yule Damage"
 
 msgid "abilities_detail_active"
 msgstr "Active"
@@ -7923,6 +7929,12 @@ msgstr "Clan tax %1% (%2): %3 gold. Total: %4 gold"
 msgid "decline"
 msgstr "Decline"
 
+msgid "desc_Holiday Cold"
+msgstr "Hit by a snowball. Brrr!"
+
+msgid "desc_Yule Damage"
+msgstr "Festive Yule snowball damage. Deals 15 flat damage to players only."
+
 msgid "desc_skin_black_sun_of_nagast"
 msgstr ""
 "Crimson enamel, a violet ring and the black sun of the Scourge of Nagast "
@@ -8052,6 +8064,20 @@ msgid "desc_skin_gutripper"
 msgstr ""
 "Hammered iron, a crescent moon cut through the blade, bone tusks and the red "
 "hand of the Savage Raiders adorn this one-handed sword skin."
+
+msgid "desc_skin_holiday_frostribbon_blade"
+msgstr "A winter blade bound in frost-tipped crimson ribbon."
+
+msgid "desc_skin_holiday_holly_bow"
+msgstr "A bow wrapped in glossy holly leaves and bright winter berries."
+
+msgid "desc_skin_holiday_krampus_greatsword"
+msgstr ""
+"A heavy iron greatsword forged for Krampusnacht, etched with frost and "
+"chains."
+
+msgid "desc_skin_holiday_yulewood_staff"
+msgstr "A gnarled Yulewood staff crowned with frosted boughs."
 
 msgid "desc_skin_justicebringer_cinder_judgment"
 msgstr ""
@@ -13010,6 +13036,1103 @@ msgstr "VULNERABILITY"
 msgid "holding_vulnerability_schedule"
 msgstr "Vulnerable daily %1 (%2)"
 
+msgid "holiday_compass_east"
+msgstr "East"
+
+msgid "holiday_compass_north"
+msgstr "North"
+
+msgid "holiday_compass_northeast"
+msgstr "Northeast"
+
+msgid "holiday_compass_northwest"
+msgstr "Northwest"
+
+msgid "holiday_compass_south"
+msgstr "South"
+
+msgid "holiday_compass_southeast"
+msgstr "Southeast"
+
+msgid "holiday_compass_southwest"
+msgstr "Southwest"
+
+msgid "holiday_compass_west"
+msgstr "West"
+
+msgid "holiday_food_regen_bonus_health"
+msgstr "Health Regen Bonus (per Second)"
+
+msgid "holiday_food_regen_bonus_mana"
+msgstr "Mana Regen Bonus (per Second)"
+
+msgid "holiday_food_regen_bonus_stamina"
+msgstr "Stamina Regen Bonus (per Second)"
+
+msgid "holiday_food_regen_short_health"
+msgstr "HP Regen"
+
+msgid "holiday_food_regen_short_mana"
+msgstr "Mana Regen"
+
+msgid "holiday_food_regen_short_stamina"
+msgstr "Stamina Regen"
+
+msgid "holiday_food_total_bonus_health"
+msgstr "Total Health Bonus"
+
+msgid "holiday_food_total_bonus_mana"
+msgstr "Total Mana Bonus"
+
+msgid "holiday_food_total_bonus_stamina"
+msgstr "Total Stamina Bonus"
+
+msgid "holiday_giftwarden_ignores_you"
+msgstr ""
+"The Gift Warden ignores you. You get the feeling you should seek him out in "
+"your own homelands."
+
+msgid "holiday_giftwarden_wrong_flamingskull"
+msgstr ""
+"Frostbeard shakes his head. \"Your people celebrate Yule at Flaming Skull! "
+"Seek the Gift-Warden camp outside Flaming Skull to begin or continue your "
+"Lawful Yule quests.\""
+
+msgid "holiday_giftwarden_wrong_sanguine"
+msgstr ""
+"Frostbeard shakes his head. \"Your people celebrate Yule at Sanguine! Seek "
+"the Gift-Warden camp outside Sanguine to begin or continue your Lawful Yule "
+"quests.\""
+
+msgid "holiday_giftwarden_wrong_shoal"
+msgstr ""
+"Frostbeard shakes his head. \"Your people celebrate Yule at Shoal! Seek the "
+"Gift-Warden camp outside Shoal to begin or continue your Lawful Yule quests."
+"\""
+
+msgid "holiday_gingerbread_duration"
+msgstr "25m"
+
+msgid "holiday_gingerbread_table_enjoy"
+msgstr ""
+"You enjoy spiced gingerbread from the cookie table! (25-minute Festive "
+"Gingerbread nourishment buff)"
+
+msgid "holiday_gingerbread_table_need_on_foot"
+msgstr "You must be alive and on foot to set down a Gingerbread Cookie Table."
+
+msgid "holiday_gingerbread_table_placed"
+msgstr ""
+"You set out a festive Gingerbread Cookie Table! Anyone may press [F] on it "
+"for a 25-minute Festive Gingerbread nourishment buff."
+
+msgid "holiday_krampus_arena_demonic_cold"
+msgstr "DEMONIC COLD (75%)!"
+
+msgid "holiday_krampus_arena_enraged_text"
+msgstr "His attacks grow faster in his final fury!"
+
+msgid "holiday_krampus_arena_enraged_title"
+msgstr "KRAMPUS IS ENRAGED (10%)!"
+
+msgid "holiday_krampus_arena_glacial_text"
+msgstr "25% Max HP blizzard blast incoming!"
+
+msgid "holiday_krampus_arena_glacial_title"
+msgstr "KRAMPUS GATHERS A GLACIAL SNOWSTORM!"
+
+msgid "holiday_krampus_arena_mist_text"
+msgstr ""
+"Freezing frost is rising! Climb an ice pillar - each pillar holds only one, "
+"and sinks if two climb it."
+
+msgid "holiday_krampus_arena_mist_title"
+msgstr "KRAMPUS SUMMONS THE KRAMPUS MIST!"
+
+msgid "holiday_krampus_arena_phase2_title"
+msgstr "KRAMPUS ENTERS PHASE 2 (75%) - DEMONIC COLD!"
+
+msgid "holiday_krampus_arena_phase3_title"
+msgstr "KRAMPUS ENTERS PHASE 3 (50%) - YULETIDE FROSTBITE!"
+
+msgid "holiday_krampus_arena_phase4_title"
+msgstr "KRAMPUS ENTERS PHASE 4 (25%) - WHITEOUT SNOWSTORM!"
+
+msgid "holiday_krampus_arena_phase_retreat"
+msgstr ""
+"He retreats to the center shielded by winter magic! Prepare to seek shelter!"
+
+msgid "holiday_krampus_arena_sky_barrage_text"
+msgstr ""
+"Stay by the Yule Campfire or dodge the shadows! Blizzard deals 3% Max HP/sec!"
+
+msgid "holiday_krampus_arena_sky_barrage_title"
+msgstr "SKY SNOWBALL BARRAGE & BITING BLIZZARD (15s)!"
+
+msgid "holiday_krampus_arena_whiteout_snowstorm"
+msgstr "WHITEOUT SNOWSTORM (25%)!"
+
+msgid "holiday_krampus_arena_yuletide_frostbite"
+msgstr "YULETIDE FROSTBITE (50%)!"
+
+msgid "holiday_krampus_awakens"
+msgstr "Krampus will soon awaken in %1 in %2 minutes!"
+
+msgid "holiday_krampus_awakens_one"
+msgstr "Krampus will soon awaken in %1 in 1 minute!"
+
+msgid "holiday_krampus_campfire_ignites"
+msgstr ""
+"A roaring Yule Campfire ignites inside the ward! Reach it within 5 seconds "
+"to shelter from Krampus's storm!"
+
+msgid "holiday_krampus_campfire_ignites_at"
+msgstr ""
+"A roaring Yule Campfire ignites inside the ward! Reach it within 5 seconds "
+"to shelter from Krampus's storm! (~%1m %2 of center)"
+
+msgid "holiday_krampus_campfire_shields"
+msgstr ""
+"The roaring Yule Campfire shields you from Krampus's deadly winter storm!"
+
+msgid "holiday_krampus_cast_basket_smash"
+msgstr "Basket Smash"
+
+msgid "holiday_krampus_cast_bell_cyclone"
+msgstr "Bell Cyclone"
+
+msgid "holiday_krampus_cast_birch_hex"
+msgstr "Birch Hex"
+
+msgid "holiday_krampus_cast_blizzard_nova"
+msgstr "Blizzard Nova"
+
+msgid "holiday_krampus_cast_brimstone_uppercut"
+msgstr "Brimstone Uppercut"
+
+msgid "holiday_krampus_cast_chain_hook"
+msgstr "Chain Hook"
+
+msgid "holiday_krampus_cast_chain_lash"
+msgstr "Chain Lash"
+
+msgid "holiday_krampus_cast_claw_flurry"
+msgstr "Claw Flurry"
+
+msgid "holiday_krampus_cast_cleaver_slam"
+msgstr "Cleaver Slam"
+
+msgid "holiday_krampus_cast_coal_magma_bombs"
+msgstr "Coal Magma Bombs"
+
+msgid "holiday_krampus_cast_cursed_presents"
+msgstr "Cursed Presents"
+
+msgid "holiday_krampus_cast_frost_roar"
+msgstr "Frost Roar"
+
+msgid "holiday_krampus_cast_frostbite"
+msgstr "Yuletide Frostbite"
+
+msgid "holiday_krampus_cast_grapple_slam"
+msgstr "Grapple Slam"
+
+msgid "holiday_krampus_cast_hailstorm"
+msgstr "Hailstorm"
+
+msgid "holiday_krampus_cast_hoof_quake"
+msgstr "Hoof Quake"
+
+msgid "holiday_krampus_cast_horned_charge"
+msgstr "Horned Charge"
+
+msgid "holiday_krampus_cast_ice_lances"
+msgstr "Ice Lances"
+
+msgid "holiday_krampus_cast_leap_crash"
+msgstr "Leap Crash"
+
+msgid "holiday_krampus_cast_rolling_snowballs"
+msgstr "Rolling Snowballs"
+
+msgid "holiday_krampus_cast_soot_rain"
+msgstr "Soot Rain"
+
+msgid "holiday_krampus_cast_thrown_cleaver"
+msgstr "Thrown Cleaver"
+
+msgid "holiday_krampus_cast_yule_cataclysm"
+msgstr "Yule Cataclysm"
+
+msgid "holiday_krampus_defeated"
+msgstr ""
+"Krampus has been defeated and has returned to the underworld to regain his "
+"power."
+
+msgid "holiday_krampus_reward"
+msgstr ""
+"Krampus Participation Reward (%1% contribution) added to your backpack: %2!"
+
+msgid "holiday_krampus_reward_frost_wyrm_scroll"
+msgstr "Frost Wyrm Glider Skin Scroll"
+
+msgid "holiday_krampus_reward_item"
+msgstr "%1x %2"
+
+msgid "holiday_krampus_reward_onscreen"
+msgstr "Krampus Reward (%1% contribution): %2"
+
+msgid "holiday_krampus_reward_reindeer_scroll"
+msgstr "Reindeer Bluetail Mount Skin Scroll"
+
+msgid "holiday_krampus_reward_separator"
+msgstr ", "
+
+msgid "holiday_krampus_risen_in"
+msgstr "Krampus has risen in %1!"
+
+msgid "holiday_krampus_shielded"
+msgstr "Krampus is shielded by winter magic!"
+
+msgid "holiday_krampus_ward_already_inside"
+msgstr ""
+"You are already inside Krampus's Rime Ward (walk out freely whenever you "
+"wish)."
+
+msgid "holiday_krampus_ward_attacker_outside"
+msgstr ""
+"Krampus's Rime Ward blocks attacks from outside! Press [F] at the barrier to "
+"tear your way inside (15s)."
+
+msgid "holiday_krampus_ward_cast_title"
+msgstr "Tearing the Rime Ward"
+
+msgid "holiday_krampus_ward_dismount"
+msgstr "Dismount before tearing through Krampus's Rime Ward."
+
+msgid "holiday_krampus_ward_interact_hint"
+msgstr "[F] - Tear Through the Rime Ward (15s)"
+
+msgid "holiday_krampus_ward_krampus_outside"
+msgstr "Krampus is outside his Rime Ward - lure him back inside to damage him!"
+
+msgid "holiday_krampus_ward_move_closer"
+msgstr ""
+"Move closer to the outer edge of Krampus's Rime Ward to tear through it."
+
+msgid "holiday_krampus_ward_none_nearby"
+msgstr "There is no Krampus Rime Ward nearby."
+
+msgid "holiday_krampus_ward_open"
+msgstr ""
+"Krampus's Rime Ward in %1 can now be breached! Krampus awaits inside (%2 "
+"minutes remaining)."
+
+msgid "holiday_krampus_ward_open_one"
+msgstr ""
+"Krampus's Rime Ward in %1 can now be breached! Krampus awaits inside (1 "
+"minute remaining)."
+
+msgid "holiday_krampus_ward_repels"
+msgstr ""
+"Krampus's Rime Ward repels you! Press [F] at the barrier to tear your way "
+"inside (15s)."
+
+msgid "holiday_krampus_ward_sealed"
+msgstr "The Rime Ward is sealed until Krampus arrives!"
+
+msgid "holiday_krampus_ward_tear_cancel_damage"
+msgstr "Tearing through Krampus's Rime Ward interrupted by damage!"
+
+msgid "holiday_krampus_ward_tear_cancel_move"
+msgstr "Tearing through Krampus's Rime Ward cancelled (you moved)."
+
+msgid "holiday_krampus_ward_tear_cancelled"
+msgstr "Tearing through Krampus's Rime Ward cancelled."
+
+msgid "holiday_krampus_ward_tear_complete"
+msgstr "You tear through Krampus's Rime Ward and walk into the frost arena!"
+
+msgid "holiday_krampus_ward_tear_hint"
+msgstr "Tear Through the Rime Ward (15s)"
+
+msgid "holiday_krampus_ward_tear_start"
+msgstr "Tearing the Rime Ward (15s - do not move)..."
+
+msgid "holiday_krampus_ward_walk_out"
+msgstr ""
+"You have left Krampus's Rime Ward. You must tear through the barrier (15s) "
+"to re-enter."
+
+msgid "holiday_marker_krampus_pillar"
+msgstr "Ice Pillar"
+
+msgid "holiday_marker_sleigh_lawful_live"
+msgstr "Lawful Yule Sleigh"
+
+msgid "holiday_marker_sleigh_lawful_soon"
+msgstr "Lawful Yule Sleigh (Arriving)"
+
+msgid "holiday_marker_sleigh_lawless_live"
+msgstr "Lawless Yule Sleigh"
+
+msgid "holiday_marker_sleigh_lawless_soon"
+msgstr "Lawless Yule Sleigh (Arriving)"
+
+msgid "holiday_prog_bait_fires"
+msgstr "Bait Fires Lit: %1 / %2"
+
+msgid "holiday_prog_beacon_lit"
+msgstr "Beacon Lit: %1 / %2"
+
+msgid "holiday_prog_bells_collected"
+msgstr "Black Bells Collected: %1 / %2"
+
+msgid "holiday_prog_coal_delivered"
+msgstr "Coal Sacks Delivered: %1 / %2"
+
+msgid "holiday_prog_firepits_lit"
+msgstr "Fire Pits Relit: %1 / %2"
+
+msgid "holiday_prog_great_fire"
+msgstr "Great Campfire Lit: %1 / %2"
+
+msgid "holiday_prog_hunt_kills"
+msgstr "Snowclans or Minotaurs Slain: %1 / %2"
+
+msgid "holiday_prog_krampus_soot"
+msgstr "Krampus Soot Collected: %1 / %2"
+
+msgid "holiday_prog_lanterns_placed"
+msgstr "Lanterns Placed: %1 / %2"
+
+msgid "holiday_prog_parcels_delivered"
+msgstr "Parcels Delivered: %1 / %2"
+
+msgid "holiday_prog_presents_retrieved"
+msgstr "Presents Collected: %1 / %2"
+
+msgid "holiday_prog_snare_baited"
+msgstr "Great Snare Rebaited: %1 / %2"
+
+msgid "holiday_prog_trap_built"
+msgstr "Trap Pieces Placed: %1 / %2"
+
+msgid "holiday_prog_tree_decorated"
+msgstr "Tree Decorations Placed: %1 / %2"
+
+msgid "holiday_prog_world_presents"
+msgstr "Presents found in the world: %1 / %2"
+
+msgid "holiday_prog_wreaths_placed"
+msgstr "Holiday Wreaths Placed: %1 / %2"
+
+msgid "holiday_quest_action_collect_basket"
+msgstr "Collect Basket"
+
+msgid "holiday_quest_action_collect_bell"
+msgstr "Collect Black Bell"
+
+msgid "holiday_quest_action_collect_droppings"
+msgstr "Collect Droppings"
+
+msgid "holiday_quest_action_collect_present"
+msgstr "Collect Present"
+
+msgid "holiday_quest_action_deliver_parcel"
+msgstr "Deliver Parcel"
+
+msgid "holiday_quest_action_delivery_note"
+msgstr "Speak for Delivery Note"
+
+msgid "holiday_quest_action_gather_soot"
+msgstr "Gather Soot"
+
+msgid "holiday_quest_action_hang_wreath"
+msgstr "Hang Wreath"
+
+msgid "holiday_quest_action_inspect_tracks"
+msgstr "Inspect Sleigh Tracks"
+
+msgid "holiday_quest_action_interact"
+msgstr "Interact"
+
+msgid "holiday_quest_action_leave_coal_sack"
+msgstr "Leave Coal Sack"
+
+msgid "holiday_quest_action_light_beacon"
+msgstr "Light Beacon"
+
+msgid "holiday_quest_action_light_campfire"
+msgstr "Light Campfire"
+
+msgid "holiday_quest_action_light_fire_pit"
+msgstr "Light Fire Pit"
+
+msgid "holiday_quest_action_light_lantern"
+msgstr "Place & Light Lantern"
+
+msgid "holiday_quest_action_rebait_snare"
+msgstr "Rebait Great Snare"
+
+msgid "holiday_quest_action_sled_ring_first"
+msgstr "Pull sled into glowing ring first"
+
+msgid "holiday_quest_action_snare_bait"
+msgstr "Double-click Trap Bait in bag"
+
+msgid "holiday_quest_action_snare_chain"
+msgstr "Double-click Trap Chain in bag"
+
+msgid "holiday_quest_action_snare_rebait"
+msgstr "Rebait / Use Trap Bait"
+
+msgid "holiday_quest_action_snare_stake"
+msgstr "Double-click Trap Stake in bag"
+
+msgid "holiday_quest_action_tree_decorate"
+msgstr "Double-click Lights / Ornaments in bag"
+
+msgid "holiday_quest_action_tree_star"
+msgstr "Double-click Yule Star in bag"
+
+msgid "holiday_quest_failed_event_over"
+msgstr "The Yule event has ended. Your unfinished Yule quests have failed."
+
+msgid "holiday_quest_hud_close"
+msgstr "Close Quest Pointer"
+
+msgid "holiday_quest_hud_distance_km"
+msgstr "%1 km %2"
+
+msgid "holiday_quest_hud_highscore_timer"
+msgstr "Highscore quest timer active"
+
+msgid "holiday_quest_hud_in_area"
+msgstr "In Area"
+
+msgid "holiday_quest_hud_reset_position"
+msgstr "Reset Position"
+
+msgid "holiday_quest_hud_timed_objective"
+msgstr "Complete objective before time runs out"
+
+msgid "holiday_quest_hud_timed_quest"
+msgstr "Timed Quest"
+
+msgid "holiday_quest_hud_timer_entry"
+msgstr "%1: %2"
+
+msgid "holiday_quest_hud_timer_named"
+msgstr "Timer (%1): %2"
+
+msgid "holiday_quest_msg_bait_fire_lit"
+msgstr "You lit a Krampus Bait Fire!"
+
+msgid "holiday_quest_msg_basket_found"
+msgstr "You found Krampus's empty basket! Return it to %1."
+
+msgid "holiday_quest_msg_beacon_lit"
+msgstr "You lit the Yule Beacon! Defend the area!"
+
+msgid "holiday_quest_msg_bell_collected"
+msgstr "You collected a hanging Black Bell!"
+
+msgid "holiday_quest_msg_campfire_lit"
+msgstr "The Great Yule Campfire roars to life! Return to the Gift-Warden!"
+
+msgid "holiday_quest_msg_coal_sack_left"
+msgstr "You left a Coal Sack at the cabin door!"
+
+msgid "holiday_quest_msg_delivery_note_received"
+msgstr ""
+"Delivery Note received from Eldrik Snowmantle! The timer has stopped - "
+"return to the quest giver to claim your reward."
+
+msgid "holiday_quest_msg_droppings_collected"
+msgstr ""
+"You collected the Reindeer Droppings! Bring them back to the Gift-Warden."
+
+msgid "holiday_quest_msg_fire_pit_relit"
+msgstr "You relit the winter Fire Pit!"
+
+msgid "holiday_quest_msg_item_missing"
+msgstr ""
+"You are missing the required holiday quest item. Speak to your holiday quest "
+"giver to receive replacements."
+
+msgid "holiday_quest_msg_lantern_placed"
+msgstr "You placed and lit a Holiday Lantern!"
+
+msgid "holiday_quest_msg_no_snare"
+msgstr "You don't currently have a Great Snare spot to build."
+
+msgid "holiday_quest_msg_no_tree"
+msgstr "You don't currently have a Yule Tree to decorate."
+
+msgid "holiday_quest_msg_parcel_left"
+msgstr "You left a Yule Gift Parcel at the cabin door!"
+
+msgid "holiday_quest_msg_present_collected"
+msgstr "You collected a Yule present!"
+
+msgid "holiday_quest_msg_sled_ring_first"
+msgstr ""
+"Pull your sled into the glowing delivery ring in front of Eldrik Snowmantle "
+"first!"
+
+msgid "holiday_quest_msg_snare_armed"
+msgstr "The Great Snare is armed! Return to %1."
+
+msgid "holiday_quest_msg_snare_chain_already"
+msgstr "The Trap Chain is already anchored."
+
+msgid "holiday_quest_msg_snare_chain_placed"
+msgstr ""
+"Step 2/3: You anchored the Heavy Trap Chain! Now arm it with the Trap Bait."
+
+msgid "holiday_quest_msg_snare_order"
+msgstr "You must place the parts in order: Stake first, then Chain, then Bait!"
+
+msgid "holiday_quest_msg_snare_rebaited"
+msgstr "You rebaited the Great Snare with Krampus Bait! Return to %1!"
+
+msgid "holiday_quest_msg_snare_stake_already"
+msgstr "The Trap Stake is already driven into the frozen ground."
+
+msgid "holiday_quest_msg_snare_stake_first"
+msgstr "You must place the parts in order: drive the Trap Stake first!"
+
+msgid "holiday_quest_msg_snare_stake_placed"
+msgstr ""
+"Step 1/3: You drove the Iron Trap Stake into the ground! Now bind the Trap "
+"Chain."
+
+msgid "holiday_quest_msg_snare_too_far"
+msgstr "Move closer to the Great Snare site to place trap parts."
+
+msgid "holiday_quest_msg_soot_gathered"
+msgstr "You gathered fresh Krampus Soot!"
+
+msgid "holiday_quest_msg_supplies_replaced"
+msgstr "Your holiday quest giver replaces your missing holiday quest supplies."
+
+msgid "holiday_quest_msg_tracks_inspected"
+msgstr "You inspected the Sleigh Tracks (%1/%2)!"
+
+msgid "holiday_quest_msg_tree_lights_already"
+msgstr "The Strand of Lights is already draped on the tree."
+
+msgid "holiday_quest_msg_tree_lights_placed"
+msgstr "You draped the Strand of Lights around the Yule Tree!"
+
+msgid "holiday_quest_msg_tree_ornaments_already"
+msgstr "The Box of Ornaments is already hung on the tree."
+
+msgid "holiday_quest_msg_tree_ornaments_placed"
+msgstr "You hung the Ornaments across the Yule Tree!"
+
+msgid "holiday_quest_msg_tree_star_last"
+msgstr "The tree topper should be saved for last!"
+
+msgid "holiday_quest_msg_tree_star_placed"
+msgstr "You crowned the Yule Tree with the Star! Return to the Gift-Warden!"
+
+msgid "holiday_quest_msg_tree_too_far"
+msgstr "Move closer to your undecorated Yule Tree to decorate it."
+
+msgid "holiday_quest_msg_wreath_hung"
+msgstr "You hung a Holiday Wreath!"
+
+msgid "holiday_quest_pin_sled"
+msgstr "Your Sled"
+
+msgid "holiday_quest_pin_spawn"
+msgstr "%1 Spawn"
+
+msgid "holiday_quest_progress_beacon"
+msgstr "Reach the Beacon and light it"
+
+msgid "holiday_quest_progress_beasts_slain"
+msgstr "Beasts Slain: %1/%2"
+
+msgid "holiday_quest_progress_bells"
+msgstr "Black Bells Collected: %1/%2"
+
+msgid "holiday_quest_progress_cabins"
+msgstr "Cabins Delivered: %1/%2"
+
+msgid "holiday_quest_progress_campfire"
+msgstr "Carry Yule Logs to the Great Campfire"
+
+msgid "holiday_quest_progress_chain_links"
+msgstr "Chain Links: %1/%2"
+
+msgid "holiday_quest_progress_collect_coal_sacks"
+msgstr "Speak to %1 to collect Coal Sacks"
+
+msgid "holiday_quest_progress_collect_parcels"
+msgstr "Speak to %1 to collect Yule Gift Parcels"
+
+msgid "holiday_quest_progress_complete"
+msgstr "Objective Complete!"
+
+msgid "holiday_quest_progress_decorations"
+msgstr "Decorations Placed: %1/%2"
+
+msgid "holiday_quest_progress_festive_essence"
+msgstr "Festive Essence: %1/%2"
+
+msgid "holiday_quest_progress_fire_pits"
+msgstr "Fire Pits Lit: %1/%2"
+
+msgid "holiday_quest_progress_fires"
+msgstr "Fires Lit: %1/%2"
+
+msgid "holiday_quest_progress_gather_supplies"
+msgstr "Gather supplies and bring them to %1"
+
+msgid "holiday_quest_progress_krampus_coal"
+msgstr "Krampus Coal: %1/%2"
+
+msgid "holiday_quest_progress_lanterns"
+msgstr "Lanterns Placed: %1/%2"
+
+msgid "holiday_quest_progress_naughty_pages"
+msgstr "Naughty Pages: %1/%2"
+
+msgid "holiday_quest_progress_presents"
+msgstr "Presents Collected: %1/%2"
+
+msgid "holiday_quest_progress_raider_trophies"
+msgstr "Raider Trophies: %1/%2"
+
+msgid "holiday_quest_progress_rebait"
+msgstr "Return to your Great Snare with Krampus Bait"
+
+msgid "holiday_quest_progress_ribbons"
+msgstr "Holiday Ribbons: %1/%2"
+
+msgid "holiday_quest_progress_slay_krampus"
+msgstr "Slay Krampus and collect Krampus Horn"
+
+msgid "holiday_quest_progress_sled_preparing"
+msgstr "Preparing your sled..."
+
+msgid "holiday_quest_progress_sled_pull"
+msgstr "Pull your sled into the glowing delivery ring"
+
+msgid "holiday_quest_progress_sled_unloaded"
+msgstr "Sled unloaded! Speak to Eldrik Snowmantle"
+
+msgid "holiday_quest_progress_soot"
+msgstr "Krampus Soot Found: %1/%2"
+
+msgid "holiday_quest_progress_stolen_presents"
+msgstr "Stolen Presents: %1/%2"
+
+msgid "holiday_quest_progress_store_key"
+msgstr "Store Key: %1/%2"
+
+msgid "holiday_quest_progress_tracks"
+msgstr "Inspect Sleigh Tracks: %1/%2"
+
+msgid "holiday_quest_progress_tracks_done"
+msgstr "All tracks inspected! Collect the Reindeer Droppings"
+
+msgid "holiday_quest_progress_trail_basket"
+msgstr "Follow the trail to find Empty Krampus Basket"
+
+msgid "holiday_quest_progress_trap_parts"
+msgstr "Trap Parts Placed: %1/%2"
+
+msgid "holiday_quest_progress_wreaths"
+msgstr "Wreaths Placed: %1/%2"
+
+msgid "holiday_quest_prompt_approach_shed"
+msgstr "Approach Eldrik Snowmantle at the shed"
+
+msgid "holiday_quest_prompt_check_journal"
+msgstr "Check Quest Journal for required items"
+
+msgid "holiday_quest_prompt_collect_bell"
+msgstr "Press [F] to collect Black Bell"
+
+msgid "holiday_quest_prompt_collect_present"
+msgstr "Press [F] to collect present"
+
+msgid "holiday_quest_prompt_collect_soot"
+msgstr "Press [F] to collect Krampus Soot"
+
+msgid "holiday_quest_prompt_delivery_note"
+msgstr "Press [F] to receive Delivery Note from Eldrik Snowmantle"
+
+msgid "holiday_quest_prompt_follow_arrow_droppings"
+msgstr "Follow arrow to Reindeer Droppings"
+
+msgid "holiday_quest_prompt_follow_sparkles"
+msgstr "Follow the golden sparkles (%1m)"
+
+msgid "holiday_quest_prompt_follow_tracks"
+msgstr "Follow the sleigh tracks and press [F] to inspect"
+
+msgid "holiday_quest_prompt_hang_wreath"
+msgstr "Press [F] to hang Holiday Wreath"
+
+msgid "holiday_quest_prompt_hunt"
+msgstr "Hunt at the marked spawn areas"
+
+msgid "holiday_quest_prompt_inspect_tracks"
+msgstr "Press [F] to Inspect Sleigh Tracks"
+
+msgid "holiday_quest_prompt_leave_coal_sack"
+msgstr "Press [F] to leave Coal Sack"
+
+msgid "holiday_quest_prompt_leave_parcel"
+msgstr "Press [F] to leave Yule Gift Parcel"
+
+msgid "holiday_quest_prompt_light_bait_fire"
+msgstr "Press [F] to light Bait Fire"
+
+msgid "holiday_quest_prompt_light_beacon"
+msgstr "Press [F] to light the Yule Beacon"
+
+msgid "holiday_quest_prompt_light_campfire"
+msgstr "Press [F] to light the Great Campfire"
+
+msgid "holiday_quest_prompt_pick_up_basket"
+msgstr "Press [F] to pick up Empty Krampus Basket"
+
+msgid "holiday_quest_prompt_pick_up_droppings"
+msgstr "Press [F] to pick up Reindeer Droppings"
+
+msgid "holiday_quest_prompt_place_lantern"
+msgstr "Press [F] to place Holiday Lantern"
+
+msgid "holiday_quest_prompt_rebait"
+msgstr "Press [F] to rebait the Great Snare"
+
+msgid "holiday_quest_prompt_relight_fire_pit"
+msgstr "Press [F] to relight Fire Pit"
+
+msgid "holiday_quest_prompt_return_for_coal_sacks"
+msgstr "Return to %1 for Coal Sacks"
+
+msgid "holiday_quest_prompt_return_for_parcels"
+msgstr "Return to %1 for Yule Gift Parcels"
+
+msgid "holiday_quest_prompt_return_to_sled"
+msgstr "Return to Your Sled on the map"
+
+msgid "holiday_quest_prompt_search_area"
+msgstr "Search inside the marked area"
+
+msgid "holiday_quest_prompt_snare_bait"
+msgstr "Double-click Trap Bait (3/3) in bag"
+
+msgid "holiday_quest_prompt_snare_chain"
+msgstr "Double-click Trap Chain (2/3) in bag"
+
+msgid "holiday_quest_prompt_snare_stake"
+msgstr "Double-click Trap Stake (1/3) in bag"
+
+msgid "holiday_quest_prompt_tree_decorate"
+msgstr "Double-click Lights & Ornaments in bag (Star last!)"
+
+msgid "holiday_quest_prompt_tree_star"
+msgstr "Double-click Yule Star in bag to finish!"
+
+msgid "holiday_quest_prompt_turn_in"
+msgstr "Return to %1 to turn in"
+
+msgid "holiday_quest_prompt_unhitch"
+msgstr "Press [F] to unhitch | Hold RMB to look around"
+
+msgid "holiday_quest_sled_hitch_hint"
+msgstr "Aim at your sled and press [F] to hitch up"
+
+msgid "holiday_quest_title_beast_hunt"
+msgstr "Timed Beast Hunt"
+
+msgid "holiday_quest_title_build_snare"
+msgstr "Build the Great Snare"
+
+msgid "holiday_quest_title_coal_sacks"
+msgstr "Coal Sack Delivery"
+
+msgid "holiday_quest_title_coal_sled"
+msgstr "Coal Sled Delivery"
+
+msgid "holiday_quest_title_default"
+msgstr "Holiday Quest"
+
+msgid "holiday_quest_title_fire_pits"
+msgstr "Relight the Fire Pits"
+
+msgid "holiday_quest_title_giant_chains"
+msgstr "Frost Giant Chains"
+
+msgid "holiday_quest_title_gift_sled"
+msgstr "Holiday Sled Delivery"
+
+msgid "holiday_quest_title_great_campfire"
+msgstr "The Great Campfire"
+
+msgid "holiday_quest_title_hold_camp"
+msgstr "Hold the Camp"
+
+msgid "holiday_quest_title_krampus_coal"
+msgstr "Gather Krampus Coal"
+
+msgid "holiday_quest_title_lanterns"
+msgstr "Holiday Lanterns"
+
+msgid "holiday_quest_title_light_beacon"
+msgstr "Light the Yule Beacon"
+
+msgid "holiday_quest_title_naughty_pages"
+msgstr "Naughty List Pages"
+
+msgid "holiday_quest_title_parcel_run"
+msgstr "Yule Parcel Run"
+
+msgid "holiday_quest_title_rebait_snare"
+msgstr "Rebait the Great Snare"
+
+msgid "holiday_quest_title_ribbons"
+msgstr "Recover Ribbons"
+
+msgid "holiday_quest_title_signs_of_krampus"
+msgstr "Signs of Krampus"
+
+msgid "holiday_quest_title_sleigh_tracks"
+msgstr "Follow the Sleigh Tracks"
+
+msgid "holiday_quest_title_soot_trail"
+msgstr "Follow Krampus's Soot Trail"
+
+msgid "holiday_quest_title_wreaths"
+msgstr "Town Wreaths"
+
+msgid "holiday_quest_title_yule_tree"
+msgstr "Decorate the Yule Tree"
+
+msgid "holiday_sled_already_unloaded"
+msgstr ""
+"Your sled has already been unloaded! Press [F] near Eldrik Snowmantle for "
+"your Delivery Note."
+
+msgid "holiday_sled_broken"
+msgstr ""
+"The Gift Sled is broken and the presents are spoiled. The delivery has "
+"failed."
+
+msgid "holiday_sled_brought_out"
+msgstr ""
+"%1 has been brought out beside you! Press [F] near your sled to hitch up and "
+"pull it to the Delivery Shed."
+
+msgid "holiday_sled_cannot_harm_own"
+msgstr "You cannot harm your own sled."
+
+msgid "holiday_sled_deep_water"
+msgstr "You cannot hitch your sled in deep water!"
+
+msgid "holiday_sled_dismount_to_hitch"
+msgstr "Dismount first before hitching up %1!"
+
+msgid "holiday_sled_event_inactive"
+msgstr "The Yule Holiday event is not currently active."
+
+msgid "holiday_sled_figurine_alive"
+msgstr "You must be alive to use your Holiday Sled figurine."
+
+msgid "holiday_sled_figurine_dismount"
+msgstr "Dismount first before unpacking or packing your Holiday Sled."
+
+msgid "holiday_sled_handle_slipped"
+msgstr "The tow handle slipped! Return to %1 and press [F] to hitch back up."
+
+msgid "holiday_sled_have_note"
+msgstr ""
+"You already have the Delivery Note! Return to the Warden to claim your "
+"reward."
+
+msgid "holiday_sled_hitch_closer"
+msgstr "Move closer to %1 to hitch up."
+
+msgid "holiday_sled_hitched_up"
+msgstr ""
+"You hitched up %1! Pull it forward to the glowing delivery ring at Eldrik "
+"Snowmantle's shed (hold RMB to look around, press [F] to unhitch)."
+
+msgid "holiday_sled_lost"
+msgstr ""
+"The Gift Sled is lost and the presents with it. The delivery has failed."
+
+msgid "holiday_sled_mounted_unhitched"
+msgstr ""
+"You mounted up - %1 unhitched and stayed parked! Dismount, aim at it, and "
+"press [F] to hitch back up."
+
+msgid "holiday_sled_name_coal"
+msgstr "%1's Coal Sled"
+
+msgid "holiday_sled_name_gift"
+msgstr "%1's Gift Sled"
+
+msgid "holiday_sled_no_delivery"
+msgstr "You do not have an active Holiday Sled delivery right now."
+
+msgid "holiday_sled_no_weapons"
+msgstr "You cannot use weapons while pulling your sled. Press [F] to unhitch."
+
+msgid "holiday_sled_not_yours"
+msgstr "That sled belongs to someone else!"
+
+msgid "holiday_sled_note_failed"
+msgstr ""
+"There is no room in your bag. Make room and the sled will hand it over."
+
+msgid "holiday_sled_owner_fallback"
+msgstr "Traveller"
+
+msgid "holiday_sled_pack_closer"
+msgstr "Move closer to %1 (%2m away) to pack it back into the figurine."
+
+msgid "holiday_sled_packed"
+msgstr ""
+"You packed %1 back into its figurine. Use the figurine nearby to unpack it "
+"again."
+
+msgid "holiday_sled_pull_fully_in"
+msgstr ""
+"Keep pulling forward until the entire sled is inside the glowing ground "
+"circle!"
+
+msgid "holiday_sled_sank"
+msgstr "Your sled sank into deep water and was destroyed!"
+
+msgid "holiday_sled_shed_ahead"
+msgstr ""
+"Eldrik Snowmantle's delivery shed is just ahead! Pull the entire sled inside "
+"the glowing ground circle."
+
+msgid "holiday_sled_spawning"
+msgstr "Your sled is still spawning - wait a moment."
+
+msgid "holiday_sled_target_pull"
+msgstr "%1 - Pull Sled"
+
+msgid "holiday_sled_target_release"
+msgstr "%1 - Release Sled"
+
+msgid "holiday_sled_too_far"
+msgstr ""
+"You moved too far from %1 and let go of the handle! Aim at it and press [F] "
+"to hitch back up."
+
+msgid "holiday_sled_unhitched"
+msgstr "You unhitched and parked %1. Aim at it and press [F] to hitch back up."
+
+msgid "holiday_sled_unloaded"
+msgstr ""
+"Your sled has been unloaded! Press [F] on Eldrik Snowmantle to receive your "
+"Delivery Note."
+
+msgid "holiday_sled_unpack_closer"
+msgstr ""
+"Return closer to where you packed your sled (%1m away) before unpacking it "
+"again."
+
+msgid "holiday_sled_unpack_near_town"
+msgstr ""
+"You must unpack your sled near town and pull it to the Delivery Shed on foot!"
+
+msgid "holiday_sled_unpacked"
+msgstr ""
+"You unpacked %1! Aim at the sled and press [F] to hitch up and pull it (use "
+"the figurine again to pack it away)."
+
+msgid "holiday_sleigh_arrived"
+msgstr "Yule Sleigh has arrived in %1 and is dropping presents!"
+
+msgid "holiday_sleigh_spotted"
+msgstr ""
+"Yule Sleigh has been spotted in %1 and will begin dropping presents in %2 "
+"minutes!"
+
+msgid "holiday_sleigh_spotted_one"
+msgstr ""
+"Yule Sleigh has been spotted in %1 and will begin dropping presents in 1 "
+"minute!"
+
+msgid "holiday_storyline_lawful_yule_2026"
+msgstr "Lawful Yule 2026"
+
+msgid "holiday_storyline_lawless_yule_2026"
+msgstr "Simiran Yule 2026"
+
+msgid "holiday_storyline_niff_yule_2026"
+msgstr "Niff Yule 2026"
+
+msgid "holiday_storyline_yule_daily"
+msgstr "Yule Daily"
+
+msgid "holiday_target_interactable"
+msgstr "Holiday Quest Interactable"
+
+msgid "holiday_target_move_closer"
+msgstr "Move closer - %1"
+
+msgid "holiday_target_object"
+msgstr "Holiday Quest Object"
+
+msgid "holiday_target_use_hint"
+msgstr "[%1] %2"
+
+msgid "holiday_target_use_hint_far"
+msgstr "Move closer - [%1] %2"
+
+msgid "holiday_test_bag_done"
+msgstr ""
+"[Holiday test] Created the Holiday Test Bag with %1 items in your backpack."
+
+msgid "holiday_test_cmd_arg"
+msgstr "the action's next word (put names with spaces in quotes)"
+
+msgid "holiday_test_cmd_desc"
+msgstr ""
+"holiday event test tool (GM, temporary): sleigh [here|tile], krampus, "
+"present small|large [height], spawn <resource>, give [qty] <item or scroll:"
+"skin>, npc giftwarden|krampushunter [mound] or npc clear, snow on|off|fall|"
+"auto, timers on|off, status"
+
+msgid "holiday_test_cmd_what"
+msgstr ""
+"sleigh | krampus | present | spawn | give | npc | snow | timers | status"
+
+msgid "holiday_test_off"
+msgstr "off"
+
+msgid "holiday_test_on"
+msgstr "on"
+
+msgid "holiday_test_reason_no_sled_quest"
+msgstr "no active Holiday Sled quest on your character"
+
+msgid "holiday_test_reason_no_turn_in"
+msgstr "the sled quest's turn-in point could not be found"
+
+msgid "holiday_tile_unknown"
+msgstr "Agon"
+
+msgid "holiday_tooltip_event_reward"
+msgstr "2026 Yule Event Reward"
+
+msgid "holiday_tooltip_quest_item"
+msgstr "2026 Yule Quest Item"
+
 msgid "hotbar_attach_weapon_bar"
 msgstr "Attach weapon bar"
 
@@ -16586,6 +17709,9 @@ msgstr "Remove commander waypoint"
 msgid "map_context_menu_remove_party_waypoint"
 msgstr "Remove my party waypoint"
 
+msgid "map_display"
+msgstr "Map Display"
+
 msgid "map_double_click_button"
 msgstr "Double click"
 
@@ -16610,6 +17736,36 @@ msgstr "Tile ID: %1"
 msgid "map_gm_tooltip_coordinates"
 msgstr "World coordinates: %1"
 
+msgid "map_god_altars"
+msgstr "God Altars"
+
+msgid "map_god_ashaka"
+msgstr "Ashaka"
+
+msgid "map_god_auros"
+msgstr "Auros"
+
+msgid "map_god_influence_areas"
+msgstr "God Influence Areas"
+
+msgid "map_god_lorathai"
+msgstr "Lorathai"
+
+msgid "map_god_malaut"
+msgstr "Malaut"
+
+msgid "map_god_melek"
+msgstr "Melek"
+
+msgid "map_god_shrines"
+msgstr "God Shrines"
+
+msgid "map_god_valdazeer"
+msgstr "Valdazeer"
+
+msgid "map_god_ymir"
+msgstr "Ymir"
+
 msgid "map_hub_kind_frontier"
 msgstr "Frontier"
 
@@ -16633,6 +17789,12 @@ msgstr "Unclaimed"
 
 msgid "map_inspector_empty"
 msgstr "Select something on the map to see its details here."
+
+msgid "map_key"
+msgstr "Map Key"
+
+msgid "map_key_all_sections_off"
+msgstr "Everything here is switched off in the map's settings."
 
 msgid "map_marker_altar"
 msgstr "Chaos Altar"
@@ -16704,6 +17866,15 @@ msgstr "None"
 
 msgid "map_marker_divine_influence"
 msgstr "Divine Influence"
+
+msgid "map_marker_dungeon_layer_link"
+msgstr "To %1"
+
+msgid "map_marker_dungeon_portal_exit"
+msgstr "Exit: %1"
+
+msgid "map_marker_dungeon_portal_return"
+msgstr "Portal back to the start"
 
 msgid "map_marker_dungeons"
 msgstr "Dungeon Entrances"
@@ -16788,6 +17959,9 @@ msgstr "Regions"
 
 msgid "map_marker_overlays_roads"
 msgstr "Roads"
+
+msgid "map_marker_overlays_sea_currents"
+msgstr "Sea Currents"
 
 msgid "map_marker_overlays_tile_rating"
 msgstr "Tile Rating"
@@ -16925,6 +18099,21 @@ msgstr "Max"
 msgid "map_option_advanced_coordinates"
 msgstr "Advanced coordinates"
 
+msgid "map_options_column_names"
+msgstr "Names"
+
+msgid "map_options_column_show"
+msgstr "Show on map"
+
+msgid "map_options_key_event_lists"
+msgstr "World Events lists"
+
+msgid "map_options_key_sections"
+msgstr "Map Key sections"
+
+msgid "map_options_key_transparent"
+msgstr "See-through Map Key panels"
+
 msgid "map_options_section_monster_types"
 msgstr "Monster Types"
 
@@ -16970,8 +18159,14 @@ msgstr "Rubaiyat"
 msgid "map_region_sea"
 msgstr "Islands and seas"
 
+msgid "map_region_text"
+msgstr "Display Region Text"
+
 msgid "map_region_yssam"
 msgstr "Yssam"
+
+msgid "map_search_hint"
+msgstr "Search the map"
 
 #. FJ8a Territorial Stability state: a battle is running on the glyph.
 msgid "map_stability_frozen"
@@ -16993,6 +18188,9 @@ msgstr "Operational"
 
 msgid "map_supply_state_well_supplied"
 msgstr "Well Supplied"
+
+msgid "map_tile_grid"
+msgstr "Display Tile Grid"
 
 msgid "map_tooltip_contested_by"
 msgstr "%1 by %2"
@@ -17223,6 +18421,15 @@ msgstr "%1"
 msgid "map_tooltip_prefix_workbench"
 msgstr "%1"
 
+msgid "map_tooltip_territory_phase_contested"
+msgstr "CONTESTED"
+
+msgid "map_tooltip_territory_phase_countdown"
+msgstr "%1 (%2)"
+
+msgid "map_tooltip_territory_phase_immune"
+msgstr "IMMUNE"
+
 msgid "map_tooltip_tile_offset"
 msgstr "Local coords: %1x/%2y"
 
@@ -17383,6 +18590,30 @@ msgstr "Bonus: Slayer & Mastery XP +%1%, harvest yield +%2%"
 
 msgid "map_tt_territory_pulse"
 msgstr "A pulsing territory has a glyph under challenge."
+
+msgid "map_world_events"
+msgstr "World Events"
+
+msgid "map_world_events_altars"
+msgstr "Altars"
+
+msgid "map_world_events_control_towers"
+msgstr "Control Towers"
+
+msgid "map_world_events_god_devotion"
+msgstr "God Devotion"
+
+msgid "map_world_events_no_devotion"
+msgstr "No altars or shrines known"
+
+msgid "map_world_events_no_routes"
+msgstr "No trade routes reported"
+
+msgid "map_world_events_no_towers"
+msgstr "No towers reported"
+
+msgid "map_world_events_trade_routes"
+msgstr "Trade Routes"
 
 msgid "market_apply_filter"
 msgstr "Apply Filter"
@@ -20536,6 +21767,9 @@ msgstr ""
 "Gathering from resource nodes gives this much more per gather. Fractions are "
 "rounded down, so a small bonus can add nothing to a small haul. Gathering "
 "experience is not boosted."
+
+msgid "minimap_tile_name_unknown"
+msgstr "Unknown"
 
 msgid "minimap_village_cannon"
 msgstr "Cannon vs structures"
@@ -25622,6 +26856,18 @@ msgstr "Solar Tribunal"
 msgid "skin_gutripper"
 msgstr "Gutripper"
 
+msgid "skin_holiday_frostribbon_blade"
+msgstr "Frostribbon Blade"
+
+msgid "skin_holiday_holly_bow"
+msgstr "Holly Bow"
+
+msgid "skin_holiday_krampus_greatsword"
+msgstr "Krampus Greatsword"
+
+msgid "skin_holiday_yulewood_staff"
+msgstr "Yulewood Staff"
+
 msgid "skin_justicebringer_cinder_judgment"
 msgstr "Cinder Judgment"
 
@@ -30350,6 +31596,15 @@ msgstr "Harvesting..."
 
 msgid "working_progress_skinning"
 msgstr "Skinning..."
+
+msgid "worldmap_dungeon_bar_dungeon_button"
+msgstr "%1 Dungeon Map"
+
+msgid "worldmap_dungeon_bar_world_button"
+msgstr "World Map Overview"
+
+msgid "worldmap_dungeon_window_title"
+msgstr "%1 Dungeon Map - %2"
 
 msgid "worldmap_window_title"
 msgstr "Worldmap (%1)"
