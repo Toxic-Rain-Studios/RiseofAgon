@@ -15229,6 +15229,16 @@ msgstr "[Holiday test] Done: %1"
 msgid "holiday_test_failed"
 msgstr "[Holiday test] Could not do \"%1\": %2"
 
+msgid "holiday_test_krampus_scheduled"
+msgstr ""
+"[Holiday test] Krampus [%1] tile %2 (%3) - unlocking in %4s (tries=%5)."
+
+msgid "holiday_test_krampus_searching"
+msgstr "[Holiday test] Searching for a valid %1 Krampus bubble spot..."
+
+msgid "holiday_test_krampus_usage"
+msgstr "[Holiday test] usage: /holiday_test krampus <lawful|lawless|here>"
+
 msgid "holiday_test_reason_bad_item"
 msgstr "no such item or skin scroll"
 
@@ -15257,6 +15267,21 @@ msgstr "use snow on, off, fall or auto"
 
 msgid "holiday_test_reason_unknown"
 msgstr "unknown action"
+
+msgid "holiday_test_sleigh_scheduled"
+msgstr ""
+"[Holiday test] Sleigh scheduled over %1 [%2] at (%3) - arriving in %4s "
+"(tries=%5)."
+
+msgid "holiday_test_sleigh_searching"
+msgstr "[Holiday test] Searching for a valid %1 Sleigh spot..."
+
+msgid "holiday_test_sleigh_usage"
+msgstr ""
+"[Holiday test] usage: /holiday_test sleigh <lawful|lawless|here|<tile>>"
+
+msgid "holiday_test_spot_not_found"
+msgstr "[Holiday test] Could not find a valid %1 %2 spot after %3 tries."
 
 msgid "holiday_test_state_announced"
 msgstr "announced"

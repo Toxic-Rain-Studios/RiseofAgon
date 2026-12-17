@@ -14383,6 +14383,9 @@ msgstr ""
 "You have left Krampus's Rime Ward. You must tear through the barrier (15s) "
 "to re-enter."
 
+msgid "holiday_marker_krampus_campfire"
+msgstr "Campfire"
+
 msgid "holiday_marker_krampus_pillar"
 msgstr "Ice Pillar"
 
@@ -19099,6 +19102,9 @@ msgstr "Valdazeer"
 msgid "map_god_ymir"
 msgstr "Ymir"
 
+msgid "map_holiday_map_snow_overlay"
+msgstr "Holiday Map Snow Overlay"
+
 msgid "map_hub_kind_frontier"
 msgstr "Frontier"
 
@@ -19128,6 +19134,37 @@ msgstr "Map Key"
 
 msgid "map_key_all_sections_off"
 msgstr "Everything here is switched off in the map's settings."
+
+msgid "map_key_tt_click_icon_toggle"
+msgstr "%1 - Click icon to toggle"
+
+msgid "map_key_tt_focus_56x"
+msgstr "Click to focus on map (56x)"
+
+msgid "map_key_tt_focus_area"
+msgstr "Click icon to toggle | Click name to focus area at 56x"
+
+msgid "map_key_tt_focus_cycle"
+msgstr "Click icon to toggle | Click name to focus & cycle at 56x"
+
+msgid "map_key_tt_focus_god_altar"
+msgstr "Click to focus & zoom (56x) on %1's Altar"
+
+msgid "map_key_tt_focus_god_influence"
+msgstr ""
+"Click icon to toggle | Click name to focus & cycle god influence areas (56x)"
+
+msgid "map_key_tt_focus_god_shrines"
+msgstr "Click to focus & cycle (56x) through %1's Shrines"
+
+msgid "map_key_tt_focus_nearest_spawn"
+msgstr "Click icon to toggle | Click name to focus nearest spawn (56x)"
+
+msgid "map_key_tt_god_altar_label"
+msgstr "%1 Altar"
+
+msgid "map_key_tt_god_shrines_label"
+msgstr "%1 Shrines"
 
 msgid "map_marker_altar"
 msgstr "Chaos Altar"
@@ -19247,7 +19284,7 @@ msgid "map_marker_key_chest_dungeon"
 msgstr "%1 (dungeon)"
 
 msgid "map_marker_key_chests"
-msgstr "Key Chests"
+msgstr "Rare Chests"
 
 msgid "map_marker_laboratory"
 msgstr "Laboratory"
@@ -19415,7 +19452,7 @@ msgid "map_marker_village_type_lawless_sea"
 msgstr "Sea village"
 
 msgid "map_marker_wilderness_banks"
-msgstr "Chaos/Wilderness Banks"
+msgstr "Banks"
 
 msgid "map_marker_workbench"
 msgstr "Workbench"
@@ -19945,8 +19982,14 @@ msgstr "No trade routes reported"
 msgid "map_world_events_no_towers"
 msgstr "No towers reported"
 
+msgid "map_world_events_no_yule"
+msgstr "No Yule 2026 events active"
+
 msgid "map_world_events_trade_routes"
 msgstr "Trade Routes"
+
+msgid "map_world_events_yule_2026"
+msgstr "Yule 2026"
 
 msgid "market_apply_filter"
 msgstr "Apply Filter"
