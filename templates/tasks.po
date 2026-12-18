@@ -2085,12 +2085,57 @@ msgid "desc_task_536_stage_1"
 msgstr ""
 "Make 40 things with Cooking. Each craft counts once, however many it makes."
 
+msgid "desc_task_537_stage_1"
+msgstr "Slay the Ice Dragon. Party kills count."
+
+msgid "desc_task_538_stage_1"
+msgstr "Slay 20 Yetis, Frostwalkers too. Party kills count."
+
+msgid "desc_task_539_stage_1"
+msgstr "Slay 30 Snowclans of any rank. Party kills count."
+
 msgid "desc_task_53_stage_1"
 msgstr ""
 "To fully understand doom, one must embrace it, once must become it. To hold "
 "the lives of mortals in your hands and decide their fate, that is true "
 "power. But before that power is yours to behold, one daunting task lies "
 "ahead."
+
+msgid "desc_task_540_stage_1"
+msgstr "Slay 15 Ice Giants, Frostjarls and Icejarls too. Party kills count."
+
+msgid "desc_task_541_stage_1"
+msgstr "Slay 20 Ice Golems, Winterbound or Seidbound. Party kills count."
+
+msgid "desc_task_542_stage_1"
+msgstr ""
+"Hand in 10 Slayer contracts, any band. Only a full-reward hand-in counts."
+
+msgid "desc_task_543_stage_1"
+msgstr ""
+"Make 40 things with Cooking. Each craft counts once, however many it makes."
+
+msgid "desc_task_544_stage_1"
+msgstr ""
+"Make 40 things with Tailoring. Each craft counts once, however many it makes."
+
+msgid "desc_task_545_stage_1"
+msgstr ""
+"Make 40 things with Alchemy. Each craft counts once, however many it makes."
+
+msgid "desc_task_546_stage_1"
+msgstr ""
+"Make 40 things with Armorsmithing. Each craft counts once, however many it "
+"makes."
+
+msgid "desc_task_547_stage_1"
+msgstr "Finish 3 Yule holiday quests. Only a finished quest counts."
+
+msgid "desc_task_548_stage_1"
+msgstr "Open 10 wrapped holiday presents, from any source."
+
+msgid "desc_task_549_stage_1"
+msgstr "Help bring down the Krampus once. Taking part is enough."
 
 msgid "desc_task_54_stage_1"
 msgstr ""
@@ -2104,6 +2149,15 @@ msgstr ""
 "could be magic, it could be a curse, but they must be stopped. With the "
 "local militia in shambles, you are the only one capable of eliminating this "
 "threat."
+
+msgid "desc_task_550_stage_1"
+msgstr "Pick up 5 presents the Yule sleigh drops in the world."
+
+msgid "desc_task_551_stage_1"
+msgstr "Gather 25 Winter Nuts while logging."
+
+msgid "desc_task_552_stage_1"
+msgstr "Mine 15 Starfrost from any ore."
 
 msgid "desc_task_55_stage_1"
 msgstr ""
@@ -4378,11 +4432,59 @@ msgstr "Alchemy"
 msgid "name_task_536"
 msgstr "Cooking"
 
+msgid "name_task_537"
+msgstr "The Ice Dragon"
+
+msgid "name_task_538"
+msgstr "Yeti Hunt"
+
+msgid "name_task_539"
+msgstr "Snowclan Raid"
+
 msgid "name_task_54"
 msgstr "Story of a Hero - Title"
 
+msgid "name_task_540"
+msgstr "Giantfall"
+
+msgid "name_task_541"
+msgstr "Golem Thaw"
+
+msgid "name_task_542"
+msgstr "Frost Tally"
+
+msgid "name_task_543"
+msgstr "Yule Feast"
+
+msgid "name_task_544"
+msgstr "Winter Wool"
+
+msgid "name_task_545"
+msgstr "Frost Tonics"
+
+msgid "name_task_546"
+msgstr "Winter Mail"
+
+msgid "name_task_547"
+msgstr "Yule Errands"
+
+msgid "name_task_548"
+msgstr "Unwrap Presents"
+
+msgid "name_task_549"
+msgstr "Krampus Hunt"
+
 msgid "name_task_55"
 msgstr "The Cleansing - Title"
+
+msgid "name_task_550"
+msgstr "Sleigh Gifts"
+
+msgid "name_task_551"
+msgstr "Winter Nuts"
+
+msgid "name_task_552"
+msgstr "Starfrost"
 
 msgid "name_task_56"
 msgstr "Walking the Path of War - Title"
@@ -7360,6 +7462,24 @@ msgstr "Make 40 things with Cooking."
 msgid "short_desc_task_536_stage_1"
 msgstr "Make 40 things with Cooking."
 
+msgid "short_desc_task_537"
+msgstr "Slay the Ice Dragon."
+
+msgid "short_desc_task_537_stage_1"
+msgstr "Slay the Ice Dragon."
+
+msgid "short_desc_task_538"
+msgstr "Slay 20 Yetis."
+
+msgid "short_desc_task_538_stage_1"
+msgstr "Slay 20 Yetis."
+
+msgid "short_desc_task_539"
+msgstr "Slay 30 Snowclans."
+
+msgid "short_desc_task_539_stage_1"
+msgstr "Slay 30 Snowclans."
+
 msgid "short_desc_task_53_stage_1"
 msgstr ""
 "Set forth on a quest of fate, will your candle snuff out or dance with the "
@@ -7371,6 +7491,66 @@ msgstr ""
 "Innocent people are being slaughtered, only you can save them! The Peaceful "
 "Warrior title awaits you!"
 
+msgid "short_desc_task_540"
+msgstr "Slay 15 Ice Giants."
+
+msgid "short_desc_task_540_stage_1"
+msgstr "Slay 15 Ice Giants."
+
+msgid "short_desc_task_541"
+msgstr "Slay 20 Ice Golems."
+
+msgid "short_desc_task_541_stage_1"
+msgstr "Slay 20 Ice Golems."
+
+msgid "short_desc_task_542"
+msgstr "Hand in 10 Slayer contracts."
+
+msgid "short_desc_task_542_stage_1"
+msgstr "Hand in 10 Slayer contracts."
+
+msgid "short_desc_task_543"
+msgstr "Make 40 things with Cooking."
+
+msgid "short_desc_task_543_stage_1"
+msgstr "Make 40 things with Cooking."
+
+msgid "short_desc_task_544"
+msgstr "Make 40 things with Tailoring."
+
+msgid "short_desc_task_544_stage_1"
+msgstr "Make 40 things with Tailoring."
+
+msgid "short_desc_task_545"
+msgstr "Make 40 things with Alchemy."
+
+msgid "short_desc_task_545_stage_1"
+msgstr "Make 40 things with Alchemy."
+
+msgid "short_desc_task_546"
+msgstr "Make 40 things with Armorsmithing."
+
+msgid "short_desc_task_546_stage_1"
+msgstr "Make 40 things with Armorsmithing."
+
+msgid "short_desc_task_547"
+msgstr "Finish 3 Yule quests."
+
+msgid "short_desc_task_547_stage_1"
+msgstr "Finish 3 Yule quests."
+
+msgid "short_desc_task_548"
+msgstr "Open 10 wrapped presents."
+
+msgid "short_desc_task_548_stage_1"
+msgstr "Open 10 wrapped presents."
+
+msgid "short_desc_task_549"
+msgstr "Take part in a Krampus defeat."
+
+msgid "short_desc_task_549_stage_1"
+msgstr "Take part in a Krampus defeat."
+
 msgid "short_desc_task_54_stage_1"
 msgstr ""
 "Innocent people are being slaughtered, only you can save them! The Peaceful "
@@ -7379,6 +7559,24 @@ msgstr ""
 msgid "short_desc_task_55"
 msgstr ""
 "Fight sarlids in search of a cure. The Dauntless Adversary title awaits you!"
+
+msgid "short_desc_task_550"
+msgstr "Pick up 5 sleigh presents."
+
+msgid "short_desc_task_550_stage_1"
+msgstr "Pick up 5 sleigh presents."
+
+msgid "short_desc_task_551"
+msgstr "Gather 25 Winter Nuts."
+
+msgid "short_desc_task_551_stage_1"
+msgstr "Gather 25 Winter Nuts."
+
+msgid "short_desc_task_552"
+msgstr "Mine 15 Starfrost."
+
+msgid "short_desc_task_552_stage_1"
+msgstr "Mine 15 Starfrost."
 
 msgid "short_desc_task_55_stage_1"
 msgstr ""

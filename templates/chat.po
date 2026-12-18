@@ -15460,6 +15460,9 @@ msgstr ""
 msgid "marks_vendor_bought"
 msgstr "[Log] %1 is in your bank. %2 Marks spent."
 
+msgid "marks_vendor_bought_items"
+msgstr "[Chronicle] %1 is in your bank. %2 %3 spent."
+
 msgid "marks_vendor_busy"
 msgstr "[Log] One purchase at a time."
 
@@ -15472,6 +15475,9 @@ msgstr "[Log] The Pedlar's stall is shut until the next Log."
 msgid "marks_vendor_failed"
 msgstr "[Log] The purchase failed. No Marks were taken."
 
+msgid "marks_vendor_locked_items"
+msgstr "[Chronicle] Some of your %1 are locked. Unlock them to trade."
+
 msgid "marks_vendor_no_bank"
 msgstr "[Log] You need a bank to buy from the Pedlar."
 
@@ -15482,6 +15488,11 @@ msgid "marks_vendor_owed"
 msgstr ""
 "[Log] The purchase could not be confirmed. If Marks were taken, they come "
 "back by your next login."
+
+msgid "marks_vendor_owed_items"
+msgstr ""
+"[Chronicle] Your %1 %2 were taken, the item was not. A Game Master will "
+"restore them."
 
 msgid "marks_vendor_owned"
 msgstr "[Log] You already own %1."
@@ -15494,6 +15505,9 @@ msgstr "[Log] Your Marks are still being counted. Try again in a moment."
 
 msgid "marks_vendor_short"
 msgstr "[Log] You have %1 Marks. This costs %2."
+
+msgid "marks_vendor_short_items"
+msgstr "[Chronicle] You carry %1 %3. This costs %2."
 
 msgid "marks_vendor_short_now"
 msgstr "[Log] Your account does not have %1 Marks to spend."
