@@ -14158,21 +14158,18 @@ msgstr ""
 
 msgid "holiday_giftwarden_wrong_flamingskull"
 msgstr ""
-"Frostbeard shakes his head. \"Your people celebrate Yule at Flaming Skull! "
-"Seek the Gift-Warden camp outside Flaming Skull to begin or continue your "
-"Lawful Yule quests.\""
+"The Gift Warden shakes his head. Seek out Fenrik Wintermane the Gift Warden "
+"in Flaming Skull, your homeland capital."
 
 msgid "holiday_giftwarden_wrong_sanguine"
 msgstr ""
-"Frostbeard shakes his head. \"Your people celebrate Yule at Sanguine! Seek "
-"the Gift-Warden camp outside Sanguine to begin or continue your Lawful Yule "
-"quests.\""
+"The Gift Warden shakes his head. Seek out Bram Ironhearth the Gift Warden in "
+"Sanguine, your homeland capital."
 
 msgid "holiday_giftwarden_wrong_shoal"
 msgstr ""
-"Frostbeard shakes his head. \"Your people celebrate Yule at Shoal! Seek the "
-"Gift-Warden camp outside Shoal to begin or continue your Lawful Yule quests."
-"\""
+"The Gift Warden shakes his head. Seek out Vaelen Frostweave the Gift Warden "
+"in Shoal, your homeland capital."
 
 msgid "holiday_gingerbread_duration"
 msgstr "25m"
@@ -14465,7 +14462,7 @@ msgid "holiday_prog_great_fire"
 msgstr "Great Campfire Lit: %1 / %2"
 
 msgid "holiday_prog_hunt_kills"
-msgstr "Snowclans or Minotaurs Slain: %1 / %2"
+msgstr "Beasts hunted: %1/%2"
 
 msgid "holiday_prog_krampus_soot"
 msgstr "Krampus Soot Collected: %1 / %2"
@@ -14984,10 +14981,24 @@ msgstr "Town Wreaths"
 msgid "holiday_quest_title_yule_tree"
 msgstr "Decorate the Yule Tree"
 
+msgid "holiday_sled_already_out"
+msgstr "Your Gift Sled is already out."
+
 msgid "holiday_sled_already_unloaded"
 msgstr ""
 "Your sled has already been unloaded! Press [F] near Eldrik Snowmantle for "
 "your Delivery Note."
+
+msgid "holiday_sled_area_near"
+msgstr "The delivery ring is close. Pull the sled into the ring of light."
+
+msgid "holiday_sled_area_pull_in"
+msgstr "You are in the ring, but the sled is not. Pull it all the way in."
+
+msgid "holiday_sled_arrived"
+msgstr ""
+"The sled has reached the delivery ring. Take the Sled Delivery Note back to "
+"your quest giver."
 
 msgid "holiday_sled_broken"
 msgstr ""
@@ -15004,6 +15015,9 @@ msgstr "You cannot harm your own sled."
 
 msgid "holiday_sled_deep_water"
 msgstr "You cannot hitch your sled in deep water!"
+
+msgid "holiday_sled_dismount"
+msgstr "Get off your mount to pull the Gift Sled."
 
 msgid "holiday_sled_dismount_to_hitch"
 msgstr "Dismount first before hitching up %1!"
@@ -15027,6 +15041,11 @@ msgstr ""
 
 msgid "holiday_sled_hitch_closer"
 msgstr "Move closer to %1 to hitch up."
+
+msgid "holiday_sled_hitched"
+msgstr ""
+"The Gift Sled is hitched behind you. Walk, and it follows. Do not run off "
+"and leave it."
 
 msgid "holiday_sled_hitched_up"
 msgstr ""
@@ -15053,6 +15072,11 @@ msgstr "You do not have an active Holiday Sled delivery right now."
 
 msgid "holiday_sled_no_weapons"
 msgstr "You cannot use weapons while pulling your sled. Press [F] to unhitch."
+
+msgid "holiday_sled_not_now"
+msgstr ""
+"The Gift Sled can only be pulled while the Gift-Warden's sled delivery is "
+"under way."
 
 msgid "holiday_sled_not_yours"
 msgstr "That sled belongs to someone else!"
@@ -15099,6 +15123,11 @@ msgstr ""
 "You moved too far from %1 and let go of the handle! Aim at it and press [F] "
 "to hitch back up."
 
+msgid "holiday_sled_try_again"
+msgstr ""
+"The sled could not be set on the road. Speak with your quest giver to try "
+"again."
+
 msgid "holiday_sled_unhitched"
 msgstr "You unhitched and parked %1. Aim at it and press [F] to hitch back up."
 
@@ -15133,6 +15162,60 @@ msgid "holiday_sleigh_spotted_one"
 msgstr ""
 "Yule Sleigh has been spotted in %1 and will begin dropping presents in 1 "
 "minute!"
+
+msgid "holiday_spot_done"
+msgstr "Done."
+
+msgid "holiday_spot_done_bait"
+msgstr "The bait burns. Something is coming!"
+
+msgid "holiday_spot_done_baitfire"
+msgstr "The brimstone catches with a stinking yellow flame."
+
+msgid "holiday_spot_done_beacon"
+msgstr "The beacon blazes up. Here they come!"
+
+msgid "holiday_spot_done_bell"
+msgstr "You take down a black bell."
+
+msgid "holiday_spot_done_coal"
+msgstr "You leave a sack of coal at the door."
+
+msgid "holiday_spot_done_fire"
+msgstr "The Great Yule Fire roars into life!"
+
+msgid "holiday_spot_done_found"
+msgstr "You retrieve a fallen present from the snow."
+
+msgid "holiday_spot_done_lantern"
+msgstr "You hang a Holiday Lantern and its warm light flares up."
+
+msgid "holiday_spot_done_parcel"
+msgstr "You leave a Yule parcel."
+
+msgid "holiday_spot_done_snare"
+msgstr "You rebait the Great Snare with Krampus Bait!"
+
+msgid "holiday_spot_done_soot"
+msgstr "You scrape up a soot mark."
+
+msgid "holiday_spot_done_track"
+msgstr "You find the next mark of the sled tracks."
+
+msgid "holiday_spot_done_trail"
+msgstr "You find the next hoof print in the soot."
+
+msgid "holiday_spot_done_trap"
+msgstr "You set it in the trap."
+
+msgid "holiday_spot_done_tree"
+msgstr "You hang it on the Yule tree."
+
+msgid "holiday_spot_done_wreath"
+msgstr "You hang a Holiday Wreath to mark the hunting grounds."
+
+msgid "holiday_spot_need_item"
+msgstr "You need to carry the right item to do this here."
 
 msgid "holiday_storyline_lawful_yule_2026"
 msgstr "Lawful Yule 2026"
@@ -19129,6 +19212,9 @@ msgstr "World coordinates: %1"
 msgid "map_god_altars"
 msgstr "God Altars"
 
+msgid "map_god_altars_area"
+msgstr "%1 God Altars"
+
 msgid "map_god_ashaka"
 msgstr "Ashaka"
 
@@ -19136,7 +19222,7 @@ msgid "map_god_auros"
 msgstr "Auros"
 
 msgid "map_god_influence_areas"
-msgstr "God Influence Areas"
+msgstr "Influence Areas"
 
 msgid "map_god_lorathai"
 msgstr "Lorathai"
@@ -19150,6 +19236,9 @@ msgstr "Melek"
 msgid "map_god_shrines"
 msgstr "God Shrines"
 
+msgid "map_god_shrines_area"
+msgstr "%1 God Shrines"
+
 msgid "map_god_valdazeer"
 msgstr "Valdazeer"
 
@@ -19157,7 +19246,7 @@ msgid "map_god_ymir"
 msgstr "Ymir"
 
 msgid "map_holiday_map_snow_overlay"
-msgstr "Holiday Map Snow Overlay"
+msgstr "Snow Map Overlay"
 
 msgid "map_hub_kind_frontier"
 msgstr "Frontier"
@@ -19523,11 +19612,35 @@ msgstr "Max"
 msgid "map_option_advanced_coordinates"
 msgstr "Advanced coordinates"
 
+msgid "map_option_local_coordinates"
+msgstr "Show local coordinates"
+
 msgid "map_options_column_names"
 msgstr "Names"
 
 msgid "map_options_column_show"
 msgstr "Show on map"
+
+msgid "map_options_group_cities"
+msgstr "Cities and Housing"
+
+msgid "map_options_group_crafting"
+msgstr "Crafting Stations"
+
+msgid "map_options_group_party"
+msgstr "Party"
+
+msgid "map_options_group_services"
+msgstr "Vendors and Banks"
+
+msgid "map_options_group_siege"
+msgstr "Sieges and Conquest"
+
+msgid "map_options_group_stones"
+msgstr "Bind and Greater Stones"
+
+msgid "map_options_group_war_council"
+msgstr "War Tables and Voting Booths"
 
 msgid "map_options_key_event_lists"
 msgstr "World Events lists"
@@ -20043,7 +20156,7 @@ msgid "map_world_events_trade_routes"
 msgstr "Trade Routes"
 
 msgid "map_world_events_yule_2026"
-msgstr "Yule 2026"
+msgstr "[Seasonal] Yule 2026"
 
 msgid "market_apply_filter"
 msgstr "Apply Filter"
@@ -33177,6 +33290,12 @@ msgstr "Skinning..."
 
 msgid "worldmap_dungeon_bar_dungeon_button"
 msgstr "%1 Dungeon Map"
+
+msgid "worldmap_dungeon_bar_to_dungeon_caption"
+msgstr "Switch to dungeon map"
+
+msgid "worldmap_dungeon_bar_to_world_caption"
+msgstr "Switch to world map"
 
 msgid "worldmap_dungeon_bar_world_button"
 msgstr "World Map Overview"

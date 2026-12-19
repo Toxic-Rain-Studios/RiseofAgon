@@ -12241,6 +12241,16 @@ msgstr "Express your style with this armor coloring dye."
 msgid "desc_r_Lava Red Pigment"
 msgstr "A pigment used to add color to a dye base."
 
+msgid "desc_r_Lawful Yule 2026"
+msgstr ""
+"Lawful Yule 2026 quests offered by the Gift Warden outside Sanguine, Flaming "
+"Skull, and Shoal."
+
+msgid "desc_r_Lawless Yule 2026"
+msgstr ""
+"Lawless Yule 2026 Krampus-hunting quests offered at Whiteview and Simiran "
+"(open to all races)."
+
 msgid "desc_r_Leafblade"
 msgstr ""
 "The sword's blade is from a material resembling green, opaque glass. Can "
@@ -21018,6 +21028,12 @@ msgstr ""
 msgid "desc_r_holiday_npc_body_giftwarden"
 msgstr ""
 
+msgid "desc_r_holiday_npc_body_giftwarden_alfar"
+msgstr ""
+
+msgid "desc_r_holiday_npc_body_giftwarden_wolf"
+msgstr ""
+
 msgid "desc_r_holiday_npc_body_krampushunter"
 msgstr ""
 
@@ -21120,6 +21136,9 @@ msgstr ""
 msgid "desc_r_holiday_skin_scroll_frostribbon_blade"
 msgstr "Use to unlock the Frostribbon Blade skin for your account."
 
+msgid "desc_r_holiday_skin_scroll_gingerbread_shield"
+msgstr "Use to unlock the Gingerbread Bulwark skin for your account."
+
 msgid "desc_r_holiday_skin_scroll_holly_bow"
 msgstr "Use to unlock the Holly Bow skin for your account."
 
@@ -21142,6 +21161,11 @@ msgstr ""
 "A glass globe on a turned wooden base, holding a tiny snowy spruce. Shake it "
 "and the snow falls again."
 
+msgid "desc_r_holiday_title_festive_executioner"
+msgstr ""
+"Awarded for defeating Krampus and claiming his Horn in the Lawless Yule 2026 "
+"questline."
+
 msgid "desc_r_holiday_title_scroll_festive_executioner"
 msgstr ""
 "Double-click to unlock the suffix title \"the Festive Executioner\" across "
@@ -21155,6 +21179,13 @@ msgstr ""
 "the last quest of the Lawful Yule 2026 questline."
 
 msgid "desc_r_holiday_title_scrolls"
+msgstr ""
+
+msgid "desc_r_holiday_title_yulebringer"
+msgstr ""
+"Awarded for igniting the Great Yule Fire in the Lawful Yule 2026 questline."
+
+msgid "desc_r_holiday_titles"
 msgstr ""
 
 msgid "desc_r_i11 chest for names list"
@@ -21268,8 +21299,8 @@ msgstr "A large resource sack used to start the Orshak route."
 
 msgid "desc_r_lawful_yule_2026"
 msgstr ""
-"Lawful Yule 2026 quests offered by Gift-Warden Frostbeard outside Sanguine, "
-"Flaming Skull, and Shoal."
+"Lawful Yule 2026 quests offered by the Gift Warden outside Sanguine, Flaming "
+"Skull, and Shoal."
 
 msgid "desc_r_lawless_yule_2026"
 msgstr ""
@@ -25817,6 +25848,9 @@ msgstr ""
 "                 1993 - 2016\n"
 "\n"
 "A laugh that could make anyone happy."
+
+msgid "desc_skin_holiday_gingerbread_shield"
+msgstr "A round shield baked hard as oak and iced in the colours of Yule."
 
 msgid "display_name_r_Beverage"
 msgstr "Beverage"
@@ -41094,7 +41128,13 @@ msgid "r_holiday_krampus_slippers"
 msgstr "Krampus Slippers"
 
 msgid "r_holiday_npc_body_giftwarden"
-msgstr "Frostbeard the Gift-Warden"
+msgstr "Bram Ironhearth the Gift Warden"
+
+msgid "r_holiday_npc_body_giftwarden_alfar"
+msgstr "Vaelen Frostweave the Gift Warden"
+
+msgid "r_holiday_npc_body_giftwarden_wolf"
+msgstr "Fenrik Wintermane the Gift Warden"
 
 msgid "r_holiday_npc_body_krampushunter"
 msgstr "Nix Blackbell the Krampus Hunter"
@@ -41140,6 +41180,9 @@ msgstr "Holiday Title Scrolls"
 
 msgid "r_holiday_title_yulebringer"
 msgstr "The Winter Herald"
+
+msgid "r_holiday_titles"
+msgstr "Holiday Titles"
 
 msgid "r_i11 chest for names list"
 msgstr "i11 chest for names list"
@@ -42887,3 +42930,6 @@ msgstr "zombie_02"
 
 msgid "r_zunder tombstone"
 msgstr "zunder tombstone"
+
+msgid "skin_holiday_gingerbread_shield"
+msgstr "Gingerbread Bulwark"

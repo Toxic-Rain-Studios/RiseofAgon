@@ -15200,6 +15200,9 @@ msgid "holiday_krampus_risen"
 msgstr ""
 "[Yule] Krampus has risen in the %2 of %1! Bring him down and take his horns."
 
+msgid "holiday_krampus_slain"
+msgstr "[Yule] Krampus has been brought down. The bells fall silent, for now."
+
 msgid "holiday_marker_krampus_live"
 msgstr "Krampus"
 
@@ -15212,6 +15215,18 @@ msgstr "Yule Sleigh"
 msgid "holiday_marker_sleigh_soon"
 msgstr "Yule Sleigh (Arriving)"
 
+msgid "holiday_present_landed"
+msgstr "[Yule] A giant present has fallen from the sleigh in the %2 of %1!"
+
+msgid "holiday_present_opened"
+msgstr ""
+"[Yule] The giant present has burst open. Everyone nearby may take a gift."
+
+msgid "holiday_sleigh_announce"
+msgstr ""
+"[Yule] Sleigh bells on the wind! The Yule sleigh will pass over the %3 of %2 "
+"in %1 minutes with a giant present in its sack."
+
 msgid "holiday_sleigh_drop_soon"
 msgstr ""
 "[Yule] Sleigh bells on the wind! The Yule sleigh will drop gifts over the %3 "
@@ -15219,6 +15234,9 @@ msgstr ""
 
 msgid "holiday_sleigh_drop_starting"
 msgstr "[Yule] The Yule sleigh is starting to drop gifts over the %2 of %1!"
+
+msgid "holiday_sleigh_overhead"
+msgstr "[Yule] The Yule sleigh is flying over the %2 of %1. Watch the sky!"
 
 msgid "holiday_test_cleared"
 msgstr "[Holiday test] Cleared: %1 (run the same command again to spawn it)"
