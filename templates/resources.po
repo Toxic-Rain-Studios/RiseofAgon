@@ -6411,6 +6411,15 @@ msgstr "Description of r_Academic Equipment"
 msgid "desc_r_Crog"
 msgstr " "
 
+msgid "desc_r_Crog Egg"
+msgstr "The egg of a crog. Tamers need one to craft a Crog Figurine."
+
+msgid "desc_r_Crog Mount"
+msgstr " Press Use button to mount or Alternative Use to unsummon."
+
+msgid "desc_r_Crog Seat"
+msgstr "The passenger seat on a Crog's saddle."
+
 msgid "desc_r_Crog Slime"
 msgstr "A rare component used to craft exotic dyes."
 
@@ -9419,6 +9428,11 @@ msgstr "Summons a super fun Capture the Flag Hulk."
 
 msgid "desc_r_Figurine Capturethehulk_03"
 msgstr "Summons a super fun Capture the Flag Hulk."
+
+msgid "desc_r_Figurine Crog Mount"
+msgstr ""
+"This figurine may magically summon a Crog. It carries a rider and a "
+"passenger."
 
 msgid "desc_r_Figurine Death Pig"
 msgstr "This figurine may be used to magically summon a death pig."
@@ -29554,6 +29568,15 @@ msgstr "Crafting Tools"
 msgid "r_Crog"
 msgstr "Crog"
 
+msgid "r_Crog Egg"
+msgstr "Crog Egg"
+
+msgid "r_Crog Mount"
+msgstr "Crog"
+
+msgid "r_Crog Seat"
+msgstr "Crog Seat"
+
 msgid "r_Crog Slime"
 msgstr "Crog Slime"
 
@@ -31972,6 +31995,9 @@ msgstr "Figurine Capturethehulk_02"
 
 msgid "r_Figurine Capturethehulk_03"
 msgstr "Figurine Capturethehulk_03"
+
+msgid "r_Figurine Crog Mount"
+msgstr "Figurine Crog"
 
 msgid "r_Figurine Death Pig"
 msgstr "Figurine Death Pig"
