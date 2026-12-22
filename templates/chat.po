@@ -10258,8 +10258,9 @@ msgstr "Your full power returns."
 #. Lawful power cap (#1123): the cap went on (the player entered land that is not lawless).
 msgid "NOTIFICATION_LAWFUL_CAP_ON"
 msgstr ""
-"Your power is restrained in lawful lands: stats count as at most 75 and "
-"combat skills as at most 50."
+"Your power is restrained in lawful lands: stats count as at most 75, combat "
+"skills and spells as at most 60, and gear as at most Rank 40 weapons, Plate "
+"armor, and Quality 3 enchants."
 
 #. Lawful power cap (#1123): crossed into lawless land while in combat. %1 seconds until full power.
 msgid "NOTIFICATION_LAWFUL_CAP_PENDING"
@@ -15204,16 +15205,16 @@ msgid "holiday_krampus_slain"
 msgstr "[Yule] Krampus has been brought down. The bells fall silent, for now."
 
 msgid "holiday_marker_krampus_live"
-msgstr "Krampus"
+msgstr "Krampus Departing in"
 
 msgid "holiday_marker_krampus_soon"
-msgstr "Krampus (Arriving)"
+msgstr "Krampus Arriving in"
 
 msgid "holiday_marker_sleigh_live"
-msgstr "Yule Sleigh"
+msgstr "Sleigh Departing in"
 
 msgid "holiday_marker_sleigh_soon"
-msgstr "Yule Sleigh (Arriving)"
+msgstr "Sleigh Arriving in"
 
 msgid "holiday_present_landed"
 msgstr "[Yule] A giant present has fallen from the sleigh in the %2 of %1!"

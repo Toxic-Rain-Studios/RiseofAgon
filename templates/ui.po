@@ -468,6 +468,9 @@ msgstr "Health Cost"
 msgid "abilities_detail_individual_progression_heading"
 msgstr "Individual Progression"
 
+msgid "abilities_detail_level_capped"
+msgstr "%1 / %2 (Capped at %3 - Lawful Restraint)"
+
 msgid "abilities_detail_level_effects_heading"
 msgstr "What leveling does"
 
@@ -789,6 +792,9 @@ msgstr "Learned"
 
 msgid "abilities_status_learned_level"
 msgstr "Learned - level %1"
+
+msgid "abilities_status_learned_level_capped"
+msgstr "Learned - level %1 (Capped at %2)"
 
 msgid "abilities_status_locked"
 msgstr "Locked"
@@ -6907,6 +6913,9 @@ msgstr "Exit"
 
 msgid "constellation_learn_at_trainer"
 msgstr "Learn from a trainer (%1 gold)"
+
+msgid "constellation_level_capped"
+msgstr "Level %1 (Capped: %2)"
 
 msgid "constellation_level_label"
 msgstr "Level"
@@ -14507,16 +14516,16 @@ msgid "holiday_marker_krampus_pillar"
 msgstr "Ice Pillar"
 
 msgid "holiday_marker_sleigh_lawful_live"
-msgstr "Lawful Yule Sleigh"
+msgstr "Sleigh Departing in"
 
 msgid "holiday_marker_sleigh_lawful_soon"
-msgstr "Lawful Yule Sleigh (Arriving)"
+msgstr "Sleigh Arriving in"
 
 msgid "holiday_marker_sleigh_lawless_live"
-msgstr "Lawless Yule Sleigh"
+msgstr "Sleigh Departing in"
 
 msgid "holiday_marker_sleigh_lawless_soon"
-msgstr "Lawless Yule Sleigh (Arriving)"
+msgstr "Sleigh Arriving in"
 
 msgid "holiday_prog_bait_fires"
 msgstr "Bait Fires Lit: %1 / %2"
@@ -14678,7 +14687,7 @@ msgid "holiday_quest_msg_bell_collected"
 msgstr "You collected a hanging Black Bell!"
 
 msgid "holiday_quest_msg_campfire_lit"
-msgstr "The Great Yule Campfire roars to life! Return to the Gift-Warden!"
+msgstr "The Great Yule Campfire roars to life! Return to the Gift Warden!"
 
 msgid "holiday_quest_msg_coal_sack_left"
 msgstr "You left a Coal Sack at the cabin door!"
@@ -14690,7 +14699,7 @@ msgstr ""
 
 msgid "holiday_quest_msg_droppings_collected"
 msgstr ""
-"You collected the Reindeer Droppings! Bring them back to the Gift-Warden."
+"You collected the Reindeer Droppings! Bring them back to the Gift Warden."
 
 msgid "holiday_quest_msg_fire_pit_relit"
 msgstr "You relit the winter Fire Pit!"
@@ -14919,7 +14928,7 @@ msgid "holiday_quest_prompt_hang_wreath"
 msgstr "Press [F] to hang Holiday Wreath"
 
 msgid "holiday_quest_prompt_hunt"
-msgstr "Hunt at the marked spawn areas"
+msgstr "3 closest spawns marked (any matching spawn works)"
 
 msgid "holiday_quest_prompt_inspect_tracks"
 msgstr "Press [F] to Inspect Sleigh Tracks"
@@ -17465,6 +17474,61 @@ msgstr "Wheel Up"
 msgid "key_shift"
 msgstr "Shift"
 
+msgid "lawful_restraint_mod_armor"
+msgstr "Armor"
+
+msgid "lawful_restraint_mod_armor_val"
+msgstr "Max Plate"
+
+msgid "lawful_restraint_mod_enchants"
+msgstr "Enchantments"
+
+msgid "lawful_restraint_mod_enchants_val"
+msgstr "Max Quality 3"
+
+msgid "lawful_restraint_mod_skills"
+msgstr "Combat Skills & Spells"
+
+msgid "lawful_restraint_mod_skills_val"
+msgstr "Max 60"
+
+msgid "lawful_restraint_mod_stats"
+msgstr "Stats"
+
+msgid "lawful_restraint_mod_stats_val"
+msgstr "Max 75 (trained level preserved)"
+
+msgid "lawful_restraint_mod_weapons"
+msgstr "Weapons"
+
+msgid "lawful_restraint_mod_weapons_val"
+msgstr "Max Rank 40"
+
+#. Lawful Restraint visual indicators (Paperdoll, Modifiers, Spells/Skills, Skill Card)
+msgid "lawful_restraint_pill_label"
+msgstr "Lawful Restraint Active"
+
+msgid "lawful_restraint_pill_title"
+msgstr "Lawful Restraint (Active)"
+
+msgid "lawful_restraint_tip_armor"
+msgstr "Armor Protections: capped at Plate"
+
+msgid "lawful_restraint_tip_enchants"
+msgstr "Enchantments: capped at Quality 3"
+
+msgid "lawful_restraint_tip_lawless"
+msgstr "Travel to Lawless lands for full power."
+
+msgid "lawful_restraint_tip_skills"
+msgstr "Combat Skills & Spells: capped at 60"
+
+msgid "lawful_restraint_tip_stats"
+msgstr "Base Stats: capped at 75 (trained level preserved)"
+
+msgid "lawful_restraint_tip_weapons"
+msgstr "Weapons: capped at Rank 40"
+
 msgid "leaderboard_col_name"
 msgstr "Name"
 
@@ -19354,7 +19418,7 @@ msgid "map_key_all_sections_off"
 msgstr "Everything here is switched off in the map's settings."
 
 msgid "map_key_tt_click_icon_toggle"
-msgstr "%1 - Click icon to toggle"
+msgstr "%1 - Click to toggle"
 
 msgid "map_key_tt_focus_56x"
 msgstr "Click to focus on map (56x)"
@@ -19532,6 +19596,9 @@ msgstr "Possible Loot"
 
 msgid "map_marker_monster_spawn"
 msgstr "Mob Spawn"
+
+msgid "map_marker_nodes"
+msgstr "City Mines & Groves"
 
 msgid "map_marker_npc_city"
 msgstr "NPC Cities"
@@ -20795,7 +20862,7 @@ msgstr ""
 "up to 8% of it, more the lower your health."
 
 # BEGIN generated mastery alteration strings (scripts/apply_mastery_alteration_strings.py)
-# 
+#
 # Generated from pvemasteryconfig.xml. Do not hand-edit: re-run the script.
 # The English here IS the config prose, so the window and the .po cannot
 # disagree about what the ability says.
@@ -24823,9 +24890,9 @@ msgstr "Unequip All"
 
 msgid "paperdoll_button_unequip_all_tooltip"
 msgstr ""
-"Takes off your armor, robe, clothing, cape and jewelry (only while you wear "
-"armor or clothing). Weapons, ammo and the utility slots stay equipped. "
-"Instant at a bank out of combat, otherwise after 20 seconds."
+"Takes off your armor, clothing, cape and jewelry (only while you wear armor "
+"or clothing). Weapons, ammo and the utility slots stay equipped. Instant at "
+"a bank out of combat, otherwise after 20 seconds."
 
 msgid "paperdoll_effect_modifier_1"
 msgstr "Obelisk of Ragunius"
@@ -24845,6 +24912,9 @@ msgstr "Clan sea villages offensive PVE bonus"
 msgid "paperdoll_effect_modifier_6"
 msgstr "Clan sea villages offensive siege bonus"
 
+msgid "paperdoll_enchantment_cap_suffix"
+msgstr "(cap: %1)"
+
 msgid "paperdoll_enchantment_more"
 msgstr "+%1 more"
 
@@ -24859,10 +24929,10 @@ msgstr "Clan: %1"
 
 msgid "paperdoll_info_armor"
 msgstr ""
-"Only the helmet and the chest piece can be enchanted, and like enchantments "
-"do not combine: with two Strength enchantments, only the stronger one "
-"applies. A robe replaces your armor: putting one on takes off everything you "
-"wear, and its hood goes in the helmet slot."
+"Only the helmet and the chest piece (including robes) can be enchanted, and "
+"like enchantments do not combine: with two Strength enchantments, only the "
+"stronger one applies. Robes equip in the chest slot, and their hoods go in "
+"the helmet slot."
 
 msgid "paperdoll_info_armor_penalties"
 msgstr ""
@@ -24878,7 +24948,7 @@ msgstr ""
 msgid "paperdoll_info_clothing"
 msgstr ""
 "Clothing and jewelry are worn under your armor. They mainly reduce the "
-"damage your other equipped armor takes. A robe takes them off too."
+"damage your other equipped armor takes."
 
 msgid "paperdoll_info_enchantments"
 msgstr ""
@@ -25073,7 +25143,7 @@ msgid "paperdoll_slot_talisman_locked_level"
 msgstr "Slayer Master Aero sells this slot from Slayer level %1."
 
 msgid "paperdoll_slot_torso"
-msgstr "Chest"
+msgstr "Chest or Robe"
 
 msgid "paperdoll_slot_weapon"
 msgstr "Main Hand"
@@ -25788,6 +25858,12 @@ msgstr ""
 
 msgid "playerstats_lawful_restraint"
 msgstr "Lawful Restraint: counts as %1 outside lawless lands."
+
+msgid "playerstats_lawful_restraint_protection"
+msgstr "Lawful Restraint: reduced by -%1 from %2 (capped at standard Plate)."
+
+msgid "playerstats_lawful_restraint_trained"
+msgstr "Lawful Restraint: counts as %1 outside lawless lands (trained: %2)."
 
 msgid "playerstats_penalty_from"
 msgstr "starts at %1"
@@ -28433,8 +28509,14 @@ msgstr "Mana %1"
 msgid "skillcard_cost_stamina"
 msgstr "Stamina %1"
 
+msgid "skillcard_lawful_restraint"
+msgstr "Lawful Restraint: counts as level %1 outside lawless lands."
+
 msgid "skillcard_level"
 msgstr "LV %1"
+
+msgid "skillcard_level_capped"
+msgstr "LV %1 (%2)"
 
 msgid "skillcard_shared_cooldown"
 msgstr "Shared cooldown: %1"
