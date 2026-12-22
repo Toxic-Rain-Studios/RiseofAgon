@@ -9067,6 +9067,10 @@ msgstr ""
 msgid "NOTIFICATION_CRAFT_TASK_DELIVERED"
 msgstr "%1 takes your delivery (%2 tasks). Thank you!"
 
+#. A crafted task asks for bags or sacks and the player carries them, but they still hold items: they must be emptied before the task can be handed in. No parameters.
+msgid "NOTIFICATION_CRAFT_TASK_FULL_CONTAINER"
+msgstr "To hand in your crafting task, you need to empty the containers"
+
 #. A clan holding's Crafter's Board refused the player: the holding's market and bank access rules (the owner clan's policy) do not let them in. Same wording as NOTIFICATION_CLAN_CITY_BANK_ACCESS_DENIED.
 msgid "NOTIFICATION_CRAFT_TASK_HOLDING_DENIED"
 msgstr ""
