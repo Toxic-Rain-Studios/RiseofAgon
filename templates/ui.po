@@ -17475,59 +17475,60 @@ msgid "key_shift"
 msgstr "Shift"
 
 msgid "lawful_restraint_mod_armor"
-msgstr "Armor"
+msgstr "Armor Protections"
 
 msgid "lawful_restraint_mod_armor_val"
-msgstr "Max Plate"
+msgstr "Capped at Tailoring/Armorsmithing Level 100 Equivalent"
 
 msgid "lawful_restraint_mod_enchants"
 msgstr "Enchantments"
 
 msgid "lawful_restraint_mod_enchants_val"
-msgstr "Max Quality 3"
+msgstr "Capped at Quality 3"
 
 msgid "lawful_restraint_mod_skills"
-msgstr "Combat Skills & Spells"
+msgstr "Combat Spells & Skills"
 
 msgid "lawful_restraint_mod_skills_val"
-msgstr "Max 60"
+msgstr "Capped at 60.00"
 
 msgid "lawful_restraint_mod_stats"
-msgstr "Stats"
+msgstr "Attributes"
 
 msgid "lawful_restraint_mod_stats_val"
-msgstr "Max 75 (trained level preserved)"
+msgstr "Capped at 75.00"
 
 msgid "lawful_restraint_mod_weapons"
 msgstr "Weapons"
 
 msgid "lawful_restraint_mod_weapons_val"
-msgstr "Max Rank 40"
+msgstr "Capped at Rank 40"
 
 #. Lawful Restraint visual indicators (Paperdoll, Modifiers, Spells/Skills, Skill Card)
 msgid "lawful_restraint_pill_label"
 msgstr "Lawful Restraint Active"
 
 msgid "lawful_restraint_pill_title"
-msgstr "Lawful Restraint (Active)"
+msgstr "!Lawful Restraint is Active!"
 
 msgid "lawful_restraint_tip_armor"
-msgstr "Armor Protections: capped at Plate"
+msgstr ""
+"Armor Protections: Capped at Tailoring/Armorsmithing Level 100 Equivalent"
 
 msgid "lawful_restraint_tip_enchants"
-msgstr "Enchantments: capped at Quality 3"
+msgstr "Enchantments: Capped at Quality 3"
 
 msgid "lawful_restraint_tip_lawless"
-msgstr "Travel to Lawless lands for full power."
+msgstr "Return to a Lawless area to be at full power."
 
 msgid "lawful_restraint_tip_skills"
-msgstr "Combat Skills & Spells: capped at 60"
+msgstr "Combat Spells & Skills: Capped at 60.00"
 
 msgid "lawful_restraint_tip_stats"
-msgstr "Base Stats: capped at 75 (trained level preserved)"
+msgstr "Attributes: Capped at 75.00"
 
 msgid "lawful_restraint_tip_weapons"
-msgstr "Weapons: capped at Rank 40"
+msgstr "Weapons: Capped at Rank 40"
 
 msgid "leaderboard_col_name"
 msgstr "Name"
@@ -24963,8 +24964,8 @@ msgstr ""
 
 msgid "paperdoll_info_talismans"
 msgstr ""
-"The first slot takes a rune book or a talisman. The second and third take "
-"talismans and are bought from Slayer Master Aero."
+"Equip up to three Slayer talismans. The second and third slots are bought "
+"from Slayer Master Aero."
 
 msgid "paperdoll_info_utility"
 msgstr ""
@@ -25116,7 +25117,7 @@ msgid "paperdoll_slot_robe"
 msgstr "Robe"
 
 msgid "paperdoll_slot_rune_book"
-msgstr "Rune Book or Talisman"
+msgstr "Talisman"
 
 msgid "paperdoll_slot_shield"
 msgstr "Shield"
@@ -25860,7 +25861,9 @@ msgid "playerstats_lawful_restraint"
 msgstr "Lawful Restraint: counts as %1 outside lawless lands."
 
 msgid "playerstats_lawful_restraint_protection"
-msgstr "Lawful Restraint: reduced by -%1 from %2 (capped at standard Plate)."
+msgstr ""
+"Lawful Restraint: reduced by -%1 from %2 (capped at Tailoring/Armorsmithing "
+"Level 100 Equivalent)."
 
 msgid "playerstats_lawful_restraint_trained"
 msgstr "Lawful Restraint: counts as %1 outside lawless lands (trained: %2)."
