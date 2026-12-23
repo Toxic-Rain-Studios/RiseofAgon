@@ -2134,6 +2134,9 @@ msgstr "You carry no caches."
 msgid "cache_menu_open"
 msgstr "Open"
 
+msgid "cache_menu_open_all"
+msgstr "Open all %1"
+
 msgid "cache_menu_skip"
 msgstr "Skip spinning"
 
@@ -7263,11 +7266,20 @@ msgstr "Locked"
 msgid "cosmetic_mount_active"
 msgstr "Active"
 
+msgid "cosmetic_mount_all"
+msgstr "All mounts"
+
+msgid "cosmetic_mount_all_sets"
+msgstr "All sets"
+
 msgid "cosmetic_mount_already_owned"
 msgstr "You already own this mount skin. Your scroll has not been consumed."
 
 msgid "cosmetic_mount_and"
 msgstr "%1 and %2"
+
+msgid "cosmetic_mount_count"
+msgstr "%1 skins"
 
 msgid "cosmetic_mount_default"
 msgstr "Use Default"
@@ -7303,6 +7315,9 @@ msgstr "Loading mount skins..."
 msgid "cosmetic_mount_locked"
 msgstr "Locked"
 
+msgid "cosmetic_mount_none"
+msgstr "No skins match these filters."
+
 msgid "cosmetic_mount_owned"
 msgstr "Owned"
 
@@ -7311,6 +7326,21 @@ msgstr "This look's model files are not installed, so it cannot be previewed."
 
 msgid "cosmetic_mount_selection_saved"
 msgstr "Mount appearance saved."
+
+msgid "cosmetic_mount_set_bloodmoon"
+msgstr "Blood Moon"
+
+msgid "cosmetic_mount_set_ember"
+msgstr "Emberscale"
+
+msgid "cosmetic_mount_show_all"
+msgstr "Show: All"
+
+msgid "cosmetic_mount_show_locked"
+msgstr "Show: Locked"
+
+msgid "cosmetic_mount_show_owned"
+msgstr "Show: Owned"
 
 msgid "cosmetic_mount_skins"
 msgstr "Mount Skins"
@@ -7324,6 +7354,9 @@ msgstr "Mount skin unlocked."
 msgid "cosmetic_mount_use"
 msgstr "Use"
 
+msgid "cosmetic_mount_wearing"
+msgstr "Wearing"
+
 msgid "cosmetic_owned"
 msgstr "Owned"
 
@@ -7333,6 +7366,9 @@ msgstr "Refresh"
 msgid "cosmetic_scroll_help"
 msgstr "Use a spell skin scroll to unlock an appearance permanently."
 
+msgid "cosmetic_search_count_of"
+msgstr "%1 of %2"
+
 msgid "cosmetic_select"
 msgstr "Activate"
 
@@ -7341,6 +7377,54 @@ msgstr "Spell appearance saved."
 
 msgid "cosmetic_shop_weapon_all_types"
 msgstr "All weapons"
+
+msgid "cosmetic_skins_all"
+msgstr "All"
+
+msgid "cosmetic_skins_all_items"
+msgstr "All items"
+
+msgid "cosmetic_skins_all_types"
+msgstr "All types"
+
+msgid "cosmetic_skins_any_item"
+msgstr "%1 (any)"
+
+msgid "cosmetic_skins_count"
+msgstr "%1 skins"
+
+msgid "cosmetic_skins_empty"
+msgstr "No item skins yet."
+
+msgid "cosmetic_skins_no_preview"
+msgstr "No preview for this skin."
+
+msgid "cosmetic_skins_none"
+msgstr "No skins match these filters."
+
+msgid "cosmetic_skins_sort_item"
+msgstr "Sort: Item"
+
+msgid "cosmetic_skins_sort_name"
+msgstr "Sort: Name"
+
+msgid "cosmetic_skins_sort_owned"
+msgstr "Sort: Owned first"
+
+msgid "cosmetic_skins_sort_type"
+msgstr "Sort: Type"
+
+msgid "cosmetic_spell_show_all"
+msgstr "Show: All"
+
+msgid "cosmetic_spell_show_locked"
+msgstr "Show: Locked"
+
+msgid "cosmetic_spell_show_owned"
+msgstr "Show: Owned"
+
+msgid "cosmetic_spell_skin_for"
+msgstr "Changes the look of %1."
 
 msgid "cosmetic_spell_skins"
 msgstr "Spell Skins"
@@ -28865,6 +28949,64 @@ msgstr "SHARED"
 
 msgid "slayer_board_title"
 msgstr "Slayer Contract Board"
+
+msgid "slayer_cache_menu_chances"
+msgstr "Skin %1   Talisman %2"
+
+msgid "slayer_cache_note_mount"
+msgstr "Mount skin. Comes as a tradeable scroll."
+
+msgid "slayer_cache_note_skin"
+msgstr "Weapon or shield skin. Comes as a tradeable scroll."
+
+msgid "slayer_cache_note_stack"
+msgstr "A stack of %1."
+
+msgid "slayer_cache_note_talisman"
+msgstr "Identify it to see its bonuses."
+
+msgid "slayer_cache_note_tokens"
+msgstr "%1 tokens. Each is worth %2 Slayer Points."
+
+msgid "slayer_cache_odds_always"
+msgstr "Always"
+
+msgid "slayer_cache_odds_foot"
+msgstr ""
+"Chances are per cache opened. Talisman Luck can raise a talisman's grade."
+
+msgid "slayer_cache_odds_hint"
+msgstr "Drag to turn, scroll to zoom"
+
+msgid "slayer_cache_odds_mount_total"
+msgstr ",  mount %1"
+
+msgid "slayer_cache_odds_one_in"
+msgstr "1 in %1 caches"
+
+msgid "slayer_cache_odds_reagents"
+msgstr "Reagents, one stack"
+
+msgid "slayer_cache_odds_skins"
+msgstr "Skins"
+
+msgid "slayer_cache_odds_talismans"
+msgstr "Sealed talisman"
+
+msgid "slayer_cache_odds_title"
+msgstr "What's Inside"
+
+msgid "slayer_cache_odds_tokens"
+msgstr "Tokens and arrows"
+
+msgid "slayer_cache_won_mount"
+msgstr "Mount skin"
+
+msgid "slayer_cache_won_skin"
+msgstr "Weapon skin"
+
+msgid "slayer_cache_won_talisman"
+msgstr "Sealed talisman"
 
 msgid "slayer_contract_rarity_1"
 msgstr "Uncommon %1"
