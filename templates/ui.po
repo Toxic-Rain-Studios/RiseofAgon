@@ -17615,7 +17615,7 @@ msgid "lawful_restraint_mod_stats"
 msgstr "Attributes"
 
 msgid "lawful_restraint_mod_stats_val"
-msgstr "Capped at 75.00"
+msgstr "Capped at 75"
 
 msgid "lawful_restraint_mod_weapons"
 msgstr "Weapons"
@@ -17644,7 +17644,7 @@ msgid "lawful_restraint_tip_skills"
 msgstr "Combat Spells & Skills: Capped at 60.00"
 
 msgid "lawful_restraint_tip_stats"
-msgstr "Attributes: Capped at 75.00"
+msgstr "Attributes: Capped at 75"
 
 msgid "lawful_restraint_tip_weapons"
 msgstr "Weapons: Capped at Rank 40"
@@ -19468,6 +19468,9 @@ msgstr "Tile ID: %1"
 msgid "map_gm_tooltip_coordinates"
 msgstr "World coordinates: %1"
 
+msgid "map_god_active_events"
+msgstr "Active God Events"
+
 msgid "map_god_altars"
 msgstr "God Altars"
 
@@ -19740,6 +19743,12 @@ msgstr "Sea Currents"
 
 msgid "map_marker_overlays_tile_rating"
 msgstr "Tile Rating"
+
+msgid "map_marker_owned_clan_holdings"
+msgstr "My Clan Cities"
+
+msgid "map_marker_owned_faction_holdings"
+msgstr "My Faction Cities"
 
 msgid "map_marker_owner_label"
 msgstr "Owner: %1"
@@ -20351,6 +20360,12 @@ msgstr "Shows places that fit no other group, such as the gods' altars."
 
 msgid "map_tt_struct_npc_cities"
 msgstr "Shows cities and capitals run by NPCs."
+
+msgid "map_tt_struct_owned_clan_holdings"
+msgstr "Shows cities and hamlets owned by your clan."
+
+msgid "map_tt_struct_owned_faction_holdings"
+msgstr "Shows faction cities and hamlets owned by your faction."
 
 msgid "map_tt_struct_villages"
 msgstr "Shows villages that clans can capture and hold."
