@@ -15110,6 +15110,9 @@ msgstr "%1 is in use and cannot be enchanted now."
 msgid "enchanting_direct_item_no_slot"
 msgstr "%1 has no free enchant slot."
 
+msgid "enchanting_direct_item_transmuted"
+msgstr "%1 is already transmuted."
+
 msgid "enchanting_direct_item_wrong_type"
 msgstr "This enchant does not go on %1."
 
@@ -15134,8 +15137,14 @@ msgstr "%1 item(s) skipped: no free enchant slot."
 msgid "enchanting_direct_skip_not_covered"
 msgstr "%1 item(s) not enchanted: not enough materials or gold."
 
+msgid "enchanting_direct_skip_transmuted"
+msgstr "%1 item(s) skipped: they are already transmuted."
+
 msgid "enchanting_direct_skip_wrong_type"
 msgstr "%1 item(s) skipped: this enchant does not go on them."
+
+msgid "enchanting_direct_transmuted"
+msgstr "Transmuted %1 into %2."
 
 msgid "faction_war_reason_assist"
 msgstr "kill assist"
