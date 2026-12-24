@@ -11116,6 +11116,11 @@ msgstr "You left your interdiction contract."
 msgid "faction_jobs_interdiction_16"
 msgstr "Signal intercepted at %1."
 
+#. The answer to a Hunter's interdiction contract request at another faction's board (17).
+msgid "faction_jobs_interdiction_17"
+msgstr ""
+"Take interdiction contracts at your own faction's capital or a hub it holds."
+
 #. FJ8d: refused.
 msgid "faction_jobs_interdiction_2"
 msgstr "Only Hunters take interdiction contracts."
@@ -11429,6 +11434,10 @@ msgstr "Runic Relay at %1 sabotaged! Your faction points are on their way."
 #. FJ8c: the answer to a Raider's relay sabotage job request or attempt (16).
 msgid "faction_jobs_sabotage_16"
 msgstr "You left your sabotage job."
+
+#. The answer to a Raider's relay sabotage job request at another faction's board (17).
+msgid "faction_jobs_sabotage_17"
+msgstr "Take sabotage jobs at your own faction's capital or a hub it holds."
 
 #. FJ8c: the answer to a Raider's relay sabotage job request or attempt (2).
 msgid "faction_jobs_sabotage_2"
@@ -27747,6 +27756,12 @@ msgstr "Stability %1 / %2 (%3)"
 #. Rune battle panel header. %1 rune glyph name.
 msgid "rune_hud_title"
 msgstr "Rune battle: %1"
+
+#. On screen: a faction with no border to a lawful glyph took one of its altars in a battle. It can hold altars but cannot drain or win the glyph.
+msgid "rune_no_border_no_drain"
+msgstr ""
+"Your faction has no border with this glyph. You can hold its altars, but you "
+"cannot drain or win it."
 
 #. Target plate of a rune glyph whose battle is running.
 msgid "rune_target_battle"
