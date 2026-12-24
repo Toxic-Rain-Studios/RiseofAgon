@@ -17411,6 +17411,9 @@ msgstr "Beneath the Roots"
 msgid "journal_section_combat"
 msgstr "Combat"
 
+msgid "journal_section_crafters_union"
+msgstr "Crafters' Union"
+
 msgid "journal_section_crafting"
 msgstr "Crafting"
 
@@ -27370,6 +27373,14 @@ msgstr "Swords"
 msgid "research_tree_clock_days"
 msgstr "%1d %2"
 
+#. Research panel: beside the state, how much of the materials is committed (%1 = a percentage with its sign).
+msgid "research_tree_committed"
+msgstr "%1 committed"
+
+#. Research panel: as above while the timer runs; %2 = how long the committed materials still run, such as 25 min.
+msgid "research_tree_committed_time"
+msgstr "%1 committed, %2 in progress"
+
 msgid "research_tree_count"
 msgstr "%1 / %2"
 
@@ -27380,11 +27391,11 @@ msgid "research_tree_days"
 msgstr "%1 days"
 
 msgid "research_tree_donate"
-msgstr "Donate"
+msgstr "Commit"
 
 #. Research book: a research's button that donates every material in the backpack.
 msgid "research_tree_donate_all"
-msgstr "Donate all"
+msgstr "Commit all"
 
 msgid "research_tree_empty"
 msgstr "The research trees could not be loaded."
@@ -27394,7 +27405,7 @@ msgstr "On every route: %1"
 
 #. Research book: the button beside one material of a running research that donates that material from the backpack.
 msgid "research_tree_give"
-msgstr "Give"
+msgstr "Commit"
 
 msgid "research_tree_hint"
 msgstr ""
@@ -27531,7 +27542,7 @@ msgstr "Research time"
 
 #. Research book: a research that has used what was donated.
 msgid "research_tree_waiting"
-msgstr "Paused: donate more materials to carry on."
+msgstr "Paused: commit more materials to carry on."
 
 msgid "research_view_go"
 msgstr "Go to %1"

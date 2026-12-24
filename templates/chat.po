@@ -14153,7 +14153,7 @@ msgstr "%1 cannot be read. Use it to begin research in your research book."
 
 #. Some of a research's materials donated. Runtime parameters: the item.
 msgid "NOTIFICATION_TREE_RESEARCH_DONATED"
-msgstr "You have donated materials to your research of %1."
+msgstr "You have committed materials to your research of %1."
 
 #. Every material of a research donated. Runtime parameters: the item.
 msgid "NOTIFICATION_TREE_RESEARCH_DONATED_ALL"
@@ -14197,7 +14197,7 @@ msgstr "All %1 of your %2 research slots are in use."
 
 #. A research has used up what was donated and waits for more. Runtime parameters: the item.
 msgid "NOTIFICATION_TREE_RESEARCH_STALLED"
-msgstr "Your research of %1 has paused. Invest more materials to continue."
+msgstr "Your research of %1 has paused. Commit more materials to continue."
 
 #. Research from the research book: research started. Runtime parameters: the item.
 msgid "NOTIFICATION_TREE_RESEARCH_STARTED"
