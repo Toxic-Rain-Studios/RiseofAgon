@@ -10848,6 +10848,9 @@ msgstr "Up to %1 FP - no deposit"
 msgid "faction_job_hud_pending"
 msgstr "Payout pending: %1 crates unresolved"
 
+msgid "faction_job_hud_staging"
+msgstr "Drop-off: a staging point outside the town"
+
 msgid "faction_job_hud_summon"
 msgstr "Summon replacement wagon (%1 gold)"
 
@@ -11391,8 +11394,8 @@ msgstr "a wagon appearance"
 #. FJ8c: the answer to a Raider's relay sabotage job request or attempt (0). %1 the glyph name.
 msgid "faction_jobs_sabotage_0"
 msgstr ""
-"Sabotage job taken: sabotage the Runic Relay at the %1 glyph stone before "
-"the job runs out."
+"Sabotage job taken. Go to the %1 glyph stone, hold F and choose Sabotage "
+"Runic Relay before the job runs out."
 
 #. FJ8c: the answer to a Raider's relay sabotage job request or attempt (1).
 msgid "faction_jobs_sabotage_1"
@@ -11944,6 +11947,14 @@ msgstr "Intercepting the signal: hold still."
 msgid "fj_interdiction_token_lost"
 msgstr "An interdiction token that is not yours crumbles to dust."
 
+#. Label of the waypoint on the checkpoint where a Hunter delivers the interdiction token.
+msgid "fj_interdiction_wp_checkpoint"
+msgstr "Checkpoint"
+
+#. Label of the waypoint on a Hunter's next interdiction signal (one of the glyph's altars).
+msgid "fj_interdiction_wp_signal"
+msgstr "Logistics signal"
+
 msgid "fj_mission_accepted"
 msgstr "Recovery mission accepted. Watch your map for tracking reports."
 
@@ -12083,6 +12094,18 @@ msgstr "You stopped the relay sabotage."
 #. FJ8c: the glyph stone's line to a player during a relay sabotage.
 msgid "fj_sabotage_done"
 msgstr "The relay is broken. Waiting for your faction to confirm the sabotage."
+
+#. The sabotage job card: what to do at the glyph stone. Sabotage Runic Relay is the stone's menu entry.
+msgid "fj_sabotage_hud_how"
+msgstr "Hold F at the stone: Sabotage Runic Relay"
+
+#. Title of a Raider's relay sabotage job on the job card, the map marker and the on-screen waypoint: the glyph's name.
+msgid "fj_sabotage_hud_title"
+msgstr "Sabotage: %1"
+
+#. The sabotage job card: how far the glyph stone is in metres, and the compass direction (N, NE, ...).
+msgid "fj_sabotage_hud_where"
+msgstr "Glyph stone: %1 m %2"
 
 #. FJ8c: the glyph stone's line to a player during a relay sabotage.
 msgid "fj_sabotage_interrupted"
