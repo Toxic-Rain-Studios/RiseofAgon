@@ -16393,6 +16393,10 @@ msgstr "View"
 msgid "interaction_window_title"
 msgstr "Vendor"
 
+msgid "inventory_bag_holds_bound_item"
+msgstr ""
+"This bag holds %1, which cannot leave your inventory. Take it out first."
+
 msgid "inventory_batch_delete_confirmation"
 msgstr "Are you sure you want to destroy a batch of %1?"
 
@@ -23744,6 +23748,21 @@ msgstr "Next"
 
 msgid "no"
 msgstr "No"
+
+msgid "node_vault_already_open"
+msgstr "%1 has already been opened."
+
+msgid "node_vault_cooldown"
+msgstr "%1 was emptied recently and starts to refill in about %2 min."
+
+msgid "node_vault_not_full"
+msgstr "%1 is only %2 full. It can be opened once it is full."
+
+msgid "node_vault_opening"
+msgstr "%1 is opening. You can harvest %2 here in %3 seconds."
+
+msgid "node_vault_unavailable"
+msgstr "%1 cannot be opened right now."
 
 msgid "not_attachable"
 msgstr "Not attachable"
