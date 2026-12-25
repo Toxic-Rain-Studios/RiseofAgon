@@ -14691,6 +14691,12 @@ msgstr "You have no points to spend."
 msgid "chat_level_drop_none_skill"
 msgstr "You have no skill points to spend."
 
+#. A click on + when every point is already planned.
+msgid "chat_level_drop_planned"
+msgstr ""
+"All your points are planned. Press Apply to spend them, or - to take some "
+"back."
+
 msgid "chat_level_grant"
 msgstr ""
 "Your combat skills and spells are worth character level %1, so your "
@@ -14984,10 +14990,22 @@ msgstr "You do not have enough skill points."
 msgid "chat_spelltree_refused"
 msgstr "You cannot learn that yet."
 
+#. The paid reset. Runtime parameters: the skill points returned, the attribute points returned, the gold paid.
+msgid "chat_spelltree_reset_all_done"
+msgstr ""
+"Your skills, spells and attributes were reset: %1 skill points and %2 "
+"attribute points returned, %3 gold paid."
+
+#. The paid reset stopped part way. Runtime parameters: the skill points returned, the attribute points returned.
+msgid "chat_spelltree_reset_all_incomplete"
+msgstr ""
+"Your reset could not finish: %1 skill points and %2 attribute points were "
+"returned for what was taken back. Please tell a game master."
+
 msgid "chat_spelltree_reset_blocked"
 msgstr ""
-"You can't reset your skills and spells right now, not in combat or in an "
-"instance."
+"You can't reset your skills, spells and attributes right now, not in combat "
+"or in an instance."
 
 #. The constellation panel's reset. Runtime parameters: the skill points returned, the gold paid (e.g. 10,000).
 msgid "chat_spelltree_reset_done"
@@ -15003,7 +15021,8 @@ msgstr ""
 "taken back. Please tell a game master."
 
 msgid "chat_spelltree_reset_nothing"
-msgstr "There is nothing to reset: no skill points have been spent."
+msgstr ""
+"There is nothing to reset: no skill or attribute points have been spent."
 
 #. No runtime parameters.
 msgid "chat_spelltree_unavailable"

@@ -625,8 +625,9 @@ msgstr "Back"
 
 msgid "abilities_lesson_catchup_rule"
 msgstr ""
-"Each point raises a skill by one level, up to your character level. The "
-"faint section of the skill bar shows how far you can catch up."
+"Each point raises a skill by one level, up to your character level. Mark "
+"levels with +, then press Apply. The faint section of the skill bar shows "
+"how far you can catch up."
 
 msgid "abilities_lesson_catchup_text"
 msgstr ""
@@ -7026,10 +7027,14 @@ msgid "constellation_tab_research"
 msgstr "Research"
 
 msgid "constellation_tip_max"
-msgstr "Catch this skill up to your level (%1), as far as your skill points go"
+msgstr ""
+"Catch this skill up to your level (%1), as far as your skill points go. "
+"Spent when you press Apply."
 
 msgid "constellation_tip_plus"
-msgstr "1 skill point: this skill 1 level closer to your level (Shift: 5)"
+msgstr ""
+"1 skill point: this skill 1 level closer to your level (Shift: 5). Spent "
+"when you press Apply."
 
 msgid "constellation_unlocks_itself"
 msgstr "(unlocks on its own)"
@@ -25096,8 +25101,9 @@ msgstr ""
 
 msgid "paperdoll_info_base_attributes"
 msgstr ""
-"Your six base attributes. Spend unspent attribute points with the + beside "
-"one; Shift-click spends 5. Hover an attribute to see what it does."
+"Your six base attributes. Plan attribute points with the + beside one (Shift-"
+"click plans 5), then press Apply to spend them. Hover an attribute to see "
+"what it does."
 
 msgid "paperdoll_info_clothing"
 msgstr ""
@@ -26057,6 +26063,18 @@ msgstr "Open this conversation in its own chat window."
 
 msgid "pm_strip_title"
 msgstr "Messages"
+
+#. Button on that bar: spends the planned points.
+msgid "point_plan_apply"
+msgstr "Apply"
+
+#. Button on that bar: drops the plan, nothing is spent.
+msgid "point_plan_cancel"
+msgstr "Cancel"
+
+#. The bar shown while points are planned with + but not spent yet. Runtime parameters: the points planned, the points left over.
+msgid "point_plan_text"
+msgstr "%1 planned, %2 left"
 
 msgid "polymorph_channel_broken"
 msgstr "The change is broken. The potion is still yours."
@@ -30934,7 +30952,7 @@ msgstr "Reset"
 
 #. The constellation panel (top right). Runtime parameter: the gold a reset costs, e.g. 10,000.
 msgid "spelltree_reset_text"
-msgstr "Reset all skills & spells. This costs %1 gold."
+msgstr "Reset all skills, spells and attributes. This costs %1 gold."
 
 msgid "spelltree_return"
 msgstr "Return"
@@ -31003,7 +31021,7 @@ msgstr "Unspent Attribute Points: %1"
 msgid "stats_unspent_points_hint"
 msgstr ""
 "Spend skill points in the Constellations window, and attribute points with "
-"the + beside each base attribute."
+"the + beside each base attribute. Nothing is spent until you press Apply."
 
 msgid "stats_unspent_points_shared"
 msgstr "Unspent Points: %1"
@@ -31913,6 +31931,14 @@ msgstr "Loadout"
 
 msgid "unbound"
 msgstr "(unbound)"
+
+#. The yes/no window before an unlock is paid for. Runtime parameters: the skill or spell, its price in skill points.
+msgid "unlock_confirm_text"
+msgstr "Unlock %1 for %2 skill points?"
+
+#. As unlock_confirm_text, when the price is 1 skill point.
+msgid "unlock_confirm_text_one"
+msgstr "Unlock %1 for 1 skill point?"
 
 msgid "vendor_can_afford"
 msgstr "You can afford this."
