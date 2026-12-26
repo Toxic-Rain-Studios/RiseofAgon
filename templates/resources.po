@@ -10067,6 +10067,11 @@ msgstr ""
 msgid "desc_r_Funhulks"
 msgstr " "
 
+msgid "desc_r_GM Regen Talisman"
+msgstr ""
+"Admins only. Worn in a talisman slot: 10 times your damage against monsters, "
+"and health, mana and stamina full every second. Cannot be traded or dropped."
+
 msgid "desc_r_GM Weapons"
 msgstr "Admin-only GM weapons."
 
@@ -26012,6 +26017,9 @@ msgstr "A round shield baked hard as oak and iced in the colours of Yule."
 msgid "display_name_r_Beverage"
 msgstr "Beverage"
 
+msgid "display_name_r_GM Regen Talisman"
+msgstr "GM Artifact Talisman"
+
 msgid "display_name_r_Mount Skin Scroll"
 msgstr "Mount Skin Scroll"
 
@@ -32720,6 +32728,9 @@ msgstr "Funhulk_03 Cannon_01"
 
 msgid "r_Funhulks"
 msgstr "Funhulks"
+
+msgid "r_GM Regen Talisman"
+msgstr "GM Artifact Talisman"
 
 msgid "r_Game Time Token"
 msgstr "Game Time Token"
