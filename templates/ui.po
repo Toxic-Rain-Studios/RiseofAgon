@@ -2090,6 +2090,116 @@ msgstr "Your mount is moving faster on a paved road."
 msgid "buff_road_speed_wagon_desc"
 msgstr "Your wagon is moving faster on a paved road."
 
+msgid "bugreport_cancel"
+msgstr "Cancel"
+
+msgid "bugreport_category"
+msgstr "What is it about?"
+
+msgid "bugreport_category_exploit"
+msgstr "An exploit or cheating"
+
+msgid "bugreport_category_gameplay"
+msgstr "Combat, skills or movement"
+
+msgid "bugreport_category_interface"
+msgstr "Windows, text or controls"
+
+msgid "bugreport_category_items"
+msgstr "Items or crafting"
+
+msgid "bugreport_category_other"
+msgstr "Something else"
+
+msgid "bugreport_category_performance"
+msgstr "Performance, sound or graphics"
+
+msgid "bugreport_category_quest"
+msgstr "Quests or tasks"
+
+msgid "bugreport_category_world"
+msgstr "World, monsters or buildings"
+
+msgid "bugreport_close"
+msgstr "Close"
+
+msgid "bugreport_err_blocked"
+msgstr "You can no longer send bug reports from this account."
+
+msgid "bugreport_err_cooldown"
+msgstr ""
+"You just sent a report. Please wait a little before sending another one. "
+"Your text is still here."
+
+msgid "bugreport_err_daily_limit"
+msgstr ""
+"You have sent as many reports as you can for one day. Please try again "
+"tomorrow."
+
+msgid "bugreport_err_disabled"
+msgstr "Bug reports are switched off right now. Your text is still here."
+
+msgid "bugreport_err_failed"
+msgstr ""
+"The report could not be sent. Please try again. Your text is still here."
+
+msgid "bugreport_err_no_answer"
+msgstr "No answer from the server. Your text is still here."
+
+msgid "bugreport_err_too_long"
+msgstr "Your text is too long. Please shorten it."
+
+msgid "bugreport_files_failed"
+msgstr ""
+"Your report arrived, but the game log or screenshot could not be sent. You "
+"don't need to send it again."
+
+msgid "bugreport_files_sending"
+msgstr ""
+"Your game log is still being sent. You can close this window and play on, "
+"but please don't quit the game yet."
+
+msgid "bugreport_notice"
+msgstr ""
+"Your report also sends your character's details, items and location, your "
+"game log, and basic information about your game. Never write your password "
+"in a report."
+
+msgid "bugreport_screenshot_failed"
+msgstr "No screenshot could be taken. You can still send your report."
+
+msgid "bugreport_screenshot_hint"
+msgstr ""
+"Taken when you opened this window. Click it to see it larger. It shows only "
+"the game, but it can include chat. It is only sent if you tick the box."
+
+msgid "bugreport_screenshot_title"
+msgstr "Screenshot"
+
+msgid "bugreport_send"
+msgstr "Send report"
+
+msgid "bugreport_send_screenshot"
+msgstr "Send screenshot"
+
+msgid "bugreport_sending"
+msgstr "Sending..."
+
+msgid "bugreport_sent"
+msgstr "Report #%1 sent. Thank you!"
+
+msgid "bugreport_sent_body"
+msgstr "The developers will look at it. You won't get a reply in the game."
+
+msgid "bugreport_title"
+msgstr "Report a Bug"
+
+msgid "bugreport_too_short"
+msgstr "Please describe the bug in at least %1 characters."
+
+msgid "bugreport_what_happened"
+msgstr "What happened?"
+
 msgid "button_accept"
 msgstr "Accept"
 
@@ -19082,6 +19192,9 @@ msgstr "Backpack"
 
 msgid "mainmenu_boards"
 msgstr "Boards"
+
+msgid "mainmenu_bug_report"
+msgstr "Report a Bug"
 
 msgid "mainmenu_character"
 msgstr "Character"
