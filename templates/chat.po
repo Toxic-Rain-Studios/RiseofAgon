@@ -15566,6 +15566,12 @@ msgstr "[Chronicle] You carry %1 %3. This costs %2."
 msgid "marks_vendor_short_now"
 msgstr "[Log] Your account does not have %1 Marks to spend."
 
+msgid "party_kill_credit_fell_short"
+msgstr "No credit for %1: not enough damage or healing in its fight."
+
+msgid "party_kill_credit_other_party"
+msgstr "No daily credit for %1: another party or player did more damage to it."
+
 msgid "pilgrimage_break_died"
 msgstr "Your prayer is broken: you have fallen."
 

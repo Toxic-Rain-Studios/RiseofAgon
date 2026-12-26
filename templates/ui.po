@@ -25443,6 +25443,11 @@ msgstr ""
 msgid "party_kick"
 msgstr "Kick"
 
+msgid "party_kill_credit_marker_tooltip"
+msgstr ""
+"Next kill credit for tasks and contracts. Dungeon dailies share every kill "
+"your party gets credit for."
+
 msgid "party_leader_named"
 msgstr "Leader: %1"
 
@@ -26742,6 +26747,9 @@ msgstr "Complete - ready to turn in"
 
 msgid "quest_tracker_ready_to_turn_in"
 msgstr "Complete - return to %1"
+
+msgid "quest_tracker_sharing"
+msgstr "%1 sharing"
 
 msgid "quest_tracker_target_deliver"
 msgstr "Deliver to %1"
