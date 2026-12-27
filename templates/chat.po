@@ -15667,6 +15667,39 @@ msgstr ""
 "^Cred^That quest could not be accepted. Talk to the quest giver and try "
 "again."
 
+msgid "slayer_collector_broken"
+msgstr "[Slayer] Your Slayer's Collector was broken. Anyone can loot it now."
+
+msgid "slayer_collector_dormant"
+msgstr ""
+"[Slayer] Your Slayer's Collector has stopped: your party has too many, or "
+"another one too close to it."
+
+msgid "slayer_collector_expired"
+msgstr "[Slayer] Your Slayer's Collector ran out. Anyone can loot it now."
+
+#. %1 = character name, %2 = minutes.
+msgid "slayer_collector_last_opened"
+msgstr "[Slayer] Last opened by %1, %2 min ago."
+
+#. %1 = character name, %2 = minutes.
+msgid "slayer_collector_last_stranger"
+msgstr "[Slayer] Last opened by %1, %2 min ago. Not in your party."
+
+#. %1 = how many a party may have.
+msgid "slayer_collector_party_full"
+msgstr "[Slayer] Your party already has %1 Slayer's Collectors."
+
+msgid "slayer_collector_too_close"
+msgstr ""
+"[Slayer] Too close to another Slayer's Collector of your party. Place it "
+"outside the ring."
+
+msgid "slayer_collector_wait"
+msgstr ""
+"[Slayer] Your last Slayer's Collector is still being set up. Try again in a "
+"moment."
+
 msgid "slayer_rarity_0"
 msgstr "Common"
 

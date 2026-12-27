@@ -18097,6 +18097,16 @@ msgstr ""
 "Opens one Slayer Cache, the chest at Slayer Master Aero's camps, which holds "
 "a sealed Immaculate talisman. Aero sells the keys for Slayer Points."
 
+msgid "desc_r_Slayer Collector"
+msgstr " "
+
+msgid "desc_r_Slayer Collector Item"
+msgstr ""
+"Double-click to place it on the ground. Pulls the loot of your party's "
+"monster graves inside its ring into the chest, for 2 hours. Anyone who "
+"breaks it, or breaks the law, can take what is in it. Up to 4 per party, "
+"each outside the rings of the others. Cannot be picked up again."
+
 msgid "desc_r_Slayer Contract Board"
 msgstr "Slayer Contract Board."
 
@@ -18188,6 +18198,18 @@ msgstr ""
 
 msgid "desc_r_Slayer Slow Recall"
 msgstr "Unlocks the Slayer's slow recall to your bindstone. Bought once."
+
+msgid "desc_r_Slayer Soul Collector"
+msgstr " "
+
+msgid "desc_r_Slayer Soul Collector Item"
+msgstr ""
+"Double-click to place it on the ground. Pulls the loot of your party's "
+"monster graves inside its ring into the chest, for 2 hours. Also takes the "
+"souls of your party's kills inside its ring: 70% go into the chest as "
+"Ancient Essence, the killer gets none. Anyone who breaks it, or breaks the "
+"law, can take what is in it. Up to 4 per party, each outside the rings of "
+"the others. Cannot be picked up again."
 
 msgid "desc_r_Slayer Soul Tree Reset Token"
 msgstr ""
@@ -39231,6 +39253,12 @@ msgstr "Slayer Cache"
 msgid "r_Slayer Cache Key"
 msgstr "Slayer Cache Key"
 
+msgid "r_Slayer Collector"
+msgstr "Slayer's Collector"
+
+msgid "r_Slayer Collector Item"
+msgstr "Slayer's Collector"
+
 msgid "r_Slayer Contract Handins"
 msgstr "Slayer Contracts"
 
@@ -39287,6 +39315,12 @@ msgstr "Slayer Services"
 
 msgid "r_Slayer Slow Recall"
 msgstr "Slow Recall"
+
+msgid "r_Slayer Soul Collector"
+msgstr "Slayer's Soul Collector"
+
+msgid "r_Slayer Soul Collector Item"
+msgstr "Slayer's Soul Collector"
 
 msgid "r_Slayer Soul Tree Reset Token"
 msgstr "Soul Tree Reset Token"

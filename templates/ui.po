@@ -29106,6 +29106,53 @@ msgstr ""
 "\n"
 "Your progress (%2 of %3 slain) will be lost."
 
+msgid "slayer_bar_all_done"
+msgstr "All stages done"
+
+msgid "slayer_bar_kills"
+msgstr "%1 kills"
+
+msgid "slayer_bar_next"
+msgstr "%1 more kills"
+
+msgid "slayer_bar_next_one"
+msgstr "1 more kill"
+
+#. %1 = kills, %2 = stage.
+msgid "slayer_bar_next_stage"
+msgstr "%1 more kills to stage %2"
+
+#. %2 = stage.
+msgid "slayer_bar_next_stage_one"
+msgstr "1 more kill to stage %2"
+
+msgid "slayer_bar_nothing"
+msgstr "Nothing to hand in yet"
+
+msgid "slayer_bar_now"
+msgstr "Hand in now:"
+
+msgid "slayer_bar_now_stage"
+msgstr "Hand in now, stage %1:"
+
+msgid "slayer_bar_pays"
+msgstr "%1 XP, %2 points"
+
+msgid "slayer_bar_pays_later"
+msgstr "%1+ XP, %2+ points"
+
+msgid "slayer_bar_points"
+msgstr "+%1 points"
+
+msgid "slayer_bar_reward"
+msgstr "Contract reward"
+
+msgid "slayer_bar_stage"
+msgstr "Stage %1"
+
+msgid "slayer_bar_xp"
+msgstr "+%1 XP"
+
 #. %1 = cache name.
 msgid "slayer_board_cache"
 msgstr "+ %1"
@@ -29131,12 +29178,19 @@ msgstr "%1 h %2 min"
 msgid "slayer_board_minutes"
 msgstr "%1 min"
 
+msgid "slayer_board_ready_xp"
+msgstr "+%1 XP ready to hand in"
+
 msgid "slayer_board_reward"
 msgstr "Reward"
 
 #. %1 = a slayer_board_cache line.
 msgid "slayer_board_reward_cache"
 msgstr "Reward   %1"
+
+#. %1 = kills.
+msgid "slayer_board_row_ready"
+msgstr "DONE, %1 slain"
 
 msgid "slayer_board_shared_empty"
 msgstr "no shared contract is posted at this tier today"
@@ -29249,6 +29303,62 @@ msgstr ""
 "talisman?\n"
 "\n"
 "Or hunt on to %6 for better talisman odds."
+
+msgid "slayer_handin_do"
+msgstr "Hand in"
+
+msgid "slayer_handin_do_stage"
+msgstr "Hand in stage %1"
+
+msgid "slayer_handin_ends"
+msgstr "Handing in ends this contract."
+
+msgid "slayer_handin_keep"
+msgstr "Keep hunting"
+
+msgid "slayer_handin_later"
+msgstr "If you keep hunting instead"
+
+msgid "slayer_handin_later_points"
+msgstr "%1+ points"
+
+msgid "slayer_handin_later_row"
+msgstr "Stage %1, %2 more kills"
+
+#. %1 = level, %2 and %3 = XP before and after, %4 = XP the level needs.
+msgid "slayer_handin_level"
+msgstr "Level %1:  %2 to %3 of %4 XP"
+
+msgid "slayer_handin_level_top"
+msgstr "Level %1, the highest"
+
+msgid "slayer_handin_level_up"
+msgstr "Level %1 to level %2!"
+
+msgid "slayer_handin_not_yet"
+msgstr "Not yet"
+
+msgid "slayer_handin_now"
+msgstr "You get now"
+
+msgid "slayer_handin_now_stage"
+msgstr "You get now, for stage %1"
+
+msgid "slayer_handin_point_gain"
+msgstr "+%1% Point Gain included"
+
+msgid "slayer_handin_points"
+msgstr "+%1 Slayer Points"
+
+msgid "slayer_handin_talisman"
+msgstr "One sealed talisman"
+
+#. %1 = contract name.
+msgid "slayer_handin_title"
+msgstr "Hand in: %1"
+
+msgid "slayer_handin_xp"
+msgstr "+%1 Slayer XP"
 
 #. Button.
 msgid "slayer_journal_abandon"
@@ -29430,6 +29540,9 @@ msgstr "(+%1 more)"
 
 msgid "slayer_journal_range"
 msgstr "%1 to %2"
+
+msgid "slayer_journal_ready_colon"
+msgstr "Ready to hand in:"
 
 msgid "slayer_journal_reward_colon"
 msgstr "Reward:"
