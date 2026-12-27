@@ -17720,6 +17720,38 @@ msgstr "Wheel Up"
 msgid "key_shift"
 msgstr "Shift"
 
+#. Under the kill's XP: how much of it an XP boost paid.
+msgid "kill_xp_boost"
+msgstr "%1 boost"
+
+#. %1 mastery XP, %2 the mastery's name.
+msgid "kill_xp_mastery"
+msgstr "+%1 %2"
+
+#. Under the kill's XP: how much of it was rested XP.
+msgid "kill_xp_rested"
+msgstr "%1 rested"
+
+#. %1 Slayer XP.
+msgid "kill_xp_slayer"
+msgstr "+%1 Slayer"
+
+#. %1 is 1.
+msgid "kill_xp_soul"
+msgstr "+%1 soul"
+
+#. %1 souls.
+msgid "kill_xp_souls"
+msgstr "+%1 souls"
+
+#. Under the kill's XP: %1 is the share a kill still pays here, e.g. 40%.
+msgid "kill_xp_tired"
+msgstr "tired area, %1"
+
+#. Over the soul counter after a kill: %1 character XP.
+msgid "kill_xp_total"
+msgstr "+%1 XP"
+
 msgid "lawful_restraint_mod_armor"
 msgstr "Armor Protections"
 
