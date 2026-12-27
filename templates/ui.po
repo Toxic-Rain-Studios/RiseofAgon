@@ -3902,6 +3902,10 @@ msgstr "You begin opening the vault. Stay close and don't get hit."
 msgid "city_vault_out_of_range"
 msgstr "Move closer to the vault to open it."
 
+#. %1 minutes. Opening refused: the vault is full but still sealed.
+msgid "city_vault_sealed"
+msgstr "This vault is still sealed. It can be opened in %1 min."
+
 #. The Sigil left the opener's inventory during the charge.
 msgid "city_vault_sigil_gone"
 msgstr "Your Vault Sigil is gone - the vault stays sealed."
@@ -6184,6 +6188,10 @@ msgstr "Stored: %1 maintenance points"
 #. Vault plate.
 msgid "component_targeting_city_vault_opening"
 msgstr "Being opened"
+
+#. Vault plate while it is full but still sealed.
+msgid "component_targeting_city_vault_sealed"
+msgstr "Full, but still sealed - the map shows when it opens"
 
 msgid "component_targeting_controlled_by"
 msgstr "Controlled by %1"
@@ -19734,6 +19742,10 @@ msgstr "Full"
 #. World map, owners only: %1 stored maintenance points.
 msgid "map_marker_city_vault_mp"
 msgstr "%1 MP"
+
+#. %1 minutes. Map marker of a full vault that is still sealed.
+msgid "map_marker_city_vault_sealed"
+msgstr "Full, opens in %1 min"
 
 msgid "map_marker_clan_member"
 msgstr "Clan Member Markers"

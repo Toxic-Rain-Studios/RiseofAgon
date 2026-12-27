@@ -7233,6 +7233,10 @@ msgstr "%1 (%2) is opening the vault of %3!"
 msgid "NOTIFICATION_CITY_VAULT_PUBLIC"
 msgstr "The vault of %1 is filling up: everyone can see it now."
 
+#. %1 city, %2 minutes. To the city's owning clan: the vault is full but still sealed.
+msgid "NOTIFICATION_CITY_VAULT_SEALED"
+msgstr "The vault of %1 is full! It can be opened in %2 minutes."
+
 msgid "NOTIFICATION_CLANMEMBER_OFFLINE"
 msgstr "%2 %1 is now offline."
 
