@@ -9708,6 +9708,14 @@ msgstr "Very nutritional and delicious fish stew."
 msgid "desc_r_Fish and Chips"
 msgstr "Battered and pan-fried fish and potatoes."
 
+msgid "desc_r_Fishing Hole"
+msgstr ""
+"Rippling water where fish gather. Fish it with a fishing pole until it runs "
+"dry."
+
+msgid "desc_r_Fishing Holes"
+msgstr "Patches of rippling water where fish gather."
+
 msgid "desc_r_Fishing Pole"
 msgstr "An ordinary fishing pole that you can use to catch fish."
 
@@ -10067,6 +10075,11 @@ msgstr ""
 msgid "desc_r_Funhulks"
 msgstr " "
 
+msgid "desc_r_GM Fishing Hole"
+msgstr ""
+"A test spot placed by an admin. Every rare fish bites here. Every catch is "
+"logged."
+
 msgid "desc_r_GM Regen Talisman"
 msgstr ""
 "Admins only. Worn in a talisman slot: 10 times your damage against monsters, "
@@ -10074,6 +10087,16 @@ msgstr ""
 
 msgid "desc_r_GM Weapons"
 msgstr "Admin-only GM weapons."
+
+msgid "desc_r_Galeskipper"
+msgstr ""
+"A winged fish that bursts out of narrow waters and glides on wide wing-fins. "
+"It bites only at night, in the rivers of the lawless heart of Agon."
+
+msgid "desc_r_Galeskipper Sushi"
+msgstr ""
+"Sushi made of Galeskipper. Raises Dexterity and Quickness by 10 for 20 "
+"minutes."
 
 msgid "desc_r_Game Time Token"
 msgstr ""
@@ -11244,6 +11267,12 @@ msgid "desc_r_Hearty Fried Onions"
 msgstr "A delicious snack. Cooked by a Chef, it lasts 10% longer."
 
 #. Potent/Hearty twin (crafting specialisations, docs/tool-bag)
+msgid "desc_r_Hearty Galeskipper Sushi"
+msgstr ""
+"Sushi made of Galeskipper. Raises Dexterity and Quickness by 10 for 20 "
+"minutes. Cooked by a Chef, it lasts 10% longer."
+
+#. Potent/Hearty twin (crafting specialisations, docs/tool-bag)
 msgid "desc_r_Hearty Grilled Swordfish"
 msgstr ""
 "Fish, potato and cheese baked in one dish. Cooked by a Chef, it lasts 10% "
@@ -11268,6 +11297,18 @@ msgid "desc_r_Hearty Meat Stew"
 msgstr ""
 "A basic meat stew. Tastes ok, and fills you up. Cooked by a Chef, it lasts "
 "10% longer."
+
+#. Potent/Hearty twin (crafting specialisations, docs/tool-bag)
+msgid "desc_r_Hearty Mirelight Catfish Sushi"
+msgstr ""
+"Sushi made of Mirelight Catfish. Raises Strength and Vitality by 10 for 20 "
+"minutes. Cooked by a Chef, it lasts 10% longer."
+
+#. Potent/Hearty twin (crafting specialisations, docs/tool-bag)
+msgid "desc_r_Hearty Moonscale Trout Sushi"
+msgstr ""
+"Sushi made of Moonscale Trout. Raises Intelligence and Wisdom by 10 for 20 "
+"minutes. Cooked by a Chef, it lasts 10% longer."
 
 #. Potent/Hearty twin (crafting specialisations, docs/tool-bag)
 msgid "desc_r_Hearty Omelette"
@@ -14237,6 +14278,16 @@ msgstr ""
 "Though it is now in general use, this two-handed axe still bears the symbol "
 "of the elflord family who first introduced it."
 
+msgid "desc_r_Mirelight Catfish"
+msgstr ""
+"An old catfish of the small dark lakes at the heart of Agon. At night its "
+"whiskers glow like will-o'-the-wisps."
+
+msgid "desc_r_Mirelight Catfish Sushi"
+msgstr ""
+"Sushi made of Mirelight Catfish. Raises Strength and Vitality by 10 for 20 "
+"minutes."
+
 msgid "desc_r_Misc Loot"
 msgstr " "
 
@@ -14317,6 +14368,17 @@ msgstr "Express your style with this armor coloring dye."
 
 msgid "desc_r_Moonlight Lemon Pigment"
 msgstr "A pigment used to add color to a dye base."
+
+msgid "desc_r_Moonscale Trout"
+msgstr ""
+"A slim lake trout whose silver scales hold the light of the moons. It rises "
+"along the shores of the great lake in the lawless heart of Agon, only at "
+"night."
+
+msgid "desc_r_Moonscale Trout Sushi"
+msgstr ""
+"Sushi made of Moonscale Trout. Raises Intelligence and Wisdom by 10 for 20 "
+"minutes."
 
 msgid "desc_r_Moonshade"
 msgstr ""
@@ -17486,6 +17548,9 @@ msgstr " "
 
 msgid "desc_r_Scumlings"
 msgstr " "
+
+msgid "desc_r_Sea Fishing Hole"
+msgstr "Fish gathering far out at sea. Only a ship's net reaches them."
 
 msgid "desc_r_Sea Fortress Base"
 msgstr " "
@@ -32427,6 +32492,12 @@ msgstr "Fish Stew"
 msgid "r_Fish and Chips"
 msgstr "Fish and Chips"
 
+msgid "r_Fishing Hole"
+msgstr "Fishing Spot"
+
+msgid "r_Fishing Holes"
+msgstr "Fishing Spots"
+
 msgid "r_Fishing Pole"
 msgstr "Fishing Pole"
 
@@ -32751,8 +32822,17 @@ msgstr "Funhulk_03 Cannon_01"
 msgid "r_Funhulks"
 msgstr "Funhulks"
 
+msgid "r_GM Fishing Hole"
+msgstr "GM Test Fishing Spot"
+
 msgid "r_GM Regen Talisman"
 msgstr "GM Artifact Talisman"
+
+msgid "r_Galeskipper"
+msgstr "Galeskipper"
+
+msgid "r_Galeskipper Sushi"
+msgstr "Galeskipper Sushi"
 
 msgid "r_Game Time Token"
 msgstr "Game Time Token"
@@ -35589,6 +35669,12 @@ msgstr "Mirdain Stiletto"
 msgid "r_Mirdain Waraxe"
 msgstr "Mirdain Waraxe"
 
+msgid "r_Mirelight Catfish"
+msgstr "Mirelight Catfish"
+
+msgid "r_Mirelight Catfish Sushi"
+msgstr "Mirelight Catfish Sushi"
+
 msgid "r_Misc Loot"
 msgstr "Misc Loot"
 
@@ -35663,6 +35749,12 @@ msgstr "Moonlight Lemon Dye"
 
 msgid "r_Moonlight Lemon Pigment"
 msgstr "Moonlight Lemon Pigment"
+
+msgid "r_Moonscale Trout"
+msgstr "Moonscale Trout"
+
+msgid "r_Moonscale Trout Sushi"
+msgstr "Moonscale Trout Sushi"
 
 msgid "r_Moonshade"
 msgstr "Moonshade"
@@ -38742,6 +38834,9 @@ msgstr "Scumling Worker"
 
 msgid "r_Scumlings"
 msgstr "Scumlings"
+
+msgid "r_Sea Fishing Hole"
+msgstr "Sea Fishing Spot"
 
 msgid "r_Sea Fortress Base"
 msgstr "Sea Fortress Base"
