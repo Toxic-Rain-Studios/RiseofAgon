@@ -29514,6 +29514,26 @@ msgstr "Very Hard"
 msgid "slayer_journal_level"
 msgstr "Slayer - level %1"
 
+#. The Slayer level's bonus on every monster kill. %1 and %2 = percent, e.g. 6.5.
+msgid "slayer_journal_level_bonus"
+msgstr "Monster kills: +%1% souls, +%2% character XP"
+
+#. Tooltip line: %1 = level, %2 and %3 = percent.
+msgid "slayer_journal_level_bonus_at"
+msgstr "Level %1: +%2% souls, +%3% character XP"
+
+#. Tooltip line: %1 = level, %2 to %4 = percent.
+msgid "slayer_journal_level_bonus_contracts"
+msgstr "Level %1 contracts: %2% Uncommon, %3% Rare, %4% Epic"
+
+#. Tooltip title of that line.
+msgid "slayer_journal_level_bonus_header"
+msgstr "Slayer level bonus"
+
+#. The same line where it does not fit.
+msgid "slayer_journal_level_bonus_short"
+msgstr "+%1% souls, +%2% XP"
+
 msgid "slayer_journal_level_points"
 msgstr "Slayer - level %1 - %2 points"
 
