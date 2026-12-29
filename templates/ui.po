@@ -19668,11 +19668,17 @@ msgstr "Place commander waypoint here"
 msgid "map_context_menu_place_party_waypoint"
 msgstr "Place party waypoint here"
 
+msgid "map_context_menu_place_personal_waypoint"
+msgstr "Place waypoint"
+
 msgid "map_context_menu_remove_commander_waypoint"
 msgstr "Remove commander waypoint"
 
 msgid "map_context_menu_remove_party_waypoint"
 msgstr "Remove my party waypoint"
+
+msgid "map_context_menu_remove_personal_waypoint"
+msgstr "Remove waypoint"
 
 msgid "map_display"
 msgstr "Map Display"
@@ -20170,6 +20176,9 @@ msgstr "Structures"
 
 msgid "map_options_section_tooltips"
 msgstr "Tooltips"
+
+msgid "map_personal_waypoint_name"
+msgstr "Your waypoint"
 
 msgid "map_region_alfarlands"
 msgstr "Alfar lands"
