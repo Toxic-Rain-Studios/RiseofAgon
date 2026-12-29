@@ -9843,13 +9843,27 @@ msgstr "Unlocked the recipe for %1."
 msgid "NOTIFICATION_GOD_BAR_FULL_MALAUT"
 msgstr ""
 "^Cgold^Malaut stirs beneath Agon.^N^ His devotees have called him - "
-"Silvertongue will fall in about %1 minutes at %2. Until it lands, Malaut "
-"shelters all who gather there: no one can be harmed in his sanctuary."
+"Silvertongue will fall in about %1 minutes at %2. For the last 10 minutes "
+"before it lands, no one can be harmed there: travel there before it starts."
 
 msgid "NOTIFICATION_GOD_BAR_FULL_OTHER"
 msgstr ""
 "^Cgold^%1 stirs.^N^ The %2 is full - %3 is still being forged, and the bar "
 "begins again."
+
+msgid "NOTIFICATION_GOD_EVENT_AFTER_SANCTUARY_ENDED"
+msgstr "The sanctuary has ended: you can be harmed again."
+
+msgid "NOTIFICATION_GOD_EVENT_AFTER_SANCTUARY_ENTERED"
+msgstr ""
+"%1 has ended. This ground stays a sanctuary for %2 more minutes: no one can "
+"harm you here, and you can harm no one. Recall and heal up."
+
+msgid "NOTIFICATION_GOD_EVENT_AFTER_SANCTUARY_LEFT"
+msgstr "You leave the sanctuary: you can be harmed again."
+
+msgid "NOTIFICATION_GOD_EVENT_AFTER_SANCTUARY_MINUTE"
+msgstr "The sanctuary ends in 1 minute."
 
 msgid "NOTIFICATION_HOLIDAY_EVENT_ANNOUNCEMENT"
 msgstr "%1"
@@ -14592,6 +14606,14 @@ msgstr "the kit's name"
 msgid "chat_cmd_playtime_desc"
 msgstr "shows how long you have played this session and in total"
 
+#. The verbs are typed by the player (/zealot status, /zealot join, /zealot renounce, /zealot top): keep status, join, renounce and top in English.
+msgid "chat_cmd_zealot_action"
+msgstr "status|join|renounce|top"
+
+msgid "chat_cmd_zealot_desc"
+msgstr ""
+"shows, swears or renounces your zealot's oath, or shows the zealot standings"
+
 msgid "chat_faction_qm_weekly_limit"
 msgstr ""
 "^Cdarkfall^That boost is limited to %1 hours a week, and you have %2 hours "
@@ -15643,6 +15665,9 @@ msgstr "Dismount first."
 msgid "pilgrimage_refusal_downed"
 msgstr "You cannot pray while downed."
 
+msgid "pilgrimage_refusal_in_event"
+msgstr "You cannot set out on a pilgrimage while taking part in a god event."
+
 msgid "pilgrimage_refusal_lay_down_relic"
 msgstr "Lay down your relic before you set out on a pilgrimage."
 
@@ -15773,3 +15798,215 @@ msgid "upgrade_not_on_tutorial_island"
 msgstr ""
 "Only Side Step can be bought on Dawnshore. Melee and archery upgrades are "
 "sold once you reach the mainland."
+
+msgid "ymir_hold_contested"
+msgstr "The flames at the centre are contested: no metal holds them."
+
+msgid "ymir_hold_open"
+msgstr ""
+"A metal's fire roars: Ymir's flames are lit at the centre of the Forge! The "
+"metal with the most players inside them takes centre points from the others, "
+"then earns its own, faster the more kindling its fire holds. From now on "
+"every fire burns down, so keep your Runners running. The first metal to 300 "
+"centre points is chosen for Ymir's Hammer."
+
+msgid "ymir_hold_taken"
+msgstr "%1 holds the flames at the centre!"
+
+msgid "ymir_strike_landed"
+msgstr "Ymir's Hammer falls on the centre! %1 is thrown from the flames."
+
+msgid "ymir_strike_warning"
+msgstr ""
+"Ymir raises his hammer over the centre! It falls on %1 in the flames in 5 "
+"seconds."
+
+msgid "ymir_strike_you"
+msgstr "Ymir's Hammer falls! You are thrown from the flames."
+
+#. Zealotry: distance band of a sighted zealot (zealot_status_row %3); no map marker in this band, only the tile name.
+msgid "zealot_band_far"
+msgstr "beyond 5 km"
+
+#. Zealotry: distance band of a sighted zealot (zealot_status_row %3).
+msgid "zealot_band_mid"
+msgstr "1 to 5 km"
+
+#. Zealotry: distance band of a sighted zealot (zealot_status_row %3).
+msgid "zealot_band_near"
+msgstr "within 1 km"
+
+#. Zealotry. Runtime parameters: %1 the gold paid.
+msgid "zealot_bounty_claimed"
+msgstr "The one who took your head has claimed %1 gold of your bounty."
+
+msgid "zealot_bounty_destroyed"
+msgstr "Your bounty is destroyed. No one is paid for it."
+
+#. Zealotry. Runtime parameters: %1 the gold paid, %2 the fallen zealot's name.
+msgid "zealot_bounty_paid"
+msgstr "%2's bounty: %1 gold."
+
+msgid "zealot_died"
+msgstr "You have fallen. Your zealot's oath is ended."
+
+msgid "zealot_join_failed"
+msgstr ""
+"Your oath could not be recorded. Your 10,000 gold has been returned. Try "
+"again."
+
+#. Zealotry. Runtime parameters: %1 the god.
+msgid "zealot_joined"
+msgstr ""
+"You swear yourself to %1. 10,000 gold is pledged and will never return. You "
+"are rogue outside the blue zones, yellow ones included: other players may "
+"attack you, and the normal full-loot rules apply."
+
+#. Zealotry: a clan city's portal chamber refuses a zealot; no shards are taken.
+msgid "zealot_no_chamber"
+msgstr "The portal chamber refuses a zealot."
+
+#. Zealotry: a world portal or the village teleporter refuses a zealot; devotion portals (god event, Divine Passage, omen) still work.
+msgid "zealot_no_portal"
+msgstr "This portal refuses a zealot. Only devotion portals carry you."
+
+#. Zealotry: a zealot's bindstone, capital or house recall is refused at the cast's start.
+msgid "zealot_no_recall"
+msgstr "A zealot cannot recall. Walk, ride or sail."
+
+#. Zealotry: told to a zealot another player tried to summon.
+msgid "zealot_no_summon"
+msgstr "You are a zealot: no one can summon you."
+
+#. Zealotry: a zealot's teleport rune or runebook cast is refused.
+msgid "zealot_no_teleport"
+msgstr "A zealot cannot teleport. Walk, ride or sail."
+
+#. Zealotry: any other kind of travel refused to a zealot.
+msgid "zealot_no_travel"
+msgstr "A zealot cannot travel that way. Walk, ride or sail."
+
+#. Zealotry: told to the head-taker once per payout when the bounty's gold does not fit; the payout is sent again.
+msgid "zealot_payout_inventory_full"
+msgstr ""
+"A zealot's bounty waits for you, but your backpack has no room for it. Make "
+"room: it is offered to you again shortly."
+
+msgid "zealot_refuse_already"
+msgstr "You are already a zealot."
+
+msgid "zealot_refuse_combat"
+msgstr "You are still in combat. Wait for it to pass, then try again."
+
+msgid "zealot_refuse_devote"
+msgstr ""
+"Your zealot's oath binds you to your god. Renounce it before you turn to "
+"another. Renounce at a chaos-city temple or your god's altar: pray there on "
+"foot for 25 seconds."
+
+msgid "zealot_refuse_downed"
+msgstr "You cannot do that while downed. Get back on your feet first."
+
+msgid "zealot_refuse_event"
+msgstr "Finish the god event before you swear the oath."
+
+msgid "zealot_refuse_gold"
+msgstr "The oath asks 10,000 gold. Carry that much in your wallet."
+
+msgid "zealot_refuse_instance"
+msgstr "You cannot swear the oath here. Leave this place first."
+
+msgid "zealot_refuse_mounted"
+msgstr "Dismount first. The oath is renounced on foot."
+
+msgid "zealot_refuse_no_god"
+msgstr "Follow a god before you swear a zealot's oath."
+
+msgid "zealot_refuse_not_zealot"
+msgstr "You have sworn no zealot's oath."
+
+msgid "zealot_refuse_place"
+msgstr ""
+"You cannot renounce your oath here. Renounce at a chaos-city temple or your "
+"god's altar: pray there on foot for 25 seconds."
+
+msgid "zealot_refuse_premium"
+msgstr "The zealot's oath is open to premium accounts only."
+
+msgid "zealot_renounced"
+msgstr ""
+"You renounce your zealot's oath. Your bounty is destroyed and your gold does "
+"not return."
+
+msgid "zealot_rite_broken_damage"
+msgstr "Your renunciation is broken: another's blade found you."
+
+msgid "zealot_rite_broken_died"
+msgstr "Your renunciation is broken: you have fallen."
+
+msgid "zealot_rite_broken_mounted"
+msgstr "Your renunciation is broken: pray on foot."
+
+msgid "zealot_rite_broken_reach"
+msgstr "Your renunciation is broken: you strayed from the holy place."
+
+#. Zealotry, /zealot status (the zealot leaderboard). Runtime parameters: %1 the minutes of exposure so far, %2 the minutes a kill needs to score (10).
+msgid "zealot_status_exposure"
+msgstr ""
+"You have been exposed for %1 minutes: alive, up and outside the blue zones "
+"since your oath. A kill on you counts on the zealot standings once you reach "
+"%2 minutes."
+
+#. Zealotry, /zealot status: no zealot was sighted at the last refresh.
+msgid "zealot_status_no_sightings"
+msgstr "No zealots sighted yet."
+
+#. "/zealot join" is the chat command the player types: keep it in English.
+msgid "zealot_status_none"
+msgstr ""
+"You are not a zealot. /zealot join swears the oath to your god for 10,000 "
+"gold, which is never returned. A zealot is rogue outside the blue zones."
+
+#. Zealotry, /zealot status: what is left before the next sighting. Runtime parameters: %1 metres still to travel on land (straight line), %2 seconds still to wait.
+msgid "zealot_status_refresh"
+msgstr "Next sighting: %1 m more on land and %2 s more."
+
+#. Zealotry, /zealot status: one zealot sighted. Runtime parameters: %1 the zealot's name, %2 their god, %3 the distance band (zealot_band_near/mid/far), %4 the map tile's name, %5 how long ago, as minutes:seconds.
+msgid "zealot_status_row"
+msgstr "%1 (%2) - %3, %4 - seen %5 ago"
+
+#. Zealotry, /zealot status: one zealot sighted where the map has no tile name (zealot_status_row without the place). Runtime parameters: %1 the zealot's name, %2 their god, %3 the distance band (zealot_band_near/mid/far), %4 how long ago, as minutes:seconds.
+msgid "zealot_status_row_unnamed"
+msgstr "%1 (%2) - %3 - seen %4 ago"
+
+#. Zealotry. Runtime parameters: %1 the god, %2 the bounty in gold.
+msgid "zealot_status_zealot"
+msgstr ""
+"You are a zealot of %1. The bounty on your head is %2 gold. You are rogue "
+"outside the blue zones, yellow ones included: other players may attack you, "
+"and the normal full-loot rules apply. Renounce at a chaos-city temple or "
+"your god's altar: pray there on foot for 25 seconds."
+
+#. Zealotry, /zealot top: nobody on the standings in that period.
+msgid "zealot_top_empty"
+msgstr "No zealot is on the standings yet."
+
+#. Zealotry, /zealot top all: the header of the all-time standings.
+msgid "zealot_top_header_all"
+msgstr "Zealot standings, all time:"
+
+#. Zealotry, /zealot top: the header of this week's standings.
+msgid "zealot_top_header_week"
+msgstr "Zealot standings this week (from Monday 00:00 UTC):"
+
+#. Zealotry, /zealot top: the standings are not loaded yet (a server start).
+msgid "zealot_top_loading"
+msgstr "The zealot standings are still loading. Try again in a moment."
+
+#. Zealotry, /zealot top: one row. Runtime parameters: %1 the place, %2 the player, %3 the god, %4 kills, %5 deaths, %6 bounty gold claimed, %7 the score.
+msgid "zealot_top_row"
+msgstr "%1. %2 (%3) - kills %4, deaths %5, bounty gold %6, score %7"
+
+#. Zealotry, /zealot top: the player's own standing. Runtime parameters: %1 the place, %2 the score.
+msgid "zealot_top_you"
+msgstr "You are %1 with a score of %2."

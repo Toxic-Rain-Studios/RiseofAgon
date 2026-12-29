@@ -923,6 +923,60 @@ msgstr "Lawless players are attacked regardless of their Alignment."
 msgid "alignmentbar_tooltip"
 msgstr "%3: %1 of %2"
 
+msgid "altar_allegiance"
+msgstr "%1 of %2"
+
+msgid "altar_allegiance_label"
+msgstr "Your current devotion:"
+
+msgid "altar_allegiance_none"
+msgstr "None"
+
+msgid "altar_allegiance_zealot"
+msgstr "%1 · Zealot"
+
+msgid "altar_champ_asking"
+msgstr "Consulting the records..."
+
+msgid "altar_champ_devoted"
+msgstr "Most Devoted"
+
+msgid "altar_champ_favor"
+msgstr "Most %1"
+
+msgid "altar_champ_forge"
+msgstr "Most Forge Points"
+
+msgid "altar_champ_hold"
+msgstr "Longest Silvertongue Hold"
+
+msgid "altar_champ_none"
+msgstr "No champion has yet earned this honor."
+
+msgid "altar_champ_tip"
+msgstr "Open these standings in the Devotion window."
+
+msgid "altar_champ_value_devotion"
+msgstr "%1 Devotion"
+
+msgid "altar_champ_value_favor"
+msgstr "%1 Favor earned"
+
+msgid "altar_champ_value_forge"
+msgstr "%1 Forge points"
+
+msgid "altar_champ_value_hold"
+msgstr "%1 held"
+
+msgid "altar_champ_value_score"
+msgstr "%1 Score"
+
+msgid "altar_champ_zealot_all"
+msgstr "Top Zealot of Agon"
+
+msgid "altar_champ_zealot_god"
+msgstr "Top Zealot of %1"
+
 msgid "altar_champion_devoted"
 msgstr "Most Devoted this month"
 
@@ -941,6 +995,91 @@ msgstr "You: #%1 with %2"
 msgid "altar_champion_you_none"
 msgstr "You are not on this board yet"
 
+msgid "altar_champion_you_rank"
+msgstr "You: #%1 · %2"
+
+msgid "altar_champion_you_unranked"
+msgstr "You: Unranked"
+
+msgid "altar_champions_heading"
+msgstr "Champions of %1"
+
+msgid "altar_devote_tip"
+msgstr ""
+"Serve %1. You are asked to confirm first; once you serve a god, changing "
+"again has a cooldown."
+
+msgid "altar_essence_full"
+msgstr "%1 awakens."
+
+msgid "altar_essence_heading"
+msgstr "Divine Essence"
+
+msgid "altar_essence_help_none"
+msgstr ""
+"Followers of %1 gain Divine Essence by killing any monster, anywhere in "
+"Agon. Without a god, only kills inside %2 manifestation count."
+
+msgid "altar_essence_help_other"
+msgstr ""
+"Divine Essence is gained by killing any monster, anywhere in Agon. Your "
+"kills count for %1, not %2."
+
+msgid "altar_essence_help_own"
+msgstr ""
+"Divine Essence is gained by killing any monster, anywhere in Agon. Every "
+"kill you make counts for %1."
+
+msgid "altar_essence_until"
+msgstr "%1 Essence until %2 awakens."
+
+msgid "altar_footer_interrupt"
+msgstr "Taking damage or leaving the altar interrupts your prayer."
+
+msgid "altar_footer_prayer"
+msgstr "%1-second prayer · %2-minute cooldown after travel"
+
+msgid "altar_gate_closed"
+msgstr "Closed"
+
+msgid "altar_gate_closed_line"
+msgstr "The god event is underway, but entry has closed."
+
+msgid "altar_gate_divine"
+msgstr "God event"
+
+msgid "altar_gate_enter"
+msgstr "Travel"
+
+msgid "altar_gate_enter_tip"
+msgstr ""
+"Pray %1 seconds at this altar to travel to the god event. Taking damage or "
+"leaving the altar breaks the prayer."
+
+msgid "altar_gate_entry_closed"
+msgstr "Entry Closed"
+
+msgid "altar_gate_none"
+msgstr ""
+"No god event is open for travel right now. When one is called, travel to it "
+"before it starts from any god's altar or through the portals next to the "
+"chaos-city bind stones. Your god's shrines offer manifestation travel only."
+
+msgid "altar_gate_open"
+msgstr "Travel to the god event, at the edge of its circle, before it starts."
+
+msgid "altar_gate_open_free"
+msgstr "Free passage · No cooldown"
+
+msgid "altar_gate_open_left"
+msgstr "Free passage · No cooldown · %1 left"
+
+msgid "altar_gate_soon"
+msgstr "Travel to it is not open yet. Return soon, before it starts."
+
+msgid "altar_gate_subtitle"
+msgstr "Choose your passage."
+
 msgid "altar_header"
 msgstr "Serving %1 as %2 - Devotion %3 - %4: %5"
 
@@ -948,11 +1087,98 @@ msgid "altar_header_none"
 msgstr ""
 "You serve no god. Devote yourself at an altar to gain Devotion and rank."
 
+msgid "altar_manif_col_name"
+msgstr "Manifestation"
+
+msgid "altar_manif_col_place"
+msgstr "Location"
+
+msgid "altar_manif_col_time"
+msgstr "Time left"
+
+msgid "altar_manif_desc"
+msgstr ""
+"Travel to a Manifestation of any god. Each passage from an altar costs %1."
+
+msgid "altar_manif_empty"
+msgstr "No Manifestations are currently active in Agon."
+
+msgid "altar_manif_empty_title"
+msgstr "The gods are silent."
+
+msgid "altar_manif_heading"
+msgstr "Active Manifestations"
+
+msgid "altar_offer_tip"
+msgstr ""
+"Offer a Sacred Offering of %1 if you carry one. Anyone may offer one, "
+"whatever god they serve."
+
+msgid "altar_period_month"
+msgstr "This month"
+
+msgid "altar_period_week"
+msgstr "This week"
+
 msgid "altar_purchase_bundle"
 msgstr "%1 - %2 to %3 per purchase"
 
 msgid "altar_purchase_single"
 msgstr "%1 - one per purchase"
+
+msgid "altar_renounce_bounty"
+msgstr ""
+"Your bounty of %1 gold is destroyed and your oath gold does not return."
+
+msgid "altar_renounce_button"
+msgstr "Renounce Zealotry"
+
+msgid "altar_renounce_confirm"
+msgstr "Renounce"
+
+msgid "altar_renounce_rite"
+msgstr ""
+"Stand at this altar and pray on foot for %1 seconds. Dying, mounting, taking "
+"damage from a player or leaving the altar breaks the prayer."
+
+msgid "altar_renounce_tip"
+msgstr ""
+"End your zealot's oath here with a %1-second prayer on foot. Your bounty is "
+"lost."
+
+msgid "altar_renounce_title"
+msgstr "Renounce Zealotry?"
+
+msgid "altar_time_minutes"
+msgstr "%1m"
+
+msgid "altar_tithe_tip"
+msgstr ""
+"Give the gold in the box to %1 for Favor. You are asked to confirm first."
+
+msgid "altar_tokens_reserve"
+msgstr "%1 in reserve"
+
+msgid "altar_tokens_tip_rewards"
+msgstr "Pilgrimage rewards"
+
+msgid "altar_tokens_withdraw"
+msgstr "Withdraw 1 token"
+
+msgid "altar_travel_button"
+msgstr "Travel"
+
+msgid "altar_travel_in_combat"
+msgstr "In combat"
+
+msgid "altar_travel_no_tokens"
+msgstr "No tokens"
+
+msgid "altar_view_standings"
+msgstr "View standings"
+
+msgid "altar_view_standings_tip"
+msgstr "Open %1's standings in the Devotion window."
 
 msgid "application_window_title"
 msgstr "Rise of Agon"
@@ -1665,7 +1891,9 @@ msgid "bone_roll_hud_rule_death"
 msgstr "Collected bones scatter upon death."
 
 msgid "bone_roll_hud_rule_favor"
-msgstr "Earn 1 Occult Favor per bone point held when the event ends."
+msgstr ""
+"Occult Favor: 1 per bone held at the end, from a shared pool - more players, "
+"bigger pool."
 
 msgid "bone_roll_hud_rule_first"
 msgstr "First to %1 wins!"
@@ -2851,6 +3079,90 @@ msgstr "syntax error"
 msgid "chat_error_unknown_command"
 msgstr "unknown command: %1"
 
+msgid "chat_gm_action_ban"
+msgstr "Ban Player..."
+
+msgid "chat_gm_action_force_recall"
+msgstr "Force Recall Player (not asked)..."
+
+msgid "chat_gm_action_kick"
+msgstr "Kick Player..."
+
+msgid "chat_gm_action_mute"
+msgstr "Mute Player..."
+
+msgid "chat_gm_action_pm"
+msgstr "Private Message"
+
+msgid "chat_gm_action_recall"
+msgstr "Recall Player (they are asked)..."
+
+msgid "chat_gm_action_teleport_to"
+msgstr "Teleport to Player..."
+
+msgid "chat_gm_action_unmute"
+msgstr "Unmute Player..."
+
+msgid "chat_gm_actions"
+msgstr "GM Actions..."
+
+msgid "chat_gm_actions_title"
+msgstr "GM Actions - %1"
+
+msgid "chat_gm_dialog_confirm"
+msgstr "%1: %2?"
+
+msgid "chat_gm_dialog_duration"
+msgstr "Duration"
+
+msgid "chat_gm_dialog_error_no_duration"
+msgstr "Your GM level cannot set a duration for this."
+
+msgid "chat_gm_dialog_error_pick_duration"
+msgstr "Choose a duration."
+
+msgid "chat_gm_dialog_error_reason_long"
+msgstr "The reason is too long (at most %1 characters)."
+
+msgid "chat_gm_dialog_error_reason_required"
+msgstr "Enter a reason."
+
+msgid "chat_gm_dialog_player"
+msgstr "Player"
+
+msgid "chat_gm_dialog_reason"
+msgstr "Reason"
+
+msgid "chat_gm_dialog_require_confirm"
+msgstr "Require confirmation before applying"
+
+msgid "chat_gm_dialog_silent"
+msgstr "Silent (the player is not shown the reason)"
+
+msgid "chat_gm_duration_days"
+msgstr "%1 days"
+
+msgid "chat_gm_duration_days_one"
+msgstr "%1 day"
+
+msgid "chat_gm_duration_hours"
+msgstr "%1 hours"
+
+msgid "chat_gm_duration_hours_one"
+msgstr "%1 hour"
+
+msgid "chat_gm_duration_minutes"
+msgstr "%1 minutes"
+
+msgid "chat_gm_duration_minutes_one"
+msgstr "%1 minute"
+
+msgid "chat_gm_duration_weeks"
+msgstr "%1 weeks"
+
+msgid "chat_gm_duration_weeks_one"
+msgstr "%1 week"
+
 msgid "chat_gprop_g_dev_backbuffercount"
 msgstr "Advanced display setting: number of back buffers (1-3)"
 
@@ -3437,6 +3749,16 @@ msgstr "You can't summon your evil eye while in combat."
 msgid "chat_selfie_err_unavailable"
 msgstr "Your evil eye can't be summoned right now."
 
+msgid "chat_send_looks_like_command"
+msgstr ""
+"That looks like the command %1 without its /, so it was not sent. Add the / "
+"to run it."
+
+msgid "chat_send_looks_like_gm_command"
+msgstr ""
+"That starts like a GM command (%1) without its /, so it was not sent. Check "
+"the spelling and add the /."
+
 msgid "chat_send_make_default"
 msgstr "Make this the tab's default"
 
@@ -3466,11 +3788,22 @@ msgstr "Officer chat needs the rank of %1 or higher."
 msgid "chat_send_reason_trade_lawless"
 msgstr "Lawless characters cannot use Trade."
 
+msgid "chat_send_reply_nobody"
+msgstr "Reply to: nobody yet"
+
 msgid "chat_send_to_player"
 msgstr "To %1"
 
+msgid "chat_send_typed_channel_mark"
+msgstr "%1 (typed)"
+
 msgid "chat_send_unavailable_mark"
 msgstr "%1 (unavailable)"
+
+msgid "chat_send_unknown_gm_command"
+msgstr ""
+"There is no command %1. Nothing was sent and your text is kept: check the "
+"spelling."
 
 msgid "chat_server_cmd_annotation_add_desc"
 msgstr "adds an annotation at your current position"
@@ -5694,8 +6027,14 @@ msgstr "Clan Tasks"
 msgid "cleansing_arena_leash"
 msgstr "You cannot leave the arena during The Cleansing."
 
+msgid "cleansing_arena_outsider"
+msgstr ""
+"The Cleansing is under way: only its hunters and undead may stand in the "
+"arena."
+
 msgid "cleansing_bar_full"
-msgstr "Lorathai's valor swells: The Cleansing will begin at %1 in %2 min."
+msgstr ""
+"Lorathai's Divine Essence is full: The Cleansing will begin at %1 in %2 min."
 
 msgid "cleansing_begins"
 msgstr ""
@@ -5738,17 +6077,43 @@ msgstr ""
 msgid "cleansing_height_leash"
 msgstr "Lorathai brings you back down: no one may hide out of reach."
 
+msgid "cleansing_how_destroyed"
+msgstr ""
+"Undead killed by survivors watch from outside the ring for 60 seconds, then "
+"rise again."
+
+msgid "cleansing_how_favor"
+msgstr ""
+"Survivors earn Favor for every minute they last; the undead earn it for "
+"every survivor they turn."
+
+msgid "cleansing_how_first_undead"
+msgstr ""
+"The first undead is chosen at random from those who volunteer, or from "
+"everyone if nobody does (two when 24 or more take part)."
+
+msgid "cleansing_how_heading"
+msgstr "How it works"
+
+msgid "cleansing_how_spread"
+msgstr "Anyone the undead kill rises as undead too and joins the hunt."
+
+msgid "cleansing_how_win"
+msgstr ""
+"The survivors win if one of them still stands when time runs out; the undead "
+"win if none do."
+
 msgid "cleansing_hud_contribution"
 msgstr "Favor earned: %1 (at least; a share of the pool may add more)"
 
 msgid "cleansing_hud_counts"
-msgstr "Survivors %1   Undead %2   Destroyed %3"
+msgstr "Survivors %1   Undead %2   Rising %3"
 
 msgid "cleansing_hud_ended"
-msgstr "over"
+msgstr "Over"
 
 msgid "cleansing_hud_gather"
-msgstr "begins in %1"
+msgstr "Begins in %1"
 
 msgid "cleansing_hud_hunt"
 msgstr "%1 left"
@@ -5772,7 +6137,7 @@ msgid "cleansing_hud_rule_survivor_1"
 msgstr "Survive until time expires."
 
 msgid "cleansing_hud_rule_survivor_2"
-msgstr "Kill undead to eliminate them."
+msgstr "Kill undead to send them out of the ring for a minute."
 
 msgid "cleansing_hud_rule_survivor_3"
 msgstr "Death converts you into undead."
@@ -5784,7 +6149,7 @@ msgid "cleansing_hud_rule_undead_2"
 msgstr "Eliminate all survivors to win."
 
 msgid "cleansing_hud_rule_undead_3"
-msgstr "Only original undead respawn."
+msgstr "If you are killed, you rise again after 60 seconds."
 
 msgid "cleansing_hud_spectating"
 msgstr "Watching. /cleansing_leave to stop."
@@ -5821,6 +6186,9 @@ msgstr "%1 was turned by %2."
 
 msgid "cleansing_log_eliminated"
 msgstr "%1 was destroyed."
+
+msgid "cleansing_log_fell_lesser"
+msgstr "%1 fell and will rise again."
 
 msgid "cleansing_log_original_fell"
 msgstr "The Original Undead %1 fell and will rise again."
@@ -5876,6 +6244,12 @@ msgstr "Original"
 msgid "cleansing_role_registered"
 msgstr "Registered"
 
+msgid "cleansing_role_rising"
+msgstr "Rising"
+
+msgid "cleansing_role_rising_short"
+msgstr "Rising"
+
 msgid "cleansing_role_survivor"
 msgstr "Survivor"
 
@@ -5925,6 +6299,15 @@ msgstr "The undead have taken every survivor."
 msgid "cleansing_unregistered"
 msgstr "You left the ring: you are no longer registered for The Cleansing."
 
+msgid "cleansing_volunteer"
+msgstr "Volunteer as the first undead"
+
+msgid "cleansing_volunteer_withdraw"
+msgstr "You volunteered - click to withdraw"
+
+msgid "cleansing_volunteers"
+msgstr "Volunteers: %1"
+
 msgid "cleansing_world_survivors_win"
 msgstr "The Cleansing is over: %1 survivors outlasted the undead."
 
@@ -5945,6 +6328,12 @@ msgstr "Your undead life is over. You keep the Favor you earned."
 msgid "cleansing_you_eliminated_other"
 msgstr "You destroyed %1. +%2 Favor."
 
+msgid "cleansing_you_fell_lesser"
+msgstr "You fall. Watch from outside the ring: you rise again in %1 seconds."
+
+msgid "cleansing_you_felled_lesser_again"
+msgstr "You struck down %1 again: no Favor for the same undead twice."
+
 msgid "cleansing_you_felled_original"
 msgstr "You struck down %1. The Original Undead will rise again."
 
@@ -5958,6 +6347,9 @@ msgstr ""
 
 msgid "cleansing_you_original_fell"
 msgstr "You fell. You rise again in %1 s."
+
+msgid "cleansing_you_rise"
+msgstr "You rise again. Back to the hunt!"
 
 msgid "cleansing_you_spectate"
 msgstr "You are watching The Cleansing. Type /cleansing_leave to stop."
@@ -6427,7 +6819,8 @@ msgstr ""
 
 msgid "conquest_bar_full"
 msgstr ""
-"Ashaka's flame spreads: the Trial of Conquest will begin at %1 in %2 min."
+"Ashaka's Divine Essence is full: the Trial of Conquest will begin at %1 in "
+"%2 min."
 
 msgid "conquest_begins"
 msgstr "The Trial of Conquest has begun at %1: %2 attack, %3 defend."
@@ -6437,7 +6830,7 @@ msgstr "The Trial of Conquest begins in %1 s."
 
 msgid "conquest_cancelled"
 msgstr ""
-"The Trial of Conquest was cancelled. Nobody is executed and nothing is paid."
+"The Trial of Conquest was cancelled. Nothing is lost and nothing is paid."
 
 msgid "conquest_cancelled_world"
 msgstr "The Trial of Conquest was cancelled."
@@ -6548,7 +6941,7 @@ msgid "conquest_defend_stage_two_prefix"
 msgstr " "
 
 msgid "conquest_defenders_win"
-msgstr "The defenders charged the Dragon Heart: they win."
+msgstr "The defenders held the Dragon Heart until time ran out: they win."
 
 msgid "conquest_delivered"
 msgstr "%1 mended the Dragon Heart with Divine Essence (%2/%3)."
@@ -6568,7 +6961,10 @@ msgid "conquest_drained"
 msgstr "%1 tore Divine Essence from the Dragon Heart (Essence %2/%3)."
 
 msgid "conquest_draw"
-msgstr "The Trial of Conquest ends in a draw: nobody is executed."
+msgstr "The Trial of Conquest ends in a draw: neither team burns."
+
+msgid "conquest_draw_ended"
+msgstr "The Trial of Conquest ends in a draw."
 
 msgid "conquest_favor"
 msgstr "You gain %1 Ember Favor from the Trial of Conquest."
@@ -6614,11 +7010,14 @@ msgstr "You carry Divine Essence."
 msgid "conquest_hud_carry_keg"
 msgstr "You carry a powder keg."
 
+msgid "conquest_hud_choose_short"
+msgstr "Choose a side (GUI mode)"
+
 msgid "conquest_hud_contribution"
 msgstr "Your points so far: %1 (an estimate)"
 
 msgid "conquest_hud_ended"
-msgstr "over"
+msgstr "Over"
 
 msgid "conquest_hud_gate_breached"
 msgstr "BREACHED"
@@ -6630,7 +7029,7 @@ msgid "conquest_hud_gates"
 msgstr "Gates  N %1  E %2  S %3  W %4"
 
 msgid "conquest_hud_gather"
-msgstr "begins in %1"
+msgstr "Begins in %1"
 
 msgid "conquest_hud_heart"
 msgstr "Dragon Heart: integrity %1%  -  charge %2%"
@@ -6640,6 +7039,10 @@ msgstr "OVERTIME %1"
 
 msgid "conquest_hud_paid"
 msgstr "Ember Favor paid: %1"
+
+msgid "conquest_hud_pick_side"
+msgstr ""
+"Click a side to join it. Anyone who has not chosen goes to the smaller side."
 
 msgid "conquest_hud_registered"
 msgstr "%1 in the circle"
@@ -6684,7 +7087,25 @@ msgid "conquest_hud_rule_defender_4"
 msgstr "Hold the Heart until time runs out."
 
 msgid "conquest_hud_sanctuary"
-msgstr "sanctuary %1"
+msgstr "Sanctuary %1"
+
+msgid "conquest_hud_side_attackers"
+msgstr "Attackers"
+
+msgid "conquest_hud_side_count"
+msgstr "%1"
+
+msgid "conquest_hud_side_defenders"
+msgstr "Defenders"
+
+msgid "conquest_hud_side_full"
+msgstr "Full"
+
+msgid "conquest_hud_side_join"
+msgstr "Click to join"
+
+msgid "conquest_hud_side_yours"
+msgstr "Your side"
 
 msgid "conquest_hud_tag_essence"
 msgstr "[essence]"
@@ -6695,8 +7116,11 @@ msgstr "[keg]"
 msgid "conquest_hud_title"
 msgstr "Trial of Conquest"
 
-msgid "conquest_hud_warning_short"
-msgstr "Full loot for the losing team."
+msgid "conquest_hud_undecided"
+msgstr "%1 still to choose a side"
+
+msgid "conquest_hud_warning_lawless"
+msgstr "Lawless ground - sanctuary for all at the end"
 
 msgid "conquest_hud_you"
 msgstr "You: %1"
@@ -6766,11 +7190,12 @@ msgstr ""
 "Another character on your machine (%1) is already registered for the Trial "
 "of Conquest."
 
-msgid "conquest_manifest"
+msgid "conquest_manifest_sides"
 msgstr ""
-"Ashaka: \"Take what you can hold.\" The Trial of Conquest gathers at %1. "
-"Travel there within %2 min and stand inside the ring to take part. Full loot "
-"for the losing team."
+"Ashaka: \"Take what you can hold.\" The Trial of Conquest is called at %1. "
+"Travel there within %2 min, before it starts, stand inside the ring and "
+"choose a side: attack or defend. When the siege is decided, everyone on the "
+"battlefield gets sanctuary."
 
 msgid "conquest_map_marker"
 msgstr "Trial of Conquest"
@@ -6800,7 +7225,7 @@ msgid "conquest_plate_dropped_take"
 msgstr "Press F to pick it up"
 
 msgid "conquest_plate_essence_channel"
-msgstr "Hold F 15 s to draw Divine Essence"
+msgstr "Hold F 15 s: draw Essence to mend the Heart"
 
 msgid "conquest_plate_essence_dropped_take"
 msgstr "Walk onto it to pick it up"
@@ -6839,10 +7264,10 @@ msgid "conquest_plate_heart_whole"
 msgstr "The Heart is whole: keep your Essence for later"
 
 msgid "conquest_plate_keg_enemy"
-msgstr "The attackers' powder kegs"
+msgstr "Attackers' kegs - they blow up gates and the Heart"
 
 msgid "conquest_plate_keg_take"
-msgstr "Press F to take a powder keg"
+msgstr "F: take a keg - blow up a gate or the Heart"
 
 msgid "conquest_plate_lit_burning"
 msgstr "Burning - it bursts in %1 s"
@@ -6895,8 +7320,41 @@ msgstr "out"
 msgid "conquest_sanctuary"
 msgstr "Sanctuary: %1 minutes to loot. No PvP on the battlefield."
 
+msgid "conquest_sanctuary_everyone"
+msgstr ""
+"The siege is decided: sanctuary for everyone on the battlefield. No PvP here "
+"for %1 minutes - recall and heal."
+
 msgid "conquest_sanctuary_over"
-msgstr "The sanctuary is over: the battlefield is open."
+msgstr "The Trial of Conquest is over: the battlefield comes down."
+
+msgid "conquest_side_closed"
+msgstr "The sides are set: the siege has begun."
+
+msgid "conquest_side_full"
+msgstr "That side is full: the sides must stay even. Join the other side."
+
+msgid "conquest_side_joined_attackers"
+msgstr "You joined the attackers."
+
+msgid "conquest_side_joined_defenders"
+msgstr "You joined the defenders."
+
+msgid "conquest_side_moved"
+msgstr ""
+"The sides were too uneven when the siege began: you were moved to the other "
+"side."
+
+msgid "conquest_side_placed"
+msgstr "You did not choose a side: you were placed on the smaller one."
+
+msgid "conquest_terms"
+msgstr ""
+"Trial of Conquest: choose a side in the event window - attackers or "
+"defenders. Deaths during the siege are protected: you return to your camp. "
+"The ground is lawless, so any other death there is fully looted. When the "
+"siege is decided, everyone on the battlefield gets sanctuary, winners and "
+"losers alike."
 
 msgid "conquest_too_few"
 msgstr ""
@@ -6918,14 +7376,22 @@ msgstr ""
 "You left the circle: stand inside it when the Trial of Conquest begins to be "
 "given a team."
 
+msgid "conquest_unregistered_side"
+msgstr ""
+"You left the circle: stand inside it and choose a side before the Trial of "
+"Conquest begins."
+
 msgid "conquest_use_breached"
 msgstr "This gate is already breached."
 
 msgid "conquest_use_carrying"
 msgstr "You already carry something."
 
+msgid "conquest_use_defuse_outside"
+msgstr "Defuse it from outside the gate, beside the keg."
+
 msgid "conquest_use_heart_defender"
-msgstr "Defenders deliver Essence by walking up to the Heart."
+msgstr "You need Divine Essence to mend the Heart: draw it at the towers."
 
 msgid "conquest_use_heart_empty"
 msgstr "The Dragon Heart holds no Essence to tear."
@@ -6963,11 +7429,6 @@ msgstr "That is the other team's to take."
 msgid "conquest_warning_accept"
 msgstr "I accept"
 
-msgid "conquest_warning_body"
-msgstr ""
-"Trial of Conquest: full-loot PvP. Deaths during the siege are protected; if "
-"your team loses, you will be killed and your equipment may be looted."
-
 msgid "conquest_warning_decline"
 msgstr "Not this time"
 
@@ -6981,7 +7442,7 @@ msgid "conquest_world_attackers_win"
 msgstr "The attackers broke Ashaka's Dragon Heart at %1."
 
 msgid "conquest_world_defenders_win"
-msgstr "The defenders charged Ashaka's Dragon Heart at %1."
+msgstr "The defenders held Ashaka's Dragon Heart at %1."
 
 msgid "conquest_world_draw"
 msgstr "The Trial of Conquest at %1 ended in a draw."
@@ -9571,7 +10032,7 @@ msgid "devil_bargain_combine_drop"
 msgstr "Drop the bag holding the bargains"
 
 msgid "devotion_activity_active_events"
-msgstr "Active Divine Events"
+msgstr "Active God Events"
 
 msgid "devotion_activity_manifestation"
 msgstr "%1's Manifestation"
@@ -9604,7 +10065,7 @@ msgid "devotion_activity_underway_at"
 msgstr "Underway at %1"
 
 msgid "devotion_activity_upcoming_events"
-msgstr "Upcoming Divine Events"
+msgstr "Upcoming God Events"
 
 msgid "devotion_activity_waiting"
 msgstr "%1 waiting at the site"
@@ -9749,8 +10210,9 @@ msgstr "%1 / %2"
 
 msgid "devotion_cabinet_earning"
 msgstr ""
-"Earn devotion from every monster you kill, anywhere (the tougher, the more), "
-"from pilgrimages to %1 shrines and from relics you lay down at them."
+"Earn devotion from monsters you kill inside a manifestation (the tougher, "
+"the more), from god events, from pilgrimages to %1 shrines and from relics "
+"you lay down at them."
 
 msgid "devotion_cabinet_inactive"
 msgstr "Not followed - rank benefits inactive"
@@ -9806,7 +10268,7 @@ msgid "devotion_confirm_first_title"
 msgstr "Devote yourself to %1?"
 
 msgid "devotion_confirm_kept"
-msgstr "Your %1 devotion to %2 (%3) is kept, but inactive."
+msgstr "Your %1 devotion to %2 is kept, but inactive. Rank: %3."
 
 msgid "devotion_confirm_lock_first"
 msgstr "Once devoted, you cannot change gods for %1."
@@ -9815,7 +10277,7 @@ msgid "devotion_confirm_lock_switch"
 msgstr "You cannot change gods again for %1."
 
 msgid "devotion_confirm_returning"
-msgstr "You return with %1 devotion (%2)."
+msgstr "You return with %1 devotion. Rank: %2."
 
 msgid "devotion_confirm_switch_title"
 msgstr "Devote yourself to %1?"
@@ -9904,17 +10366,17 @@ msgid "devotion_inactive_line"
 msgstr "Your devotion: %1 (inactive)"
 
 msgid "devotion_kill_line"
-msgstr "+%1 Devotion - %2 (%3 / %4)"
+msgstr "+%1 Devotion - %2, %3 / %4"
 
 msgid "devotion_kill_line_essence"
-msgstr "%1 gains %2 Divine Essence. You gain %3 Devotion - %4 (%5 / %6)"
+msgstr "%1 gains %2 Divine Essence. You gain %3 Devotion - %4, %5 / %6"
 
 msgid "devotion_kill_line_essence_highest"
 msgstr ""
-"%1 gains %2 Divine Essence. You gain %3 Devotion - %4 (%5, highest rank)"
+"%1 gains %2 Divine Essence. You gain %3 Devotion - %4, %5 (highest rank)"
 
 msgid "devotion_kill_line_highest"
-msgstr "+%1 Devotion - %2 (%3, highest rank)"
+msgstr "+%1 Devotion - %2, %3 (highest rank)"
 
 msgid "devotion_left_god"
 msgstr "You have left %1 for %2. Your devotion to %1 is kept, inactive."
@@ -9929,7 +10391,7 @@ msgid "devotion_overview_dogma"
 msgstr "Dogma"
 
 msgid "devotion_overview_event"
-msgstr "Divine Event: %1"
+msgstr "God Event: %1"
 
 msgid "devotion_overview_event_of"
 msgstr "%1 Event: %2"
@@ -9949,6 +10411,61 @@ msgstr "Available through %1 Divine Caches, purchased with %2."
 msgid "devotion_overview_rivals"
 msgstr "Rivals"
 
+msgid "devotion_ovw_bless_gain_ashaka"
+msgstr "up to +%1 damage"
+
+msgid "devotion_ovw_bless_gain_auros"
+msgstr "up to +%1 restored"
+
+msgid "devotion_ovw_bless_gain_lorathai"
+msgstr "up to -%1 stamina costs"
+
+msgid "devotion_ovw_bless_gain_malaut"
+msgstr "up to %1"
+
+msgid "devotion_ovw_bless_gain_melek"
+msgstr "up to +%1"
+
+msgid "devotion_ovw_bless_gain_valdazeer"
+msgstr "up to +%1 damage"
+
+msgid "devotion_ovw_bless_gain_ymir"
+msgstr "up to +%1"
+
+msgid "devotion_ovw_bless_none"
+msgstr ""
+"Available to followers of %1. Devote yourself at %2 altar to receive it."
+
+msgid "devotion_ovw_bless_other"
+msgstr ""
+"Available to followers of %1. You follow %2, so it is not active for you."
+
+msgid "devotion_ovw_bless_when_ashaka"
+msgstr "to foes at or below %2 health in her manifestations."
+
+msgid "devotion_ovw_bless_when_auros"
+msgstr "by your transfer spells in his manifestations."
+
+msgid "devotion_ovw_bless_when_lorathai"
+msgstr "in %1 manifestations."
+
+msgid "devotion_ovw_bless_when_malaut"
+msgstr "back-hit healing in his manifestations."
+
+msgid "devotion_ovw_bless_when_melek"
+msgstr "to each elemental protection in his manifestations."
+
+msgid "devotion_ovw_bless_when_valdazeer"
+msgstr "at %2 health or less, in his manifestations."
+
+msgid "devotion_ovw_bless_when_ymir"
+msgstr "to each physical protection in his manifestations."
+
+msgid "devotion_ovw_bless_yours"
+msgstr ""
+"Your blessing: as %1 you receive %2 of its full strength, inside these areas "
+"only."
+
 msgid "devotion_panel_bar"
 msgstr "The %1"
 
@@ -9963,6 +10480,263 @@ msgstr "Your %1: %2"
 
 msgid "devotion_panel_favor_spend"
 msgstr "Exchange %1 for divine rewards at %2 altars."
+
+msgid "devotion_path_awakening_line"
+msgstr "Slay monsters together to awaken %1."
+
+msgid "devotion_path_awakening_title"
+msgstr "Divine Awakening"
+
+msgid "devotion_path_click_map"
+msgstr "Click to open the world map on its Divine Influence layer."
+
+msgid "devotion_path_click_pilgrimage"
+msgstr "Click to open the Pilgrimage tab."
+
+msgid "devotion_path_click_relics"
+msgstr "Click to open the Relics tab."
+
+msgid "devotion_path_click_zealotry"
+msgstr "Click to open the Zealotry tab."
+
+msgid "devotion_path_events_line"
+msgstr ""
+"Compete against other players in unique gameplay scenarios to earn rewards."
+
+msgid "devotion_path_events_title"
+msgstr "God Events"
+
+msgid "devotion_path_manifestations_line"
+msgstr "Slay monsters for Favor. Kill rival devotees to steal theirs."
+
+msgid "devotion_path_manifestations_title"
+msgstr "Manifestations"
+
+msgid "devotion_path_map_unavailable"
+msgstr "The world map is not available right now."
+
+msgid "devotion_path_pilgrimages_line"
+msgstr ""
+"Journey between shrines to test your devotion, earn Favor, and unlock fast "
+"travel."
+
+msgid "devotion_path_pilgrimages_title"
+msgstr "Pilgrimages"
+
+msgid "devotion_path_relics_line"
+msgstr "Seize sacred relics to increase rewards for your fellow devotees."
+
+msgid "devotion_path_relics_title"
+msgstr "Relics & Shrines"
+
+msgid "devotion_path_zealotry_line"
+msgstr "Hunt rival Zealots for gold and glory."
+
+msgid "devotion_path_zealotry_title"
+msgstr "Zealotry"
+
+msgid "devotion_paths_title"
+msgstr "Paths of Devotion"
+
+msgid "devotion_ptip_awa_full"
+msgstr ""
+"At %1 Divine Essence, %2 awakens: the bar empties and %3 god event is called."
+
+msgid "devotion_ptip_awa_kills"
+msgstr ""
+"Only monster kills count, by the monster's worth, then raised or lowered by "
+"the relics %1 holds."
+
+msgid "devotion_ptip_awa_where"
+msgstr ""
+"Progress shows on the Divine Essence bar at the top of this window and at %1 "
+"altars."
+
+msgid "devotion_ptip_evt_join"
+msgstr ""
+"Before it starts, travel there from any god's altar (Travel tab, a %1-second "
+"prayer) or through the portals at the altars and next to the chaos-city bind "
+"stones. Players on a pilgrimage cannot."
+
+msgid "devotion_ptip_evt_learn"
+msgstr ""
+"The world is told when one is called. It shows under Active God Events in "
+"this window and on the world map, and the event opens its own window with "
+"its goals."
+
+msgid "devotion_ptip_evt_one"
+msgstr ""
+"One event runs at a time; a god's next event comes no sooner than %1 hours "
+"after its last began."
+
+msgid "devotion_ptip_evt_rewards"
+msgstr ""
+"Taking part earns Favor from the event's shared pool. Afterwards, every "
+"shrine's relics can be stolen for %1 minutes."
+
+msgid "devotion_ptip_evt_what"
+msgstr ""
+"Each god has its own god event: a competition between players with its own "
+"goals, open to all."
+
+msgid "devotion_ptip_evt_when"
+msgstr ""
+"An event is called when a god's Divine Essence bar fills: a warning of %1 to "
+"%2 minutes, then %3 minutes to travel to its site before it starts."
+
+msgid "devotion_ptip_gold"
+msgstr "%1 gold"
+
+msgid "devotion_ptip_gold_gain"
+msgstr "+%1 gold"
+
+msgid "devotion_ptip_man_bless"
+msgstr "%1 followers are blessed inside: %2."
+
+msgid "devotion_ptip_man_danger"
+msgstr ""
+"Manifestations lie on lawless ground: other players can attack you there."
+
+msgid "devotion_ptip_man_favor_head"
+msgstr "Favor and Devotion"
+
+msgid "devotion_ptip_man_find"
+msgstr ""
+"Find them on the world map's Divine Influence layer and under Active "
+"Manifestations, on the left of this window."
+
+msgid "devotion_ptip_man_more"
+msgstr ""
+"Monster kills inside also earn Devotion and Divine Essence and roll for rare "
+"rewards, even after the pool runs dry."
+
+msgid "devotion_ptip_man_pool"
+msgstr ""
+"Each holds %1 Favor, shared by everyone fighting in it, first come, first "
+"served. Your killing blows on monsters draw from it; your Favor is paid in "
+"your own god's Favor."
+
+msgid "devotion_ptip_man_rivals_head"
+msgstr "Rival devotees"
+
+msgid "devotion_ptip_man_row_none"
+msgstr "Players who follow no god"
+
+msgid "devotion_ptip_man_row_own"
+msgstr "Followers of %1, Rank I to V"
+
+msgid "devotion_ptip_man_row_rival"
+msgstr "Followers of another god"
+
+msgid "devotion_ptip_man_theft"
+msgstr ""
+"Killed inside by a follower of another god, you lose %1% of the Favor you "
+"hold for your own god (at most %2). The killer gains half of it as their own "
+"god's Favor; the rest is gone."
+
+msgid "devotion_ptip_man_theft_rules"
+msgstr ""
+"Never in god events, never between party or clan members, and the same "
+"killer and victim only once every %1 minutes."
+
+msgid "devotion_ptip_man_what"
+msgstr ""
+"Gods manifest across the lawless lands of Agon: circles of %1 m, each "
+"lasting %2 minutes, a new set every hour."
+
+msgid "devotion_ptip_minutes"
+msgstr "%1 minutes"
+
+msgid "devotion_ptip_no_favor"
+msgstr "No Favor"
+
+msgid "devotion_ptip_pil_begin"
+msgstr ""
+"Begin on the Pilgrimage tab, from anywhere. Each pilgrimage, completed or "
+"failed, is followed by a %1-hour rest."
+
+msgid "devotion_ptip_pil_lengths"
+msgstr "Lengths and rewards"
+
+msgid "devotion_ptip_pil_prayer"
+msgstr ""
+"Your stops are shrines of your own god. At each one, pray %1 seconds on "
+"foot; damage from a player, mounting or walking away breaks the prayer."
+
+msgid "devotion_ptip_pil_stops"
+msgstr "Shrines to visit: %1. Pilgrim's Tokens earned: %2."
+
+msgid "devotion_ptip_pil_tier_label"
+msgstr "%1, %2 gold"
+
+msgid "devotion_ptip_pil_tier_pay"
+msgstr "+%1 Favor, +%2 Devotion"
+
+msgid "devotion_ptip_pil_tokens"
+msgstr ""
+"Spend Pilgrim's Tokens at any god's altar (%1) or one of your god's shrines "
+"(%2) to travel to an active manifestation. The road then rests %3 minutes."
+
+msgid "devotion_ptip_range"
+msgstr "%1 to %2 of a kill's Favor"
+
+msgid "devotion_ptip_rel_benefits"
+msgstr "For every follower of %1, while %1 holds them"
+
+msgid "devotion_ptip_rel_contest"
+msgstr ""
+"Rivals contest them: they steal relics back, and a carrier who dies drops "
+"the relic."
+
+msgid "devotion_ptip_rel_drops"
+msgstr ""
+"Rare Reward Chance in every manifestation rises with the relics your god "
+"holds, up to x%1 at %2."
+
+msgid "devotion_ptip_rel_shrine"
+msgstr ""
+"Use a shrine to open its window: steal a relic at another god's shrine, "
+"deposit one at your own."
+
+msgid "devotion_ptip_rel_what"
+msgstr ""
+"Each god keeps a shrine in each of Agon's %1 regions; %2 relics rest in them "
+"in all."
+
+msgid "devotion_ptip_rel_window"
+msgstr ""
+"Shrines can be robbed during the faction-war hours and for %1 minutes after "
+"every god event."
+
+msgid "devotion_ptip_zea_board"
+msgstr "Your kills score on the Zealotry leaderboard, weekly and all time."
+
+msgid "devotion_ptip_zea_bounty"
+msgstr "Bounty on every zealot"
+
+msgid "devotion_ptip_zea_head"
+msgstr "A rival zealot's head"
+
+msgid "devotion_ptip_zea_oath"
+msgstr "The oath"
+
+msgid "devotion_ptip_zea_oath_value"
+msgstr "%1 gold, never refunded"
+
+msgid "devotion_ptip_zea_risk"
+msgstr ""
+"You are rogue outside blue zones, and any death outside a god event ends the "
+"oath."
+
+msgid "devotion_ptip_zea_swear"
+msgstr ""
+"Swear the oath on the Zealotry tab, from anywhere. Renounce it with a %1-"
+"second prayer at your own god's altar or a chaos-city temple."
+
+msgid "devotion_ptip_zea_travel"
+msgstr ""
+"You cannot recall, teleport, be summoned or use ordinary portals. Altar and "
+"shrine travel, Pilgrim's Tokens and god event portals still carry you."
 
 msgid "devotion_purchase_done"
 msgstr "[%1] %2 grants you an offering. %3 %4 left."
@@ -10057,6 +10831,9 @@ msgstr "Black Robe"
 msgid "devotion_rank_melek_5"
 msgstr "Agent of the God-King"
 
+msgid "devotion_rank_numeral"
+msgstr "%1 (%2)"
+
 msgid "devotion_rank_unnamed"
 msgstr "Devotee %1"
 
@@ -10114,6 +10891,9 @@ msgstr "Lay down the relic first."
 msgid "devotion_refusal_no_god"
 msgstr "That is no god."
 
+msgid "devotion_rewards_spend"
+msgstr "Spend %1 on %2 Divine Caches."
+
 msgid "devotion_skin_owned"
 msgstr "You already own the %1 skin."
 
@@ -10141,6 +10921,10 @@ msgstr "Most Devoted"
 msgid "devotion_tab_overview"
 msgstr "Overview"
 
+# Pilgrimage tab redesign and the Zealotry placeholder tab (owner 2026-12-27)
+msgid "devotion_tab_zealotry"
+msgstr "Zealotry"
+
 msgid "devotion_time_days_hours"
 msgstr "%1d %2h"
 
@@ -10166,8 +10950,8 @@ msgstr ""
 "own chance.\n"
 "Rank %2: %3. Relics (%5 held): %4.\n"
 "Effective: %6. Each item's chance stays under its own ceiling.\n"
-"Dominated regions do not change it. In another god's manifestation: %7, "
-"without rank or relics."
+"Dominated regions do not change it. In another god's manifestation: %7, with "
+"your god's relics but without rank."
 
 msgid "devotion_tip_benefit_favor"
 msgstr ""
@@ -10191,7 +10975,9 @@ msgstr ""
 "share. Only one Divine Blessing enchantment may be active at a time."
 
 msgid "devotion_tip_cabinet_bar"
-msgstr "Devotion with %1 raises your rank, from I to V. It never decays."
+msgstr ""
+"Devotion with %1 raises your rank, from I to V. It does not decay while you "
+"serve this god; frozen, it wears away as you earn devotion for another god."
 
 msgid "devotion_tip_cabinet_collapse"
 msgstr "Hide the details."
@@ -10216,8 +11002,10 @@ msgstr ""
 
 msgid "devotion_tip_follow"
 msgstr ""
-"Your devotion rank with %1 grows as you earn devotion. It never decays; if "
-"you change gods it is frozen and returns when you come back."
+"Your devotion rank with %1 grows as you earn devotion, and it does not decay "
+"while you serve this god. If you change gods it is frozen: the devotion you "
+"earn for another god wears it away, point for point, and what is left "
+"returns when you come back."
 
 msgid "devotion_tip_follow_none"
 msgstr ""
@@ -10246,6 +11034,9 @@ msgid "devotion_tip_tab_pilgrimage_other"
 msgstr ""
 "Pilgrimages go to the shrines of the god you follow. Select %1 to plan one."
 
+msgid "devotion_tip_tab_zealotry"
+msgstr "Zealotry - coming soon."
+
 msgid "devotion_title"
 msgstr "Devotion"
 
@@ -10271,7 +11062,7 @@ msgid "devotion_window_manifestation_title"
 msgstr "%1's Manifestation at %2"
 
 msgid "devotion_window_no_events"
-msgstr "No divine event or manifestation right now."
+msgstr "No god event or manifestation right now."
 
 msgid "devotion_your_kills"
 msgstr "Your kills %1."
@@ -10284,6 +11075,42 @@ msgstr "Full screen"
 
 msgid "display_modes_windowed"
 msgstr "Windowed"
+
+msgid "display_name_event_portal_cairn"
+msgstr "Portal to Cairn"
+
+msgid "display_name_event_portal_home"
+msgstr "Portal to your god's altar"
+
+msgid "display_name_event_portal_niflheim"
+msgstr "Portal to Niflheim"
+
+msgid "display_name_event_portal_rubaiyat"
+msgstr "Portal to Rubaiyat"
+
+msgid "display_name_event_portal_to_event_1"
+msgstr "Portal to Malaut's Silvertongue"
+
+msgid "display_name_event_portal_to_event_2"
+msgstr "Portal to Ymir's Forge"
+
+msgid "display_name_event_portal_to_event_3"
+msgstr "Portal to Melek's Veil"
+
+msgid "display_name_event_portal_to_event_4"
+msgstr "Portal to the Long Noon"
+
+msgid "display_name_event_portal_to_event_5"
+msgstr "Portal to the Rolling of the Bones"
+
+msgid "display_name_event_portal_to_event_6"
+msgstr "Portal to the Cleansing"
+
+msgid "display_name_event_portal_to_event_7"
+msgstr "Portal to the Trial of Conquest"
+
+msgid "display_name_event_portal_yssam"
+msgstr "Portal to Yssam"
 
 msgid "display_name_roa_faction_ALFAR"
 msgstr "Scourge of Nagast"
@@ -10328,11 +11155,14 @@ msgstr "%1 drew %2 from %3!"
 msgid "divine_cache_to_bank"
 msgstr "Your pack was full: the gods' gifts were sent to your bank."
 
+msgid "divine_champion_favor_currency_line"
+msgstr "Divine Champion slain: +%1 %2"
+
 msgid "divine_champion_favor_line"
 msgstr "Divine Champion slain: +%1 %2 Favor"
 
 msgid "divine_influence_bar"
-msgstr "Divine Essence: %1"
+msgstr "Divine Essence for your god: %1"
 
 msgid "divine_influence_champion"
 msgstr ""
@@ -10342,8 +11172,9 @@ msgstr ""
 
 msgid "divine_influence_depleted"
 msgstr ""
-"Personal favor exhausted. Divine influence remains active; global event "
-"progression remains available."
+"Out of favor: this manifestation fades 10 minutes after running out, then "
+"appears elsewhere. Until then its blessing, rare rewards and Divine Essence "
+"still count."
 
 msgid "divine_influence_drops"
 msgstr "Divine item chance: %1"
@@ -10361,7 +11192,10 @@ msgid "divine_influence_ends_soon"
 msgstr "Remaining duration: less than a minute"
 
 msgid "divine_influence_favor"
-msgstr "Personal favor earnings: %1"
+msgstr "Personal favor earnings: %1 (before relic bonuses)"
+
+msgid "divine_influence_favor_currency_line"
+msgstr "+%1 %2 (%3 held) - %4 left in this manifestation"
 
 msgid "divine_influence_favor_exhausted_line"
 msgstr ""
@@ -10375,8 +11209,14 @@ msgid "divine_influence_favor_none"
 msgstr ""
 "Personal favor unavailable. Devote yourself to a god to earn personal favor."
 
+msgid "divine_influence_hidden"
+msgstr "Favor and time left show within %1 m."
+
 msgid "divine_influence_no_blessing"
 msgstr "No active blessing"
+
+msgid "divine_influence_paused"
+msgstr "Paused while players take favor here."
 
 msgid "divine_influence_pool"
 msgstr "Available favor: %1 / %2"
@@ -10482,12 +11322,13 @@ msgid "dtip_desc_blessing"
 msgstr "The Divine Blessing at your Devotion Rank."
 
 msgid "dtip_desc_devotion"
-msgstr "Increases the Devotion you personally earn from PvE kills."
+msgstr ""
+"Increases the Devotion you personally earn from kills inside a manifestation."
 
 msgid "dtip_desc_drops"
 msgstr ""
-"Increases your chance of receiving rare rewards from your god's "
-"manifestations."
+"Increases your chance of receiving rare rewards from manifestations: your "
+"rank counts in your god's own, your god's relics in every one."
 
 msgid "dtip_desc_essence"
 msgstr ""
@@ -10590,7 +11431,8 @@ msgid "dtip_relics_title"
 msgstr "%1 Relics"
 
 msgid "dtip_rival_drops"
-msgstr "In another god's manifestation: %1, without rank or relics."
+msgstr ""
+"Devotion Rank has no effect on rare rewards from other gods' manifestations."
 
 msgid "dtip_rival_favor"
 msgstr "In another god's manifestation: %1 of the kill's favor, with relics."
@@ -10951,6 +11793,75 @@ msgstr "Name too long."
 
 msgid "error_name_too_many_digits"
 msgstr "No digits allowed in name."
+
+msgid "event_portal_leads_cairn"
+msgstr "Takes you to your god's shrine on Cairn"
+
+msgid "event_portal_leads_home"
+msgstr "Takes you to your god's altar in Agon"
+
+msgid "event_portal_leads_niflheim"
+msgstr "Takes you to your god's shrine on Niflheim"
+
+msgid "event_portal_leads_rubaiyat"
+msgstr "Takes you to your god's shrine on Rubaiyat"
+
+msgid "event_portal_leads_yssam"
+msgstr "Takes you to your god's shrine on Yssam"
+
+msgid "event_portal_map_marker"
+msgstr "Portal to %1"
+
+msgid "event_portal_refused_closed"
+msgstr "This portal has closed."
+
+msgid "event_portal_refused_combat"
+msgstr "You cannot use the portal while marked for combat."
+
+msgid "event_portal_refused_dormant"
+msgstr "This portal opens when a god manifests."
+
+msgid "event_portal_refused_godless"
+msgstr "Follow a god to use this portal: it leads to your god's altar."
+
+msgid "event_portal_refused_item"
+msgstr "You cannot carry an event item through the portal."
+
+msgid "event_portal_refused_not_part"
+msgstr "Only those who took part in the event may use these portals."
+
+msgid "event_portal_refused_ship"
+msgstr "You cannot use the portal while steering a ship."
+
+msgid "event_portal_refused_used"
+msgstr "You have already left this event through a portal."
+
+msgid "event_portal_travel_in"
+msgstr "The portal carries you to %1."
+
+msgid "event_portal_travel_out"
+msgstr "The portal carries you away from the event."
+
+msgid "event_portals_cmd"
+msgstr ""
+"controls the god events' portals: status | place <god|island> here|reset | "
+"open <god> here [radius] | close <god> | end <god> here | window open|close|"
+"reset | set window|cap|wargap|headstart|channel <value> | clear"
+
+msgid "event_portals_cmd_action"
+msgstr "status, open <god> here, close <god>, end <god> here, window open"
+
+msgid "event_portals_exits_open"
+msgstr ""
+"%1 is over: for %2 minutes, portals at its centre carry those who took part "
+"to their god's altar or to the isles."
+
+msgid "event_portals_open"
+msgstr "Portals to %1 have opened at the gods' altars and on the isles."
+
+msgid "event_relic_window_open"
+msgstr ""
+"%1 is over: every shrine is open to relic thieves for the next %2 minutes."
 
 msgid "faction_job_hud_cargo"
 msgstr "Crates %1/%2 aboard - %3 delivered"
@@ -11832,6 +12743,12 @@ msgstr "false"
 msgid "favor_board_title"
 msgstr "Favor"
 
+msgid "favor_theft_killer_line"
+msgstr "You stole %2 %3 from %1 (%4 %5 gained)."
+
+msgid "favor_theft_victim_line"
+msgstr "%1 stole %2 %3 from you."
+
 msgid "feature_not_implemented"
 msgstr "Sorry, this feature has not been implemented yet!"
 
@@ -12684,8 +13601,8 @@ msgstr "Spreading Flame"
 
 msgid "god_ashaka_benefits"
 msgstr ""
-"Serve Ashaka: earn devotion from every monster you slay, rise through her "
-"ranks, and spend Ember Favor at the Dragonfire Altar."
+"Serve Ashaka: earn devotion from monsters you slay inside a manifestation, "
+"rise through her ranks, and spend Ember Favor at the Dragonfire Altar."
 
 msgid "god_ashaka_currency"
 msgstr "Ember Favor"
@@ -12706,12 +13623,14 @@ msgstr "Trial of Conquest"
 
 msgid "god_ashaka_event_synopsis"
 msgstr ""
-"Trial of Conquest - Ashaka's siege. Attackers carry powder kegs to break the "
-"gates and the Dragon Heart; defenders carry Divine Essence to charge it. "
-"Full loot for the losing team. Fill the Spreading Flame to call it."
+"Trial of Conquest - Ashaka's siege. Choose a side: attackers carry powder "
+"kegs to break the gates and the Dragon Heart; defenders mend the Heart with "
+"Divine Essence and hold it until time runs out. When the siege is decided, "
+"everyone on the battlefield gets sanctuary. Fill the Spreading Flame to call "
+"it."
 
 msgid "god_ashaka_event_verb"
-msgstr "calls"
+msgstr "begins"
 
 msgid "god_ashaka_gift_name"
 msgstr "Gift of Ashaka: Ashaka's War Cry"
@@ -12724,7 +13643,7 @@ msgstr ""
 "weapon."
 
 msgid "god_ashaka_kills"
-msgstr "feed the Flame"
+msgstr "generate Divine Essence"
 
 msgid "god_ashaka_lore_1"
 msgstr ""
@@ -12763,23 +13682,19 @@ msgid "god_ashaka_reward_2_title"
 msgstr "Grenades and Black Powder"
 
 msgid "god_ashaka_reward_3_text"
-msgstr "Cannon and mortar figurines, and modules for artillery construction."
+msgstr ""
+"Launch, Sloop and Schooner figurines, the Spider Scarab warhulk, the "
+"Headshot cannon and cannon modules."
 
 msgid "god_ashaka_reward_3_title"
-msgstr "Cannons and Mortars"
+msgstr "Ships and Siege Weapons"
 
 msgid "god_ashaka_reward_4_text"
-msgstr "Ship figurines, and ship and warhulk modules."
-
-msgid "god_ashaka_reward_4_title"
-msgstr "Ships and Naval Materials"
-
-msgid "god_ashaka_reward_5_text"
 msgstr ""
 "Plate, Full Plate and Infernal helmets and breastplates with Bloodcraft "
 "crafting enchantments."
 
-msgid "god_ashaka_reward_5_title"
+msgid "god_ashaka_reward_4_title"
 msgstr "Bloodcraft Heavy Armor"
 
 msgid "god_ashaka_rewards_gems"
@@ -12792,7 +13707,7 @@ msgstr ""
 "Ymir, whose dwarves stand between the orks and every mountain worth taking."
 
 msgid "god_ashaka_tag"
-msgstr "Flame"
+msgstr "Devotion"
 
 msgid "god_ashaka_title"
 msgstr "Ashaka, the Fire Dragon"
@@ -12805,8 +13720,8 @@ msgstr "Dawning Light"
 
 msgid "god_auros_benefits"
 msgstr ""
-"Serve Auros: earn devotion from every monster you slay, rise through his "
-"ranks, and spend Radiant Favor at the Sunlit Shrine."
+"Serve Auros: earn devotion from monsters you slay inside a manifestation, "
+"rise through his ranks, and spend Radiant Favor at the Sunlit Shrine."
 
 msgid "god_auros_currency"
 msgstr "Radiant Favor"
@@ -12826,11 +13741,16 @@ msgstr "The Long Noon"
 
 msgid "god_auros_event_synopsis"
 msgstr ""
-"The Long Noon - Auros' event is still being forged. Fill the Dawning Light "
-"to hasten it."
+"The Long Noon - when Auros's devotees fill the Dawning Light, Auros stirs, "
+"and 30 to 60 minutes later his platform manifests. For 10 minutes it waits "
+"at the site and no one can be harmed there; stand on the platform when it "
+"rises. In Auros's light every rival is your enemy for 15 minutes: you have "
+"four lives, and a lethal blow or a fall from the platform costs one. The "
+"last one standing wins; if time runs out, the most lives left wins, then the "
+"most health. Radiant Favor rewards how long you last and where you place."
 
 msgid "god_auros_event_verb"
-msgstr "dawns"
+msgstr "begins"
 
 msgid "god_auros_gift_name"
 msgstr "Gift of Auros: Auros' Radiance"
@@ -12841,7 +13761,7 @@ msgstr ""
 "every heal you cast with it heals more. One god's gem to a weapon."
 
 msgid "god_auros_kills"
-msgstr "bring the Dawn"
+msgstr "generate Divine Essence"
 
 msgid "god_auros_lore_1"
 msgstr ""
@@ -12875,8 +13795,7 @@ msgid "god_auros_reward_1_title"
 msgstr "Greatswords and Swords"
 
 msgid "god_auros_reward_2_text"
-msgstr ""
-"Health, stamina and curative potions, including Panacea and Rejuvenation."
+msgstr "Major health and stamina potions, and Panacea."
 
 msgid "god_auros_reward_2_title"
 msgstr "Potions"
@@ -12888,7 +13807,7 @@ msgid "god_auros_reward_3_title"
 msgstr "Food and Cooking Ingredients"
 
 msgid "god_auros_reward_4_text"
-msgstr "Magical gems for Keen, slayer and bane weapon enchantments."
+msgstr "Magical gems for Keen, Alfarslayer, Orkslayer and Dragonslayer."
 
 msgid "god_auros_reward_4_title"
 msgstr "Weapon Enchanting Gems"
@@ -12904,7 +13823,7 @@ msgstr ""
 "side. Auros' faithful stand against his servants wherever they rise."
 
 msgid "god_auros_tag"
-msgstr "Light"
+msgstr "Devotion"
 
 msgid "god_auros_title"
 msgstr "Auros, Bringer of Light and Life"
@@ -12928,25 +13847,52 @@ msgid "god_bar_minutes"
 msgstr "%1 min"
 
 msgid "god_bar_state_cooldown"
-msgstr "%1 rests for %2 - kills still %3"
+msgstr "%1 rests for %2 - kills still generate Divine Essence"
 
 msgid "god_bar_state_filling"
-msgstr "Devotees' kills %1"
+msgstr "Devotees' kills generate Divine Essence"
 
 msgid "god_bar_state_running"
 msgstr "%1 %2 is underway"
 
 msgid "god_bar_state_running_malaut"
-msgstr "%1 %2 is underway - he is watching"
+msgstr "%1 %2 is underway"
 
 msgid "god_bar_state_running_named"
 msgstr "%1 is underway"
 
 msgid "god_bar_state_warning"
-msgstr "%1 stirs... %2 %3 in about %4 min"
+msgstr "%2 %3 in about %4 min"
 
 msgid "god_bar_state_warning_malaut"
-msgstr "%1 stirs beneath Agon... %2 %3 in about %4 min"
+msgstr "%2 %3 in about %4 min"
+
+msgid "god_event_after_sanctuary_closed"
+msgstr "The sanctuary after %1 is closed to those who did not take part."
+
+msgid "god_event_after_sanctuary_no_kinetics"
+msgstr "No knockback or kinetic skills inside the sanctuary."
+
+msgid "god_event_name_1"
+msgstr "Malaut's Silvertongue"
+
+msgid "god_event_name_2"
+msgstr "Ymir's Forge"
+
+msgid "god_event_name_3"
+msgstr "Melek's Veil"
+
+msgid "god_event_name_4"
+msgstr "The Long Noon"
+
+msgid "god_event_name_5"
+msgstr "The Rolling of the Bones"
+
+msgid "god_event_name_6"
+msgstr "The Cleansing"
+
+msgid "god_event_name_7"
+msgstr "The Trial of Conquest"
 
 msgid "god_event_state_cooldown"
 msgstr "%1 is over; the next can be called in %2."
@@ -12974,6 +13920,69 @@ msgstr ""
 msgid "god_favor_short"
 msgstr "Favor"
 
+msgid "god_gem_crushing_blow"
+msgstr ""
+"The hit after %1 hits in a row on the same target slows its movement by %2% "
+"for %3 seconds."
+
+msgid "god_gem_crushing_blow_once"
+msgstr "A target can be slowed this way once every %1 seconds."
+
+msgid "god_gem_fits_bow"
+msgstr "Bows only."
+
+msgid "god_gem_fits_family"
+msgstr "%1 only."
+
+msgid "god_gem_fits_melee"
+msgstr "Melee weapons only."
+
+msgid "god_gem_fits_staff"
+msgstr "Staffs only."
+
+msgid "god_gem_heal"
+msgstr "Heals you cast with this staff drawn heal %1% more."
+
+msgid "god_gem_mastery"
+msgstr "+%1 attack speed while this weapon is drawn."
+
+msgid "god_gem_one_per_item"
+msgstr "One god gem per item."
+
+msgid "god_gem_siphon"
+msgstr ""
+"Each melee hit deals %1% of its damage and burns %2% of the target's maximum "
+"mana. You gain none of it."
+
+msgid "god_gem_spares"
+msgstr "Never hits your clan, party or allies, and never gets you a crime."
+
+msgid "god_gem_tendrils"
+msgstr ""
+"Every %1 melee swings, hit or miss: %2 damage to everyone within %3 times "
+"your weapon's reach."
+
+msgid "god_gem_venom"
+msgstr ""
+"Each melee hit deals %1% of its damage at once, then %2% more over %3 "
+"seconds (%4% in all)."
+
+msgid "god_gem_volley"
+msgstr ""
+"Each normal bow shot has a %1% chance to loose %2 more arrows, %3 degrees "
+"either side of your aim."
+
+msgid "god_gem_volley_side"
+msgstr "Each extra arrow deals %1% damage."
+
+msgid "god_gem_war_cry"
+msgstr ""
+"Your power attacks let out a war cry: everyone within %1 meters is knocked "
+"back and takes %2 damage."
+
+msgid "god_gem_war_cry_cooldown"
+msgstr "At most once every %1 seconds."
+
 msgid "god_lorathai_altar"
 msgstr "Heartwood Shrine"
 
@@ -12982,8 +13991,8 @@ msgstr "Swelling Valor"
 
 msgid "god_lorathai_benefits"
 msgstr ""
-"Serve Lorathai: earn devotion from every monster you slay, rise through his "
-"ranks, and spend Valor Favor at the Heartwood Shrine."
+"Serve Lorathai: earn devotion from monsters you slay inside a manifestation, "
+"rise through his ranks, and spend Valor Favor at the Heartwood Shrine."
 
 msgid "god_lorathai_currency"
 msgstr "Valor Favor"
@@ -13012,7 +14021,7 @@ msgid "god_lorathai_event_verb"
 msgstr "begins"
 
 msgid "god_lorathai_kills"
-msgstr "rouse the Valor"
+msgstr "generate Divine Essence"
 
 msgid "god_lorathai_lore_1"
 msgstr ""
@@ -13056,16 +14065,18 @@ msgid "god_lorathai_reward_3_title"
 msgstr "Herbs and Alchemy Supplies"
 
 msgid "god_lorathai_reward_4_text"
-msgstr "Health, stamina, mana and curative potions."
+msgstr "Major health, stamina and mana potions, and Panacea."
 
 msgid "god_lorathai_reward_4_title"
 msgstr "Potions"
 
 msgid "god_lorathai_reward_5_text"
-msgstr "Figurines that summon mounts, including swift breeds."
+msgstr ""
+"Selentine, Veilron, Neithal, Leenspar and Theyril wood and timber, and "
+"Steedgrass for mounts."
 
 msgid "god_lorathai_reward_5_title"
-msgstr "Mount Figurines"
+msgstr "Rare Woods and Steedgrass"
 
 msgid "god_lorathai_reward_6_text"
 msgstr "Wood, leather, rawhide and cloth for crafting."
@@ -13082,7 +14093,7 @@ msgstr ""
 "who made the alfar to wage his wars."
 
 msgid "god_lorathai_tag"
-msgstr "Valor"
+msgstr "Devotion"
 
 msgid "god_lorathai_title"
 msgstr "Lorathai, the Hero Reborn"
@@ -13095,10 +14106,11 @@ msgstr "Encroaching Twilight"
 
 msgid "god_malaut_benefits"
 msgstr ""
-"Your kills spread the Encroaching Twilight - the tougher the monster, the "
-"more - and raise your devotion, from Shaded to High Priest. Fighting in the "
-"arena earns Twilight Favor, spent at his altar. Offering Silvertongue pays "
-"50 favor and a Basic Cache; stopping a holder on the run pays a Basic Cache."
+"Your kills generate Divine Essence - the tougher the monster, the more. "
+"Kills inside a manifestation raise your devotion, from Shaded to High "
+"Priest. Fighting in the arena earns Twilight Favor, spent at his altar. "
+"Offering Silvertongue pays 50 favor and a Basic Cache; stopping a holder on "
+"the run pays a Basic Cache."
 
 msgid "god_malaut_currency"
 msgstr "Twilight Favor"
@@ -13126,7 +14138,7 @@ msgstr ""
 "every map while the world hunts them."
 
 msgid "god_malaut_event_verb"
-msgstr "falls"
+msgstr "begins"
 
 msgid "god_malaut_gift_name"
 msgstr "Gift of Malaut: Malaut's Tendrils"
@@ -13138,7 +14150,7 @@ msgstr ""
 "- never your clan, your party or your allies. One god's gem to a weapon."
 
 msgid "god_malaut_kills"
-msgstr "spread the Twilight"
+msgstr "generate Divine Essence"
 
 msgid "god_malaut_lore_1"
 msgstr ""
@@ -13180,12 +14192,10 @@ msgid "god_malaut_reward_2_title"
 msgstr "Chest Keys and Treasure Maps"
 
 msgid "god_malaut_reward_3_text"
-msgstr ""
-"Ship figurines from rafts to warships, and materials for shipbuilding and "
-"warhulk construction."
+msgstr "Raft figurines, and astrolabes for finding your way at sea."
 
 msgid "god_malaut_reward_3_title"
-msgstr "Ships and Naval Materials"
+msgstr "Ships and Navigation"
 
 msgid "god_malaut_reward_4_text"
 msgstr "Runestones create Teleport Stones; Portal Shards fuel teleportation."
@@ -13194,7 +14204,9 @@ msgid "god_malaut_reward_4_title"
 msgstr "Runestones and Portal Shards"
 
 msgid "god_malaut_reward_5_text"
-msgstr "Offerings for any god's altar; Tier IV comes only from Divine Caches."
+msgstr ""
+"Offerings for any god's altar; Tier IV comes from Large and Divine Caches, "
+"Tier V only from Divine Caches."
 
 msgid "god_malaut_reward_5_title"
 msgstr "Sacred Offerings"
@@ -13210,7 +14222,7 @@ msgstr ""
 "one. His path is ambition alone: the whole world sees you on the road."
 
 msgid "god_malaut_tag"
-msgstr "Twilight"
+msgstr "Devotion"
 
 msgid "god_malaut_title"
 msgstr "Malaut, the Red Prince"
@@ -13223,8 +14235,9 @@ msgstr "Rising Dominion"
 
 msgid "god_melek_benefits"
 msgstr ""
-"Serve Melek: earn devotion from every monster you slay, rise through his "
-"ranks, and spend Dominion Favor at the Throne of the God-King."
+"Serve Melek: earn devotion from monsters you slay inside a manifestation, "
+"rise through his ranks, and spend Dominion Favor at the Throne of the God-"
+"King."
 
 msgid "god_melek_currency"
 msgstr "Dominion Favor"
@@ -13258,7 +14271,7 @@ msgstr ""
 "the world hunts them. No one dies in the Veil and no gear wears."
 
 msgid "god_melek_event_verb"
-msgstr "gathers"
+msgstr "begins"
 
 msgid "god_melek_gift_name"
 msgstr "Gift of Melek: Melek's Venom"
@@ -13270,7 +14283,7 @@ msgstr ""
 "hurt more than ever. One god's gem to a weapon."
 
 msgid "god_melek_kills"
-msgstr "extend his Dominion"
+msgstr "generate Divine Essence"
 
 msgid "god_melek_lore_1"
 msgstr ""
@@ -13313,13 +14326,13 @@ msgid "god_melek_reward_2_title"
 msgstr "Magic Staffs and Polearms"
 
 msgid "god_melek_reward_3_text"
-msgstr "Bone armor, robes, hoods, rings and amulets."
+msgstr "A Bone breastplate, robes, hoods, rings and amulets."
 
 msgid "god_melek_reward_3_title"
 msgstr "Bone Armor, Robes and Jewelry"
 
 msgid "god_melek_reward_4_text"
-msgstr "Magical gems for Casting, Efficiency, Magnitude, Duration and Success."
+msgstr "Magical gems for Casting, Efficiency and Magnitude."
 
 msgid "god_melek_reward_4_title"
 msgstr "Spellcasting Gems"
@@ -13341,17 +14354,20 @@ msgstr ""
 "slight."
 
 msgid "god_melek_tag"
-msgstr "Dominion"
+msgstr "Devotion"
 
 msgid "god_melek_title"
 msgstr "Melek, the God-King"
 
 msgid "god_pilgrimage_seen_malaut"
-msgstr "Every god's faithful see you on their maps."
+msgstr ""
+"Near Malaut's shrines, every other god's faithful see you, roughly, on their "
+"maps."
 
 msgid "god_pilgrimage_seen_rival"
 msgstr ""
-"%1 faithful see you on their maps, and Malaut's pilgrims are yours to find."
+"Near your god's shrines, %1 faithful see you, roughly, on their maps; "
+"Malaut's pilgrims are yours to find near his."
 
 msgid "god_pilgrimage_text"
 msgstr ""
@@ -13378,8 +14394,9 @@ msgstr "Gathering Secrets"
 
 msgid "god_valdazeer_benefits"
 msgstr ""
-"Serve Valdazeer: earn devotion from every monster you slay, rise through his "
-"ranks, and spend Occult Favor at the Ossuary Lectern."
+"Serve Valdazeer: earn devotion from monsters you slay inside a "
+"manifestation, rise through his ranks, and spend Occult Favor at the Ossuary "
+"Lectern."
 
 msgid "god_valdazeer_currency"
 msgstr "Occult Favor"
@@ -13398,8 +14415,16 @@ msgstr "The Rolling of the Bones"
 
 msgid "god_valdazeer_event_synopsis"
 msgstr ""
-"The Rolling of the Bones - Valdazeer's event is still being forged. Fill the "
-"Gathering Secrets to hasten it."
+"The Rolling of the Bones - when Valdazeer's devotees fill the Gathering "
+"Secrets, Valdazeer stirs, and 30 to 60 minutes later his arena opens for 10 "
+"minutes, marked on every map; no one can be harmed there while it waits. "
+"Stand inside the arena when it begins. For 15 minutes every rival is your "
+"enemy: Valdazeer's skull sheds bones as it roams, more when you strike it, "
+"and you collect them by running over them. The first to hold 300 bones wins, "
+"or whoever holds the most when time runs out. The dead drop their bones for "
+"others to take, and the skull hunts down those who leave it alone. Occult "
+"Favor is paid for the bones you hold at the end, from a shared pool: more "
+"players, bigger pool."
 
 msgid "god_valdazeer_event_verb"
 msgstr "begins"
@@ -13414,7 +14439,7 @@ msgstr ""
 "god's gem to a weapon."
 
 msgid "god_valdazeer_kills"
-msgstr "gather his Secrets"
+msgstr "generate Divine Essence"
 
 msgid "god_valdazeer_lore_1"
 msgstr ""
@@ -13476,7 +14501,7 @@ msgstr ""
 "the Bringer of Light ever since."
 
 msgid "god_valdazeer_tag"
-msgstr "Secrets"
+msgstr "Devotion"
 
 msgid "god_valdazeer_title"
 msgstr "Valdazeer, Father of Malaut"
@@ -13498,8 +14523,8 @@ msgstr "Stoking of the Forge"
 
 msgid "god_ymir_benefits"
 msgstr ""
-"Serve Ymir: earn devotion from every monster you slay, rise through his "
-"ranks, and spend Forge Favor at the Anvil of Ymir."
+"Serve Ymir: earn devotion from monsters you slay inside a manifestation, "
+"rise through his ranks, and spend Forge Favor at the Anvil of Ymir."
 
 msgid "god_ymir_currency"
 msgstr "Forge Favor"
@@ -13520,19 +14545,22 @@ msgstr "Ymir's Forge"
 
 msgid "god_ymir_event_synopsis"
 msgstr ""
-"When Ymir's devotees stoke his Forge full, Ymir stirs, and 30 to 60 minutes "
-"later Ymir's Forge is lit: its 20-minute muster opens, marked on every map, "
-"and Ymir shelters all who gather there. Three teams forge runes in their "
-"towers; a team whose runes are done wakes its Skaparhammer at the centre, "
-"and the first team to hold its hammer long enough wins - 8 minutes anywhere, "
-"or 2 minutes inside its own tower. Whoever carries a Skaparhammer when the "
-"Forge ends has 60 minutes to offer it at the Anvil of Ymir, marked on every "
-"map while the world hunts them. Ymir's Gift protects those fighting for a "
-"team inside the Forge during the race: their gear takes no wear, and they "
-"leave no corpse to loot."
+"Ymir's Forge is king of the hill for three teams: Raudstaal, Ymirsmerke and "
+"Mithril. When Ymir's Divine Essence bar fills, Ymir stirs, and 30 to 60 "
+"minutes later the Forge is lit, marked on every map; for the 10 minutes "
+"before it starts, no one can be harmed there. Pick a team and a job. Runners "
+"carry kindling into their own tower to fill the team's bar, and the first "
+"team to fill it lights the ring of flames at the centre. Then hold it: the "
+"team with the most players inside the ring of flames scores, taking the "
+"other teams' points first, faster the fuller its bar. Once the centre is lit "
+"every bar burns down, and every 90 seconds Ymir's Hammer throws the holding "
+"team out of the ring. The first team to 300 points wins; if the 20 minutes "
+"run out, the most points win. Ymir's Gift protects those fighting for a team "
+"inside the Forge during the race: their gear takes no wear, and they leave "
+"no corpse to loot."
 
 msgid "god_ymir_event_verb"
-msgstr "is lit"
+msgstr "begins"
 
 msgid "god_ymir_gift_name"
 msgstr "Gift of Ymir: Ymir's Crushing Blow"
@@ -13544,7 +14572,7 @@ msgstr ""
 "it slows its target for a moment. One god's gem to a weapon."
 
 msgid "god_ymir_kills"
-msgstr "stoke the Forge"
+msgstr "generate Divine Essence"
 
 msgid "god_ymir_lore_1"
 msgstr ""
@@ -13571,7 +14599,7 @@ msgid "god_ymir_possessive"
 msgstr "Ymir's"
 
 msgid "god_ymir_reward_1_text"
-msgstr "Metal ores, nuggets and ingots for smithing, from Iron to Veilron."
+msgstr "Metal ores, nuggets and ingots for smithing, from Iron to Theyril."
 
 msgid "god_ymir_reward_1_title"
 msgstr "Ores and Ingots"
@@ -13595,8 +14623,7 @@ msgid "god_ymir_reward_4_title"
 msgstr "Shields"
 
 msgid "god_ymir_reward_5_text"
-msgstr ""
-"Magical gems for protections, Health, Stamina, Mana, Endurance and Feather."
+msgstr "Magical gems for Slashing, Piercing, Bludgeoning and Arrow Protection."
 
 msgid "god_ymir_reward_5_title"
 msgstr "Armor Enchanting Gems"
@@ -13612,7 +14639,7 @@ msgstr ""
 "long as there have been mountains."
 
 msgid "god_ymir_tag"
-msgstr "Forge"
+msgstr "Devotion"
 
 msgid "god_ymir_title"
 msgstr "Ymir, the Mastersmith"
@@ -18726,10 +19753,13 @@ msgid "long_noon_hud_eliminated"
 msgstr "Eliminated"
 
 msgid "long_noon_hud_goal"
-msgstr "Knock them off the platform to win!"
+msgstr "Knock players off the platform to win!"
 
 msgid "long_noon_hud_more"
 msgstr "+%1 more"
+
+msgid "long_noon_hud_my_lives"
+msgstr "Your lives: %1 of %2"
 
 msgid "long_noon_hud_phase_1"
 msgstr "Gathering"
@@ -18808,6 +19838,9 @@ msgstr "No Long Noon is waiting."
 
 msgid "long_noon_join_outside"
 msgstr "Go to the Long Noon's platform at %1 to join it."
+
+msgid "long_noon_join_refused_pilgrim"
+msgstr "You cannot take part in the Long Noon while on a pilgrimage."
 
 msgid "long_noon_joined"
 msgstr ""
@@ -23504,7 +24537,9 @@ msgid "melek_veil_window_favor"
 msgstr "Your reward: %1 Dominion Favor"
 
 msgid "melek_veil_window_favor_none"
-msgstr "No Dominion Favor for you this time"
+msgstr ""
+"No Dominion Favor: you were in less than half of the hunt, or another "
+"character on your machine earned it"
 
 msgid "melek_veil_window_going_home"
 msgstr "Returning you home in %1"
@@ -23530,8 +24565,9 @@ msgstr ""
 
 msgid "melek_veil_window_howto_reward"
 msgstr ""
-"The winning side earns %1 Dominion Favor, everyone else who took part earns "
-"%2."
+"Favor comes from a shared pool: more players, bigger pool. Winners earn up "
+"to %1 Dominion Favor, the losing side up to %2, plus a bonus for each "
+"capture or rescue. Be in at least half of the hunt to be paid."
 
 msgid "melek_veil_window_hunt_join"
 msgstr "The hunt is on - you can still join it."
@@ -26074,6 +27110,681 @@ msgstr "Your pet needs a moment. Please wait before summoning again."
 msgid "pet_error_toy"
 msgstr "That toy cannot be used."
 
+msgid "pilgrim_banner_gift"
+msgstr "A gift of %1"
+
+msgid "pilgrim_banner_trial"
+msgstr "A trial of %1"
+
+msgid "pilgrim_gate_asking"
+msgstr "Asking whether a god event is open for travel..."
+
+msgid "pilgrim_gate_broken"
+msgstr "Your prayer for passage was broken."
+
+msgid "pilgrim_gate_broken_damage"
+msgstr "You were hurt and your prayer for passage was broken."
+
+msgid "pilgrim_gate_broken_moved"
+msgstr "You left the holy ground and your prayer for passage was broken."
+
+msgid "pilgrim_gate_button"
+msgstr "Travel"
+
+msgid "pilgrim_gate_channel"
+msgstr ""
+"You pray for passage to the god event. Taking damage breaks the prayer."
+
+msgid "pilgrim_gate_combat"
+msgstr "You cannot travel from here while in PvP combat."
+
+msgid "pilgrim_gate_gathering_any_button"
+msgstr "To the god event"
+
+msgid "pilgrim_gate_gathering_button"
+msgstr "To %1's god event"
+
+msgid "pilgrim_gate_gathering_ready"
+msgstr ""
+"Free, like the event portals. Pray %1 seconds; taking damage breaks the "
+"prayer."
+
+msgid "pilgrim_gate_heading"
+msgstr "Travel"
+
+msgid "pilgrim_gate_manifestation_heading"
+msgstr "To a manifestation of your choice (%1 each):"
+
+msgid "pilgrim_gate_manifestation_ready"
+msgstr ""
+"Pilgrim's Tokens in reserve: %1. Pray %2 seconds; taking damage breaks the "
+"prayer."
+
+msgid "pilgrim_gate_manifestation_row"
+msgstr "%1's manifestation, %2 - %3 left (%4)"
+
+msgid "pilgrim_gate_manifestation_row_no_time"
+msgstr "%1's manifestation, %2 (%3)"
+
+msgid "pilgrim_gate_no_gathering"
+msgstr "No god event is open for travel right now."
+
+msgid "pilgrim_gate_no_god"
+msgstr "Serve a god to travel from an altar or shrine."
+
+msgid "pilgrim_gate_no_manifestation"
+msgstr "No god has a manifestation in Agon right now."
+
+msgid "pilgrim_gate_not_yours"
+msgstr "Only %1's shrines let you travel. Any god's altar lets you travel."
+
+msgid "pilgrim_gate_shrine_no_gathering"
+msgstr ""
+"A shrine offers manifestation travel only. Travel to a god event from any "
+"god's altar or through the portals next to the chaos-city bind stones."
+
+msgid "pilgrim_gate_tab"
+msgstr "Travel"
+
+msgid "pilgrim_gate_tab_none"
+msgstr "Travel"
+
+msgid "pilgrim_gate_tip"
+msgstr ""
+"Travel to the god event before it starts, or to a manifestation of your "
+"choice with your Pilgrim's Tokens."
+
+msgid "pilgrim_gate_wrong_place"
+msgstr "Travel to a god event opens only at an altar."
+
+msgid "pilgrim_hud_active"
+msgstr "[Active] %1"
+
+msgid "pilgrim_hud_blinded"
+msgstr "Blinded"
+
+msgid "pilgrim_hud_last"
+msgstr "[Previous] %1"
+
+msgid "pilgrim_hud_last_outcome"
+msgstr "[Previous] %1 - %2"
+
+msgid "pilgrim_hud_light_km"
+msgstr "%1 km to the next light"
+
+msgid "pilgrim_hud_light_m"
+msgstr "%1 m to the next light"
+
+msgid "pilgrim_hud_next"
+msgstr "Next omen in %1"
+
+msgid "pilgrim_hud_next_paused"
+msgstr "Next omen: paused"
+
+msgid "pilgrim_hud_omen_timed"
+msgstr "%1  %2"
+
+msgid "pilgrim_hud_outcome_failed"
+msgstr "failed"
+
+msgid "pilgrim_hud_outcome_passed"
+msgstr "passed"
+
+msgid "pilgrim_hud_outcome_pvp"
+msgstr "ended by PvP combat"
+
+msgid "pilgrim_hud_patience_hold"
+msgstr "Do not move: %1"
+
+msgid "pilgrim_hud_patience_stop"
+msgstr "STOP! Stand still: %1"
+
+msgid "pilgrim_hud_shrine_km"
+msgstr "%1 km to the shrine"
+
+msgid "pilgrim_hud_shrine_m"
+msgstr "%1 m to the shrine"
+
+msgid "pilgrim_hud_shrine_unknown"
+msgstr "The shrine is on your map"
+
+msgid "pilgrim_hud_swift_off_road"
+msgstr "Swift feet: find a road"
+
+msgid "pilgrim_hud_swift_road"
+msgstr "Swift feet: on the road"
+
+msgid "pilgrim_hud_title"
+msgstr "Pilgrimage of %1  %2 / %3"
+
+msgid "pilgrim_hud_wayside_km"
+msgstr "%1 km to the wayside shrine"
+
+msgid "pilgrim_hud_wayside_m"
+msgstr "%1 m to the wayside shrine"
+
+msgid "pilgrim_omen_blessing_of_sight"
+msgstr "Blessing of sight"
+
+msgid "pilgrim_omen_blessing_of_sight_short"
+msgstr "Travellers within 300 m show on your map for 60 seconds"
+
+msgid "pilgrim_omen_blessing_of_sight_tip"
+msgstr ""
+"A gift of your god: for 60 seconds every traveller within 300 m shows on "
+"your map. PvP combat ends it."
+
+msgid "pilgrim_omen_burden"
+msgstr "Burden"
+
+msgid "pilgrim_omen_burden_short"
+msgstr "You cannot sprint for 2 minutes"
+
+msgid "pilgrim_omen_burden_tip"
+msgstr "A trial of your god: you cannot sprint for two minutes."
+
+msgid "pilgrim_omen_feather_fall"
+msgstr "Feather fall"
+
+msgid "pilgrim_omen_feather_fall_short"
+msgstr "No fall can hurt you for 3 minutes"
+
+msgid "pilgrim_omen_feather_fall_tip"
+msgstr ""
+"A gift of your god: no fall can hurt you for three minutes. PvP combat ends "
+"it."
+
+msgid "pilgrim_omen_fog_of_doubt"
+msgstr "Fog of doubt"
+
+msgid "pilgrim_omen_fog_of_doubt_short"
+msgstr "You are blinded for 45 seconds"
+
+msgid "pilgrim_omen_fog_of_doubt_tip"
+msgstr "A trial of your god: a fog of doubt blinds you for 45 seconds."
+
+msgid "pilgrim_omen_ghost_mount"
+msgstr "The ghostly mount"
+
+msgid "pilgrim_omen_ghost_mount_short"
+msgstr "Ride the ghostly mount beside you for 10 minutes"
+
+msgid "pilgrim_omen_ghost_mount_tip"
+msgstr ""
+"A rare gift of your god: a ghost of the mount of your god's people, for you "
+"alone to ride, for 10 minutes. Death, PvP combat or the end of the "
+"pilgrimage takes it away."
+
+msgid "pilgrim_omen_gods_path"
+msgstr "The god's path"
+
+msgid "pilgrim_omen_gods_path_short"
+msgstr "Follow the arrow from light to light: +5 devotion each"
+
+msgid "pilgrim_omen_gods_path_tip"
+msgstr ""
+"A gift of your god: 4 to 6 lights only you can see lead the long way toward "
+"your shrine. Each one you reach gives 5 devotion, and all of them within 8 "
+"minutes 25 more. The arrow points to the next."
+
+msgid "pilgrim_omen_gods_portal"
+msgstr "The god's portal"
+
+msgid "pilgrim_omen_gods_portal_short"
+msgstr "Press F at the portal within 10 s: it takes you toward your shrine"
+
+msgid "pilgrim_omen_gods_portal_tip"
+msgstr ""
+"A passage your god opened beside you, for you alone. Press F within 10 "
+"seconds: it carries you part of the way to your next shrine and drops you "
+"from high above, safely."
+
+msgid "pilgrim_omen_gods_ration"
+msgstr "The god's ration"
+
+msgid "pilgrim_omen_gods_ration_short"
+msgstr "Health, stamina and mana return 3x faster for 2 minutes"
+
+msgid "pilgrim_omen_gods_ration_tip"
+msgstr ""
+"A gift of your god: health, stamina and mana return three times as fast for "
+"two minutes. PvP combat ends it."
+
+msgid "pilgrim_omen_leap_of_faith"
+msgstr "Leap of faith"
+
+msgid "pilgrim_omen_leap_of_faith_short"
+msgstr "You jump 4x higher for 3 minutes"
+
+msgid "pilgrim_omen_leap_of_faith_tip"
+msgstr ""
+"A gift of your god: you jump four times as high for three minutes. PvP "
+"combat ends it."
+
+msgid "pilgrim_omen_line_blessing_of_sight"
+msgstr ""
+"%1 opens your eyes: every traveller near you shows on your map. (Blessing of "
+"sight)"
+
+msgid "pilgrim_omen_line_burden"
+msgstr "%1 lays a burden on you: you cannot sprint. (Burden)"
+
+msgid "pilgrim_omen_line_feather_fall"
+msgstr "%1 bears you up: no fall can hurt you for now. (Feather fall)"
+
+msgid "pilgrim_omen_line_fog_of_doubt"
+msgstr "%1 tests your faith: a fog of doubt blinds you. (Fog of doubt)"
+
+msgid "pilgrim_omen_line_ghost_mount"
+msgstr ""
+"%1 sends a steed from beyond: ride it while it lasts. (The ghostly mount)"
+
+msgid "pilgrim_omen_line_ghost_mount_failed"
+msgstr ""
+"%1's steed from beyond found no ground to stand on here. (The ghostly mount)"
+
+msgid "pilgrim_omen_line_gift_faded"
+msgstr "The gift of %1 fades: %2."
+
+msgid "pilgrim_omen_line_gods_path"
+msgstr ""
+"%1 lays a path before you, for your eyes alone: %2 lights to follow. (The "
+"god's path)"
+
+msgid "pilgrim_omen_line_gods_path_done"
+msgstr ""
+"%1's path is walked: all %2 lights, +%3 devotion for the whole path (%4 in "
+"all)."
+
+msgid "pilgrim_omen_line_gods_path_faded"
+msgstr "%1's path fades: %2 of %3 lights reached."
+
+msgid "pilgrim_omen_line_gods_path_point"
+msgstr "Light %2 of %3 reached: +%4 devotion."
+
+msgid "pilgrim_omen_line_gods_ration"
+msgstr ""
+"%1 feeds you from the god's own table: your strength returns swiftly. (The "
+"god's ration)"
+
+msgid "pilgrim_omen_line_leap_of_faith"
+msgstr "%1 lightens your step: you leap as never before. (Leap of faith)"
+
+msgid "pilgrim_omen_line_patience_failed"
+msgstr "You moved. %1 strikes your eyes with rot."
+
+msgid "pilgrim_omen_line_patience_hold"
+msgstr "%1 is watching. Do not move."
+
+msgid "pilgrim_omen_line_patience_won"
+msgstr "%1 is pleased with your patience: +%2 devotion."
+
+msgid "pilgrim_omen_line_pilgrims_cache"
+msgstr ""
+"%1 leaves a gift for the road: a Basic cache of your god. (Pilgrim's cache)"
+
+msgid "pilgrim_omen_line_pvp_ended"
+msgstr "Blood between players: %1 withdraws the gift (%2)."
+
+msgid "pilgrim_omen_line_swift_feet"
+msgstr ""
+"%1 quickens your feet: on the roads you run like the wind. (Swift feet)"
+
+msgid "pilgrim_omen_line_swift_feet_road"
+msgstr ""
+"The road answers your feet: %1's speed carries you while you keep to it."
+
+msgid "pilgrim_omen_line_test_of_faith"
+msgstr ""
+"%1 tests your faith: %2 rises before you. Slay it within ten minutes, or "
+"run. (Test of faith)"
+
+msgid "pilgrim_omen_line_test_of_faith_again"
+msgstr "Your test is not over: %1's foe rises again."
+
+msgid "pilgrim_omen_line_test_of_faith_demon"
+msgstr ""
+"%1 speaks: We are dissatisfied... Die. A Demon rises. Ten minutes: slay it, "
+"or run. (Test of faith)"
+
+msgid "pilgrim_omen_line_test_of_faith_easy"
+msgstr ""
+"%1 tests your faith: %2 rises before you. Slay it within ten minutes, or "
+"run. (Test of faith)"
+
+msgid "pilgrim_omen_line_test_of_faith_fled"
+msgstr "You ran from %1's test. The foe is gone; no Favor is won."
+
+msgid "pilgrim_omen_line_test_of_faith_hard"
+msgstr ""
+"%1 has chosen a hard test: %2 rises. Fell it within ten minutes and a cache "
+"is yours. (Test of faith)"
+
+msgid "pilgrim_omen_line_test_of_faith_medium"
+msgstr ""
+"%1 sends %2 to try you. Ten minutes, follower: prove your prayers mean "
+"something. (Test of faith)"
+
+msgid "pilgrim_omen_line_test_of_faith_passed"
+msgstr "%1's test passes: the foe returns whence it came."
+
+msgid "pilgrim_omen_line_test_of_faith_very_easy"
+msgstr ""
+"%1 is bored with you: slay this pest, %2, within ten minutes. (Test of faith)"
+
+msgid "pilgrim_omen_line_test_of_faith_very_hard"
+msgstr ""
+"%1 sends %2 for you. Good luck, follower. You have ten minutes. (Test of "
+"faith)"
+
+msgid "pilgrim_omen_line_test_of_faith_won"
+msgstr "Your faith holds: %1 grants you %2 Favor."
+
+msgid "pilgrim_omen_line_test_of_faith_won_cache"
+msgstr "Your faith holds: %1 leaves %2 on the foe's corpse."
+
+msgid "pilgrim_omen_line_test_of_patience"
+msgstr "STOP. DO NOT MOVE OR BE PUNISHED!"
+
+msgid "pilgrim_omen_line_trial_lifted"
+msgstr "%1 lifts the trial: %2."
+
+msgid "pilgrim_omen_line_wayside_broken"
+msgstr "Your prayer at %1's wayside shrine was broken."
+
+msgid "pilgrim_omen_line_wayside_faded"
+msgstr "%1's wayside shrine fades, unvisited."
+
+msgid "pilgrim_omen_line_wayside_hurt"
+msgstr "You were hurt and your prayer at %1's wayside shrine was broken."
+
+msgid "pilgrim_omen_line_wayside_kneel"
+msgstr "You kneel at %1's wayside shrine."
+
+msgid "pilgrim_omen_line_wayside_moved"
+msgstr "You strayed from %1's wayside shrine and your prayer was broken."
+
+msgid "pilgrim_omen_line_wayside_prayed"
+msgstr "%1 hears you by the road: +%2 devotion. The shrine fades."
+
+msgid "pilgrim_omen_line_wayside_praying"
+msgstr "You are already praying at %1's wayside shrine."
+
+msgid "pilgrim_omen_line_wayside_shrine"
+msgstr ""
+"%1 raises a shrine by the road, for your eyes alone. Press F at it and "
+"kneel. (Wayside shrine)"
+
+msgid "pilgrim_omen_line_weariness"
+msgstr ""
+"%1 tests your endurance: nothing will restore your stamina or mana. "
+"(Weariness)"
+
+msgid "pilgrim_omen_marker_waypoint"
+msgstr "Light %1 of %2"
+
+msgid "pilgrim_omen_marker_wayside"
+msgstr "%1's wayside shrine"
+
+msgid "pilgrim_omen_pilgrims_cache"
+msgstr "Pilgrim's cache"
+
+msgid "pilgrim_omen_pilgrims_cache_short"
+msgstr "A Basic cache of your god is in your bags"
+
+msgid "pilgrim_omen_pilgrims_cache_tip"
+msgstr ""
+"A rare gift of your god: a Basic cache of your god, laid in your bags (in "
+"your bank if your bags are full)."
+
+msgid "pilgrim_omen_portal_closed"
+msgstr "The passage has closed."
+
+msgid "pilgrim_omen_portal_fall"
+msgstr ""
+"The passage throws you high above the land. Fall without fear: you are held "
+"until you touch the ground."
+
+msgid "pilgrim_omen_portal_landed"
+msgstr "%1 carried you %2 m along your road. The shrine is %3 m away."
+
+msgid "pilgrim_omen_portal_not_yours"
+msgstr "This passage was opened for another."
+
+msgid "pilgrim_omen_portal_offer"
+msgstr "%1 has opened a passage near you. Do you dare?"
+
+msgid "pilgrim_omen_portal_trick"
+msgstr ""
+"Laughter on the wind: that passage was a trickster's. You are %1 m further "
+"from the shrine (%2 m away)."
+
+msgid "pilgrim_omen_sight_marker"
+msgstr "Traveller"
+
+msgid "pilgrim_omen_swift_feet"
+msgstr "Swift feet"
+
+msgid "pilgrim_omen_swift_feet_short"
+msgstr "Run 3x faster while on a road, for 3 minutes"
+
+msgid "pilgrim_omen_swift_feet_tip"
+msgstr ""
+"A gift of your god: three times your running speed for three minutes, but "
+"only on a road. PvP combat takes it away."
+
+msgid "pilgrim_omen_test_of_faith"
+msgstr "Test of faith"
+
+msgid "pilgrim_omen_test_of_faith_short"
+msgstr "Kill the foe within 10 minutes for Favor, or run 100 m away"
+
+msgid "pilgrim_omen_test_of_faith_tip"
+msgstr ""
+"A trial of your god: a foe of these lands rises near you. Slay it within ten "
+"minutes for Favor (the strongest leave a cache on their corpse), or run: 100 "
+"m away it is gone. Logging out does not end it."
+
+msgid "pilgrim_omen_test_of_patience"
+msgstr "Test of patience"
+
+msgid "pilgrim_omen_test_of_patience_short"
+msgstr "Stop within 5 s, stand still 30 s: +10 devotion. Move: blinded 30 s"
+
+msgid "pilgrim_omen_test_of_patience_tip"
+msgstr ""
+"A trial of your god: stop within 5 seconds, then do not move for 30. Stand "
+"firm for 10 devotion; move and the eye rot blinds you for 30 seconds."
+
+msgid "pilgrim_omen_trickster_portal"
+msgstr "The god's portal"
+
+msgid "pilgrim_omen_trickster_portal_short"
+msgstr "Press F at the portal within 10 s: it takes you toward your shrine"
+
+msgid "pilgrim_omen_trickster_portal_tip"
+msgstr ""
+"A passage your god opened beside you, for you alone. Press F within 10 "
+"seconds: it carries you part of the way to your next shrine and drops you "
+"from high above, safely."
+
+msgid "pilgrim_omen_wayside_shrine"
+msgstr "Wayside shrine"
+
+msgid "pilgrim_omen_wayside_shrine_short"
+msgstr "Follow the arrow to the shrine, pray there 10 s: +25 devotion"
+
+msgid "pilgrim_omen_wayside_shrine_tip"
+msgstr ""
+"A gift of your god: a shrine only you can see stands near you for five "
+"minutes. Press F at it and pray, on foot, for 10 seconds for 25 devotion. "
+"The arrow points to it."
+
+msgid "pilgrim_omen_weariness"
+msgstr "Weariness"
+
+msgid "pilgrim_omen_weariness_short"
+msgstr "Nothing restores your stamina or mana for 60 seconds"
+
+msgid "pilgrim_omen_weariness_tip"
+msgstr ""
+"A trial of your god: for 60 seconds nothing restores your stamina or mana - "
+"no rest, potion, food or spell."
+
+msgid "pilgrim_token_arrives"
+msgstr "A pilgrim of %1 arrives."
+
+msgid "pilgrim_token_broken"
+msgstr "Your prayer for passage was broken. Your reserve is kept."
+
+msgid "pilgrim_token_broken_damage"
+msgstr ""
+"You were hurt and your prayer for passage was broken. Your reserve is kept."
+
+msgid "pilgrim_token_broken_moved"
+msgstr ""
+"You left the holy ground and your prayer for passage was broken. Your "
+"reserve is kept."
+
+msgid "pilgrim_token_busy"
+msgstr "You are already praying for passage."
+
+msgid "pilgrim_token_channel"
+msgstr ""
+"You pray for passage to %1's manifestation (%2 tokens from your reserve). "
+"Taking damage breaks the prayer."
+
+msgid "pilgrim_token_channel_one"
+msgstr ""
+"You pray for passage to %1's manifestation (%2 token from your reserve). "
+"Taking damage breaks the prayer."
+
+msgid "pilgrim_token_combat"
+msgstr "You cannot travel by Pilgrim's Token while in PvP combat."
+
+msgid "pilgrim_token_cooldown"
+msgstr ""
+"The road needs rest: you may travel by Pilgrim's Token again in %1 minutes."
+
+msgid "pilgrim_token_event"
+msgstr "You cannot travel by Pilgrim's Token while taking part in a god event."
+
+msgid "pilgrim_token_manifestation_gone"
+msgstr ""
+"That manifestation has ended. Nothing was spent; choose another at an altar "
+"or shrine."
+
+msgid "pilgrim_token_mounted"
+msgstr "You cannot travel by Pilgrim's Token while mounted or aboard a ship."
+
+msgid "pilgrim_token_no_god"
+msgstr ""
+"You serve no god. Devote yourself at an altar before travelling by Pilgrim's "
+"Token."
+
+msgid "pilgrim_token_no_ground"
+msgstr ""
+"No safe way into the manifestation could be found. Your reserve is kept."
+
+msgid "pilgrim_token_no_manifestation"
+msgstr "No god has a manifestation in Agon right now. Your reserve is kept."
+
+msgid "pilgrim_token_not_enough"
+msgstr "You need %1 Pilgrim's Tokens here; your reserve holds %2."
+
+msgid "pilgrim_token_not_enough_one"
+msgstr "You need %1 Pilgrim's Token here; your reserve holds %2."
+
+msgid "pilgrim_token_redeem_busy"
+msgstr "That Pilgrim's Token is in use right now. Try again in a moment."
+
+msgid "pilgrim_token_redeemed"
+msgstr "You add a Pilgrim's Token to your reserve (%1)."
+
+msgid "pilgrim_token_take_no_room"
+msgstr "Your backpack is full. The token stays in your reserve."
+
+msgid "pilgrim_token_take_none"
+msgstr "Your Pilgrim's Token reserve is empty."
+
+msgid "pilgrim_token_take_wrong_place"
+msgstr "You can take a token from your reserve only at an altar."
+
+msgid "pilgrim_token_taken"
+msgstr "You take a Pilgrim's Token from your reserve (%1 left)."
+
+msgid "pilgrim_token_travelled"
+msgstr ""
+"You are carried to %1's manifestation. Pilgrim's Tokens spent: %2 (%3 left "
+"in your reserve)."
+
+msgid "pilgrim_token_wrong_place"
+msgstr ""
+"Travel by Pilgrim's Token starts only at any god's altar (1 token) or at one "
+"of %1's shrines (2 tokens)."
+
+msgid "pilgrim_tokens_received"
+msgstr "Your pilgrimage adds %1 Pilgrim's Tokens to your reserve (%2)."
+
+msgid "pilgrim_tokens_received_one"
+msgstr "Your pilgrimage adds %1 Pilgrim's Token to your reserve (%2)."
+
+msgid "pilgrimage_abandon_button"
+msgstr "Abandon Pilgrimage"
+
+msgid "pilgrimage_about_how"
+msgstr "How it works"
+
+msgid "pilgrimage_about_intro"
+msgstr ""
+"Undertake a sacred journey in service of your god. Visit each assigned "
+"shrine and complete a prayer to earn Favor, Devotion and Pilgrim's Tokens."
+
+msgid "pilgrimage_about_know"
+msgstr "Good to know"
+
+msgid "pilgrimage_about_note_cooldown"
+msgstr "Completing or failing a pilgrimage incurs a %1-hour cooldown."
+
+msgid "pilgrimage_about_note_entry"
+msgstr "The entry cost is paid from your wallet and is not refunded."
+
+msgid "pilgrimage_about_note_length"
+msgstr "Longer pilgrimages visit more shrines and grant greater rewards."
+
+msgid "pilgrimage_about_note_no_limit"
+msgstr "There is no overall time limit."
+
+msgid "pilgrimage_about_note_requires"
+msgstr "Requires a Premium account and allegiance to a god."
+
+msgid "pilgrimage_about_note_reveal"
+msgstr "Destinations are revealed one at a time."
+
+msgid "pilgrimage_about_step_1"
+msgstr "Choose a pilgrimage and pay its entry cost."
+
+msgid "pilgrimage_about_step_2"
+msgstr "Travel to the shrine marked on your map."
+
+msgid "pilgrimage_about_step_3"
+msgstr "Interact with the shrine and select Pray."
+
+msgid "pilgrimage_about_step_4"
+msgstr "Remain on foot and within %1 metres for %2 seconds."
+
+msgid "pilgrimage_about_step_5"
+msgstr "Complete the prayer to reveal your next destination."
+
+msgid "pilgrimage_about_step_6"
+msgstr "Complete the final prayer to receive your rewards."
+
+msgid "pilgrimage_active_offering_label"
+msgstr "Offering at risk"
+
+msgid "pilgrimage_active_stop"
+msgstr "Stop %1 of %2 - %3"
+
 msgid "pilgrimage_choose_heading"
 msgstr "Choose your pilgrimage"
 
@@ -26083,14 +27794,64 @@ msgstr "Entry Cost"
 msgid "pilgrimage_col_devotion"
 msgstr "Devotion"
 
+msgid "pilgrimage_col_journey"
+msgstr "Journey"
+
 msgid "pilgrimage_col_name"
 msgstr "Length"
+
+msgid "pilgrimage_col_tokens"
+msgstr "Tokens"
+
+msgid "pilgrimage_confirm_abandon_text"
+msgstr ""
+"Abandoning your pilgrimage forfeits your offering and all remaining "
+"completion rewards. You will be unable to begin another pilgrimage for %1."
+
+msgid "pilgrimage_confirm_abandon_title"
+msgstr "Abandon %1 Pilgrimage?"
+
+msgid "pilgrimage_confirm_abandon_title_plain"
+msgstr "Abandon Pilgrimage?"
+
+msgid "pilgrimage_confirm_begin_button"
+msgstr "Begin Pilgrimage"
+
+msgid "pilgrimage_confirm_cooldown"
+msgstr "Completing or failing this pilgrimage incurs a %1-hour cooldown."
+
+msgid "pilgrimage_confirm_entry"
+msgstr "Entry cost: %1 gold"
+
+msgid "pilgrimage_confirm_offering"
+msgstr "Offering carried: %1 gold"
+
+msgid "pilgrimage_confirm_rewards"
+msgstr "Rewards: +%1 %2, +%3 Devotion, +%4 Pilgrim's Tokens"
+
+msgid "pilgrimage_confirm_rewards_one"
+msgstr "Rewards: +%1 %2, +%3 Devotion, +%4 Pilgrim's Token"
+
+msgid "pilgrimage_confirm_shrines"
+msgstr "Shrines: %1"
+
+msgid "pilgrimage_confirm_start_title"
+msgstr "Begin %1 Pilgrimage?"
+
+msgid "pilgrimage_confirm_warning"
+msgstr ""
+"Your entry cost is non-refundable. You will become rogue outside blue zones "
+"and cannot use normal mounts or teleportation. Death, abandonment or "
+"entering an instance ends the pilgrimage."
 
 msgid "pilgrimage_cost_gold"
 msgstr "%1 gold"
 
 msgid "pilgrimage_danger_failure"
 msgstr "Death or abandonment results in failure."
+
+msgid "pilgrimage_danger_line"
+msgstr "Rogue outside blue zones. Death or abandonment ends the journey."
 
 msgid "pilgrimage_danger_offering"
 msgstr "Half your entry fee can be claimed by your killer."
@@ -26107,8 +27868,67 @@ msgstr "Trackable by followers of all other gods near shrines."
 msgid "pilgrimage_danger_travel"
 msgstr "Mounts and teleportation prohibited."
 
+msgid "pilgrimage_dangers_abandon"
+msgstr "Abandoning counts as failure."
+
+msgid "pilgrimage_dangers_allegiance"
+msgstr "A change of allegiance ends your pilgrimage."
+
+msgid "pilgrimage_dangers_cooldown"
+msgstr "Success and failure both incur a %1-hour cooldown."
+
+msgid "pilgrimage_dangers_death"
+msgstr "Death ends your pilgrimage, even inside a blue zone."
+
+msgid "pilgrimage_dangers_entry"
+msgstr "The entry cost is not refunded, even on success."
+
+msgid "pilgrimage_dangers_failure"
+msgstr "Failure & Offerings"
+
+msgid "pilgrimage_dangers_gifts"
+msgstr ""
+"Certain divine gifts may grant exceptions (awarded through manifestations)."
+
+msgid "pilgrimage_dangers_instance"
+msgstr "Entering an instance ends your pilgrimage."
+
+msgid "pilgrimage_dangers_kneel"
+msgstr "Kneeling to pray reveals you to those rivals at once."
+
+msgid "pilgrimage_dangers_mounts"
+msgstr "Normal mounts are prohibited."
+
+msgid "pilgrimage_dangers_offering"
+msgstr ""
+"Half of your entry cost is carried as an offering. If an eligible enemy "
+"takes your head, they may claim it; otherwise it is lost."
+
+msgid "pilgrimage_dangers_pvp"
+msgstr "PvP & Tracking"
+
+msgid "pilgrimage_dangers_rogue"
+msgstr ""
+"You are rogue outside blue zones: other players may attack you, and the "
+"normal full-loot rules apply."
+
+msgid "pilgrimage_dangers_ships"
+msgstr "Ships may still be sailed."
+
+msgid "pilgrimage_dangers_teleport"
+msgstr "Recall, teleportation and summons are prohibited."
+
 msgid "pilgrimage_dangers_title"
 msgstr "Dangers & Restrictions"
+
+msgid "pilgrimage_dangers_tracked"
+msgstr "%1's followers can track you near your god's shrines."
+
+msgid "pilgrimage_dangers_tracked_all"
+msgstr "Followers of every other god can track you near your god's shrines."
+
+msgid "pilgrimage_dangers_travel"
+msgstr "Travel Restrictions"
 
 msgid "pilgrimage_entry"
 msgstr "Entry: %1 gold."
@@ -26116,19 +27936,28 @@ msgstr "Entry: %1 gold."
 msgid "pilgrimage_favor_generic"
 msgstr "Favor"
 
+msgid "pilgrimage_head_no_god"
+msgstr "Follow a god to begin"
+
+msgid "pilgrimage_head_premium"
+msgstr "Premium required"
+
 msgid "pilgrimage_help_bullet"
 msgstr "- %1"
 
 msgid "pilgrimage_help_hunters_malaut"
 msgstr ""
-"Every god's faithful see you on their maps, and you see no one's: Malaut "
-"hunts no one."
+"Near Malaut's shrines, every other god's faithful see you, roughly, on their "
+"maps, and you see no one's: Malaut hunts no one."
 
 msgid "pilgrimage_help_hunters_rival"
-msgstr "%1 faithful see you on their maps. You see %1 pilgrims, and Malaut's."
+msgstr ""
+"Near your god's shrines, %1 faithful see you, roughly, on their maps. You "
+"see %1 pilgrims near their shrines, and Malaut's near his."
 
 msgid "pilgrimage_help_hunters_unknown"
-msgstr "Your god's rivals see you on their maps."
+msgstr ""
+"Near your god's shrines, your god's rivals see you, roughly, on their maps."
 
 msgid "pilgrimage_hunted"
 msgstr "Hunted by %1 rivals"
@@ -26138,6 +27967,11 @@ msgstr "No rivals online"
 
 msgid "pilgrimage_hunted_one"
 msgstr "Hunted by %1 rival"
+
+msgid "pilgrimage_intro"
+msgstr ""
+"Pray at your god's shrines to earn Favor, Devotion and Pilgrim's Tokens. "
+"Along the way, your god may grant gifts or test your resolve."
 
 msgid "pilgrimage_length_grand"
 msgstr "Grand"
@@ -26178,6 +28012,69 @@ msgstr "Visit each assigned shrine and complete a %1-second prayer."
 msgid "pilgrimage_offering_at_risk"
 msgstr "Offering at risk: %1 gold."
 
+msgid "pilgrimage_omens_examples"
+msgstr "For example, %1 and %2 are gifts; %3 and %4 are Trials."
+
+msgid "pilgrimage_omens_gifts"
+msgstr "Gifts"
+
+msgid "pilgrimage_omens_gifts_text"
+msgstr ""
+"Blessings that aid your journey: help on the road, temporary advantages and "
+"chances for extra rewards."
+
+msgid "pilgrimage_omens_how"
+msgstr "How Omens arrive"
+
+msgid "pilgrimage_omens_intro"
+msgstr ""
+"While traveling, you may encounter divine Omens. Some are gifts bestowed by "
+"your god, while others are Trials intended to test your resolve."
+
+msgid "pilgrimage_omens_note_cadence"
+msgstr "An Omen comes after about %1 minutes of travel outside blue zones."
+
+msgid "pilgrimage_omens_note_hud"
+msgstr "The Pilgrimage display explains any Omen while it is active."
+
+msgid "pilgrimage_omens_note_one"
+msgstr ""
+"Only one Omen is active at a time; a new countdown starts when it ends."
+
+msgid "pilgrimage_omens_note_pause"
+msgstr ""
+"Time in blue zones does not count; praying and being marked for PvP combat "
+"pause the countdown."
+
+msgid "pilgrimage_omens_note_travel"
+msgstr "Some encounters only appear once you have travelled far enough."
+
+msgid "pilgrimage_omens_note_trial_fail"
+msgstr "Failing a Trial does not end your pilgrimage."
+
+msgid "pilgrimage_omens_rare"
+msgstr "Rare gifts"
+
+msgid "pilgrimage_omens_rare_text"
+msgstr ""
+"Uncommon gifts that bring extraordinary help or unexpected opportunities."
+
+msgid "pilgrimage_omens_trials"
+msgstr "Trials"
+
+msgid "pilgrimage_omens_trials_text"
+msgstr ""
+"Challenges and afflictions that test your resolve. Some reward success; "
+"others punish failure."
+
+msgid "pilgrimage_omens_wayside"
+msgstr "Wayside Shrine"
+
+msgid "pilgrimage_omens_wayside_text"
+msgstr ""
+"A gift may raise a Wayside Shrine near you, seen by you alone. Approach it, "
+"press F and select Pray in its window: a %1-second prayer grants %2 Devotion."
+
 msgid "pilgrimage_on"
 msgstr "ON PILGRIMAGE"
 
@@ -26199,6 +28096,12 @@ msgstr "Premium"
 msgid "pilgrimage_reward"
 msgstr "Reward: %1 %2 and %3 devotion."
 
+msgid "pilgrimage_section_about"
+msgstr "About Pilgrimages"
+
+msgid "pilgrimage_section_omens"
+msgstr "Omens & Trials"
+
 msgid "pilgrimage_shrines_many"
 msgstr "%1 shrines"
 
@@ -26207,6 +28110,9 @@ msgstr "%1 shrine"
 
 msgid "pilgrimage_state_active"
 msgstr "Active"
+
+msgid "pilgrimage_state_asking"
+msgstr "Asking the shrines..."
 
 msgid "pilgrimage_state_cooldown"
 msgstr "On Cooldown (%1 left)"
@@ -26231,6 +28137,9 @@ msgstr "Pilgrimages need a premium account"
 
 msgid "pilgrimage_status_ready"
 msgstr "Ready"
+
+msgid "pilgrimage_step"
+msgstr "%1. %2"
 
 msgid "pilgrimage_stop_button"
 msgstr "Stop"
@@ -26262,14 +28171,30 @@ msgstr "%1d"
 msgid "pilgrimage_time_hours"
 msgstr "%1h"
 
+msgid "pilgrimage_time_hours_minutes"
+msgstr "%1h %2m"
+
 msgid "pilgrimage_time_minutes"
 msgstr "%1m"
 
 msgid "pilgrimage_tip_active"
 msgstr "You are already on a pilgrimage."
 
+msgid "pilgrimage_tip_active_row"
+msgstr ""
+"Your current pilgrimage. Its next shrine is shown on your map and in the "
+"Pilgrimage display."
+
+msgid "pilgrimage_tip_begin"
+msgstr "Begin a %1: %2, entry cost %3 gold."
+
 msgid "pilgrimage_tip_cooldown"
 msgstr "You can set out again in %1."
+
+msgid "pilgrimage_tip_cooldown_button"
+msgstr ""
+"Your next pilgrimage becomes available in %1. Completing or failing a "
+"pilgrimage incurs a %2-hour cooldown."
 
 msgid "pilgrimage_tip_locked"
 msgstr "Step away from the shrine, or close the window, to start a pilgrimage."
@@ -26277,6 +28202,9 @@ msgstr "Step away from the shrine, or close the window, to start a pilgrimage."
 msgid "pilgrimage_tip_no_god"
 msgstr ""
 "Follow a god first: pilgrimages go to the shrines of the god you follow."
+
+msgid "pilgrimage_tip_no_gold"
+msgstr "You need %1 gold in your wallet to begin; you carry %2."
 
 msgid "pilgrimage_tip_premium"
 msgstr "Pilgrimages need a premium account."
@@ -26288,8 +28216,100 @@ msgstr ""
 
 msgid "pilgrimage_tip_travel"
 msgstr ""
-"You cannot mount, and every teleport is blocked: recall and rune skills, "
-"village billboards and summons."
+"You cannot mount, recall or teleport: recall and rune skills, portals, "
+"village billboards, the Divine Passage and summons are blocked. You may "
+"still sail a ship."
+
+msgid "pilgrimage_tokens_cost_many"
+msgstr "%1 tokens"
+
+msgid "pilgrimage_tokens_cost_one"
+msgstr "%1 token"
+
+msgid "pilgrimage_tokens_heading"
+msgstr "Pilgrim's Tokens"
+
+msgid "pilgrimage_tokens_reserve"
+msgstr "Pilgrim's Tokens in reserve: %1"
+
+msgid "pilgrimage_tokens_rewards"
+msgstr "A completed pilgrimage adds tokens to your reserve: %1."
+
+msgid "pilgrimage_tokens_rules"
+msgstr ""
+"Travel to a manifestation of your choice costs %2 at any god's altar, %3 at "
+"one of %1's shrines. Then the road rests %4 minutes."
+
+msgid "pilgrimage_tokens_take_button"
+msgstr "Take a token from your reserve"
+
+msgid "pilgrimage_tokens_take_tip"
+msgstr ""
+"Turns one token of your reserve into a Pilgrim's Token item in your "
+"backpack, to trade or keep. Double-click the item to add it back."
+
+msgid "pilgrimage_tokens_tip_altar"
+msgstr "From any god's altar"
+
+msgid "pilgrimage_tokens_tip_cooldown"
+msgstr "Travel cooldown"
+
+msgid "pilgrimage_tokens_tip_pilgrimage"
+msgstr "Token travel is unavailable during an active pilgrimage."
+
+msgid "pilgrimage_tokens_tip_protected"
+msgstr "Tokens in your reserve are safe from death."
+
+msgid "pilgrimage_tokens_tip_shrine"
+msgstr "From one of %1's shrines"
+
+msgid "pilgrimage_tokens_tip_shrine_own"
+msgstr "From one of your god's shrines"
+
+msgid "pilgrimage_tokens_tip_text"
+msgstr ""
+"Earned by completing pilgrimages. Spend tokens from your reserve at an altar "
+"or shrine to travel to an active Manifestation."
+
+msgid "pilgrimage_tokens_tip_withdraw"
+msgstr ""
+"Withdraw at an altar to create tradeable tokens; double-click a token item "
+"to return it to your reserve."
+
+msgid "pilgrimage_tokens_travel_at_gate"
+msgstr ""
+"To travel, choose a manifestation at any god's altar (%2) or at one of %1's "
+"shrines (%3)."
+
+msgid "pilgrimage_tokens_travel_button"
+msgstr "Travel to a manifestation (%2)"
+
+msgid "pilgrimage_tokens_travel_tip"
+msgstr ""
+"Pray for %3 seconds to be carried to the edge of the manifestation you "
+"chose. Costs %2 from your reserve. Taking damage or leaving the holy ground "
+"breaks the prayer."
+
+msgid "pilgrimage_tokens_why_cooldown"
+msgstr "You may travel by Pilgrim's Token again in %1."
+
+msgid "pilgrimage_tokens_why_no_god"
+msgstr "Serve a god to travel by Pilgrim's Token."
+
+msgid "pilgrimage_tokens_why_no_manifestation"
+msgstr "No god has a manifestation in Agon right now."
+
+msgid "pilgrimage_tokens_why_not_enough"
+msgstr "You need %1 here; your reserve holds %2."
+
+msgid "pilgrimage_tokens_why_place"
+msgstr "Stand at any god's altar or at one of %1's shrines to travel."
+
+msgid "pilgrimage_tokens_withdraw_at_altar"
+msgstr "Withdraw at an altar"
+
+msgid "pilgrimage_tokens_withdraw_button"
+msgstr "Withdraw"
 
 msgid "pilgrimage_tracking_malaut"
 msgstr ""
@@ -26354,6 +28374,11 @@ msgstr ""
 
 msgid "pm_strip_close_conversation"
 msgstr "Close conversation"
+
+msgid "pm_strip_close_hint"
+msgstr ""
+"Close this conversation everywhere. Its messages are kept: it comes back "
+"when either of you writes again."
 
 msgid "pm_strip_hint"
 msgstr ""
@@ -27163,6 +29188,9 @@ msgstr ""
 "You dropped %1 relic. It goes home in %2 min unless it is carried to a "
 "shrine."
 
+msgid "relic_dropped_warhulk"
+msgstr "You cannot ride a warhulk while carrying a relic."
+
 msgid "relic_event_speed"
 msgstr "Divine Essence Gain %1"
 
@@ -27208,6 +29236,9 @@ msgstr ""
 
 msgid "relic_help_title"
 msgstr "How shrines work"
+
+msgid "relic_home_event_window_over"
+msgstr "The shrines' window after the god event is over"
 
 msgid "relic_home_gm_reset"
 msgstr "A GM sent every relic home"
@@ -27402,14 +29433,15 @@ msgstr "Click to show %1 shrine in %2 on the world map."
 
 msgid "relic_tip_devotion"
 msgstr ""
-"Devotion from every monster your god's followers kill.\n"
+"Devotion from monsters your god's followers kill inside a manifestation.\n"
 "Relics held (home and captured): %1 x %2 = %3\n"
 "Regional domination: %4 regions x %5 = %6\n"
 "Total: %7. One more relic: %8. Maximum: %9."
 
 msgid "relic_tip_drops"
 msgstr ""
-"Rare Reward Chance from %1 manifestations, x each follower's rank.\n"
+"Rare Reward Chance for %1 followers in every manifestation, x their rank in "
+"their own god's.\n"
 "Now: %2 relics = %3. One more relic: %4.\n"
 "By relics held: %5, straight between.\n"
 "%6\n"
@@ -27947,7 +29979,9 @@ msgstr "Your personal progress with %1."
 
 msgid "rtip_devotion_kept"
 msgstr ""
-"Never decays. If you change gods it is frozen and returns when you come back."
+"Does not decay while you serve this god. If you change gods it is frozen: "
+"the devotion you earn for another god wears it away, point for point, and "
+"what is left returns when you come back."
 
 msgid "rtip_earned_from"
 msgstr "Earned from"
@@ -27993,7 +30027,7 @@ msgid "rtip_favor_spend"
 msgstr "%1 altars, regardless of your allegiance."
 
 msgid "rtip_favor_src_event"
-msgstr "Divine event participation"
+msgstr "God event participation"
 
 msgid "rtip_favor_src_manifest"
 msgstr "PvE killing blows inside manifestations"
@@ -28055,7 +30089,7 @@ msgid "rtip_src_manifest"
 msgstr "Followers' PvE kills inside %1 manifestations"
 
 msgid "rtip_src_pilgrimage"
-msgstr "Pilgrimage prayers"
+msgstr "Completed pilgrimages"
 
 msgid "rtip_src_unaffiliated"
 msgstr "Unaffiliated PvE kills inside %1 manifestations"
@@ -28429,6 +30463,9 @@ msgstr "Save All Settings"
 
 msgid "settings_page_tools_tutorial"
 msgstr "Tutorial"
+
+msgid "settings_page_tools_unstuck"
+msgstr "Unstuck"
 
 msgid "settings_perf_autoopt_fps"
 msgstr "Auto optimization below FPS"
@@ -28869,7 +30906,7 @@ msgid "silvertongue_hint_stay"
 msgstr "Stay %1 more to keep your favor"
 
 msgid "silvertongue_hint_you_hold"
-msgstr "You hold it: triple favor. Stay alive!"
+msgstr "You hold the sword: 3 times the Favor. Stay alive!"
 
 msgid "silvertongue_holder_altar"
 msgstr "The Twilight Altar, Broadherne"
@@ -28891,6 +30928,11 @@ msgstr "The sword waits to be claimed"
 
 msgid "silvertongue_holder_you"
 msgstr "You hold Silvertongue"
+
+msgid "silvertongue_join_refused_pilgrim"
+msgstr ""
+"Pilgrims take no part in Silvertongue: while on a pilgrimage you earn none "
+"of its Favor and cannot claim the sword."
 
 msgid "silvertongue_joined_left"
 msgstr "Joined: %1   Left: %2"
@@ -28955,7 +30997,18 @@ msgid "silvertongue_pool_if_now"
 msgstr "Malaut's pool if it fell now: %1"
 
 msgid "silvertongue_pool_weighing"
-msgstr "Malaut weighs the crowd..."
+msgstr "Favor pool: counting the players..."
+
+msgid "silvertongue_rule_alive"
+msgstr "Stay alive inside the arena to earn Favor."
+
+msgid "silvertongue_rule_holder"
+msgstr "Whoever holds the sword earns 3 times the Favor."
+
+msgid "silvertongue_rule_pool"
+msgstr ""
+"Everyone draws Favor from the same pool: more players means less Favor for "
+"you."
 
 msgid "silvertongue_title"
 msgstr "Malaut's Silvertongue"
@@ -31586,6 +33639,11 @@ msgstr "Towers empowered - siege begins in %1"
 msgid "structure_status_restoring"
 msgstr "Restoring - %1"
 
+msgid "stuck_no_free_spot"
+msgstr ""
+"No free spot was found nearby, so you were not moved. Move a little and try "
+"again, or ask a GM for help."
+
 msgid "subscription_status_expires"
 msgstr "Subscription expires: %1"
 
@@ -31927,7 +33985,7 @@ msgid "tithe_not_enough_gold"
 msgstr "Your wallet does not hold that much gold."
 
 msgid "tithe_rate"
-msgstr "%1 gold per %2 at your rank (%3)"
+msgstr "%1 gold per %2 at your rank, %3"
 
 msgid "tithe_title"
 msgstr "Tithe to %1"
@@ -32386,6 +34444,14 @@ msgstr "Unlock %1 for %2 skill points?"
 #. As unlock_confirm_text, when the price is 1 skill point.
 msgid "unlock_confirm_text_one"
 msgstr "Unlock %1 for 1 skill point?"
+
+msgid "unstuck_confirm_body"
+msgstr ""
+"Your character will be moved to the nearest free spot. Stand still for 30 "
+"seconds with your weapon put away and off your mount; moving cancels it."
+
+msgid "unstuck_confirm_title"
+msgstr "Unstuck"
 
 msgid "vendor_can_afford"
 msgstr "You can afford this."
@@ -34059,6 +36125,13 @@ msgstr "Voted for {offices}"
 msgid "war_council_you"
 msgstr "{name} (you)"
 
+msgid "wayside_window_body"
+msgstr ""
+"Kneel here on foot for %1 seconds: +%2 devotion. The shrine fades in %3."
+
+msgid "wayside_window_heading"
+msgstr "%1's wayside shrine"
+
 msgid "weapon_bar_auto_equip_config_add_filter_button"
 msgstr "Add filter"
 
@@ -34228,15 +36301,21 @@ msgstr "Stand right in front of a forge line station to work it."
 
 msgid "ymir_bar_full"
 msgstr ""
-"The Forge is lit! Ymir's devotees have stoked it full: in about %1 minutes "
-"Ymir's Forge musters at %2. Until it begins, Ymir shelters all who gather "
-"there: no one can be harmed in his sanctuary."
+"Ymir's Divine Essence is full: in about %1 minutes Ymir's Forge musters at "
+"%2. While the muster is open, no one can be harmed there until the race "
+"begins."
+
+msgid "ymir_bar_kindling"
+msgstr "%1: %2 / 100 kindling"
+
+msgid "ymir_bar_points"
+msgstr "%1: %2 / 300 points, kindling %3"
 
 msgid "ymir_bar_warning"
 msgstr ""
 "The Forge burns hotter. Ymir's Forge musters at %2 in about %1 minutes. "
-"Until it begins, Ymir shelters all who gather there: no one can be harmed in "
-"his sanctuary."
+"Travel there before the race begins: while the muster is open, no one can be "
+"harmed there."
 
 msgid "ymir_bench_charge"
 msgstr "Charge %1/%2"
@@ -34299,6 +36378,45 @@ msgstr "Forge points (event)"
 
 msgid "ymir_board_hammers_offered"
 msgstr "Hammers offered"
+
+msgid "ymir_centre_contested"
+msgstr "The centre is contested: nobody scores"
+
+msgid "ymir_centre_earning"
+msgstr "Earning %1 points a second"
+
+msgid "ymir_centre_empty"
+msgstr "Nobody holds the centre"
+
+msgid "ymir_centre_held"
+msgstr "%1 holds the centre"
+
+msgid "ymir_centre_next_strike"
+msgstr "Next Hammer strike in %1"
+
+msgid "ymir_centre_no_fire"
+msgstr "Its fire is out: no points until it is fed"
+
+msgid "ymir_centre_ring"
+msgstr "In the centre: Raudstaal %1, Ymirsmerke %2, Mithril %3"
+
+msgid "ymir_centre_rule"
+msgstr "More kindling in your fire, more points a second"
+
+msgid "ymir_centre_strike_now"
+msgstr "Ymir's Hammer falls on %1 in %2!"
+
+msgid "ymir_centre_taking"
+msgstr "Taking %1 points a second from %2"
+
+msgid "ymir_compact_carrying"
+msgstr "Carrying %1/%2 kindling"
+
+msgid "ymir_compact_kindling"
+msgstr "Kindling %1/100"
+
+msgid "ymir_compact_points"
+msgstr "%1 / 300 pts   +%2 pts/s"
 
 msgid "ymir_count_fighters"
 msgstr "%1 Fighters"
@@ -34531,10 +36649,10 @@ msgid "ymir_forge_bar_hold_inside"
 msgstr "%1: hammer held %2 percent - IN THEIR TOWER"
 
 msgid "ymir_forge_bar_label"
-msgstr "%1: %2 percent forged"
+msgstr "%1: %2 / 100 kindling"
 
 msgid "ymir_forge_bar_line"
-msgstr "%1: %2 percent forged - Kindling %3"
+msgstr "%1: %2 / 100 kindling"
 
 msgid "ymir_forge_busy"
 msgstr "Ymir's Forge cannot begin while another god's event is running."
@@ -34570,7 +36688,8 @@ msgstr ""
 msgid "ymir_forge_gift_given"
 msgstr ""
 "Ymir's Gift is upon you: your gear takes no wear and cannot break in his "
-"Forge."
+"Forge. If you fall, you leave no corpse and lose nothing, and you rise again "
+"at your team's tower."
 
 msgid "ymir_forge_interrupted_paid"
 msgstr ""
@@ -34581,6 +36700,9 @@ msgid "ymir_forge_join_muster"
 msgstr ""
 "You stand in Ymir's muster. Choose your team and your job. Those who fight "
 "in his Forge carry Ymir's Gift: your gear takes no wear and is never lost."
+
+msgid "ymir_forge_join_refused_pilgrim"
+msgstr "You cannot join Ymir's Forge while on a pilgrimage."
 
 msgid "ymir_forge_kindling_carried"
 msgstr "Kindling carried: %1"
@@ -34698,7 +36820,7 @@ msgid "ymir_forge_window_title"
 msgstr "Ymir's Forge"
 
 msgid "ymir_forge_won"
-msgstr "%1 have held their Skaparhammer and win Ymir's Forge!"
+msgstr "Ymir chooses %1: his Hammer is forged from it!"
 
 msgid "ymir_gatherer_cannot_fight"
 msgstr "Runners can't attack - switch jobs at your tower's Runner Post."
@@ -34712,7 +36834,7 @@ msgstr "You dropped %1 kindling!"
 msgid "ymir_gatherer_hint"
 msgstr ""
 "You are a Runner: you can't attack, but double tap forward to leap ahead. "
-"Bring kindling to the stockpile outside your tower's door."
+"Pick up kindling and walk it into your tower to score it."
 
 msgid "ymir_gatherer_now"
 msgstr "You are a Runner: fast, can leap, can't attack"
@@ -34955,20 +37077,18 @@ msgstr "A rune adds about +%1% to the hammer; about %2 runes fill it."
 
 msgid "ymir_intro_1"
 msgstr ""
-"Everyone is a Fighter: fight, forge runes on your tower's top floor, raid "
-"enemy forges."
+"King of the hill for three teams: the most players inside the ring of flames "
+"scores."
 
 msgid "ymir_intro_2"
-msgstr "Runners fetch kindling instead: faster, can leap, can't fight."
+msgstr ""
+"Fighters hold the centre. Runners fetch kindling to fill your team's bar: "
+"faster, can leap, can't fight."
 
 msgid "ymir_intro_3"
 msgstr ""
 "Become a Runner at the Runner Post on your tower's ground floor - use it and "
 "choose."
-
-msgid "ymir_intro_4"
-msgstr ""
-"Each rune adds about +%1% to your team's Skaparhammer. At 100% it wakes."
 
 msgid "ymir_intro_dismiss"
 msgstr "Move to close"
@@ -34980,10 +37100,10 @@ msgid "ymir_job_card_label"
 msgstr "Your job"
 
 msgid "ymir_job_fighter_1"
-msgstr "Fight, forge runes on your tower's top floor, raid enemy forges."
+msgstr "Take the centre: the most players there score."
 
 msgid "ymir_job_fighter_2"
-msgstr "Enemies show on your compass inside their tower."
+msgstr "Guard your Runners: more kindling, more points."
 
 msgid "ymir_job_fighter_live_heat"
 msgstr "Your rune: heat %1/%2"
@@ -35007,7 +37127,7 @@ msgid "ymir_job_role_runner"
 msgstr "RUNNER"
 
 msgid "ymir_job_runner_1"
-msgstr "Grab kindling, bring it to your tower's stockpile."
+msgstr "Pick up kindling and walk it into your tower."
 
 msgid "ymir_job_runner_2"
 msgstr "You can't attack. Double-tap forward to leap."
@@ -35019,8 +37139,7 @@ msgid "ymir_job_runner_live_none"
 msgstr "You carry no kindling."
 
 msgid "ymir_kindling_claimed"
-msgstr ""
-"You gather %1 kindling. Carry it to your tower's stockpile, outside its door."
+msgstr "You gather %1 kindling. Walk it into your tower to score it."
 
 msgid "ymir_kindling_delivered"
 msgstr "You add %1 kindling to your tower's stockpile (%2 now)."
@@ -35062,9 +37181,7 @@ msgstr ""
 "forge race."
 
 msgid "ymir_kindling_recovered"
-msgstr ""
-"You recover %1 kindling. Whatever your job, carry it to your tower's "
-"stockpile."
+msgstr "You recover %1 kindling. Walk it into your tower to score it."
 
 msgid "ymir_kindling_spot_cooldown"
 msgstr "This pile has been stripped bare. It is ready again in %1 seconds."
@@ -35287,8 +37404,123 @@ msgstr "Ymir's Tower"
 msgid "ymir_no_weapon"
 msgstr "Draw a weapon - every step is a swing"
 
+msgid "ymir_obj_gather_1"
+msgstr "Bring kindling home: walk it into your tower."
+
+msgid "ymir_obj_gather_2"
+msgstr "The first fire to 100 kindling lights the centre's flames."
+
 msgid "ymir_offer_hammer"
 msgstr "Offer the Skaparhammer"
+
+msgid "ymir_panel_alive"
+msgstr "Alive"
+
+msgid "ymir_panel_carried"
+msgstr "%1/%2"
+
+msgid "ymir_panel_carrying"
+msgstr "Carrying %1/%2 kindling"
+
+msgid "ymir_panel_carrying_sub"
+msgstr "Return to your tower."
+
+msgid "ymir_panel_change_job"
+msgstr "Change your job at the post in your tower."
+
+msgid "ymir_panel_check"
+msgstr ""
+
+msgid "ymir_panel_chip"
+msgstr "%1 · %2 players"
+
+msgid "ymir_panel_chip_points"
+msgstr "%1 · %2 pts · %3 players"
+
+msgid "ymir_panel_click_join"
+msgstr "Click to join"
+
+msgid "ymir_panel_col_player"
+msgstr "Player"
+
+msgid "ymir_panel_col_role"
+msgstr "Role"
+
+msgid "ymir_panel_col_status"
+msgstr "Status"
+
+msgid "ymir_panel_controls"
+msgstr "%1 controls the center   +%2 pts/s"
+
+msgid "ymir_panel_count"
+msgstr "%1"
+
+msgid "ymir_panel_desc_1"
+msgstr ""
+"King of the hill for three teams: the first to 100 kindling lights the "
+"centre."
+
+msgid "ymir_panel_desc_2"
+msgstr ""
+"Then hold it: the team with the most players inside the ring of flames "
+"steals points, then scores. More fuel means faster scoring."
+
+msgid "ymir_panel_desc_3"
+msgstr "The first team to 300 points wins, or the leader when time runs out."
+
+msgid "ymir_panel_down"
+msgstr "Down %1s"
+
+msgid "ymir_panel_fighter"
+msgstr "Fighter"
+
+msgid "ymir_panel_fighter_desc"
+msgstr "Hold the center. Hunt enemy Runners."
+
+msgid "ymir_panel_full"
+msgstr "Full"
+
+msgid "ymir_panel_gather_line"
+msgstr "First fire to 100 kindling ignites the center"
+
+msgid "ymir_panel_kindling"
+msgstr "Kindling %1/100"
+
+msgid "ymir_panel_left"
+msgstr "%1 left"
+
+msgid "ymir_panel_more"
+msgstr "+%1 more"
+
+msgid "ymir_panel_name"
+msgstr "%1"
+
+msgid "ymir_panel_points"
+msgstr "%1 / 300 pts"
+
+msgid "ymir_panel_role_fighter"
+msgstr "Fighter"
+
+msgid "ymir_panel_role_runner"
+msgstr "Runner"
+
+msgid "ymir_panel_runner"
+msgstr "Runner"
+
+msgid "ymir_panel_runner_desc"
+msgstr "Bring kindling to your tower."
+
+msgid "ymir_panel_stage_gather"
+msgstr "Feed the Forge"
+
+msgid "ymir_panel_stage_hold"
+msgstr "Hold the Forge"
+
+msgid "ymir_panel_starts"
+msgstr "Starts in %1"
+
+msgid "ymir_panel_your_team"
+msgstr "Your team"
 
 msgid "ymir_pick_blood"
 msgstr "Blood"
@@ -35372,6 +37604,9 @@ msgstr "Stop running"
 
 msgid "ymir_role_toggle_on"
 msgstr "Be a Runner?"
+
+msgid "ymir_row_kindling"
+msgstr "Kindling %1 / 100"
 
 msgid "ymir_rune_already"
 msgstr "A rune is already on the line - work it to the recipe"
@@ -35493,14 +37728,20 @@ msgstr ""
 
 msgid "ymir_sanctuary_lifted"
 msgstr ""
-"Ymir's sanctuary is lifted: the race has begun. \"Now prove your worth at "
-"the anvil.\""
+"Ymir stokes his Forge: three metals, one Hammer. Bring kindling home to feed "
+"your metal's fire!"
 
 msgid "ymir_spawn_your_tower"
 msgstr "Your tower"
 
+msgid "ymir_stage_gather"
+msgstr "Stage 1 of 2: feed your metal's fire"
+
 msgid "ymir_stage_heat"
 msgstr "HEAT"
+
+msgid "ymir_stage_hold"
+msgstr "Stage 2 of 2: hold the flames at the centre"
 
 msgid "ymir_stage_quench"
 msgstr "QUENCH"
@@ -35615,7 +37856,7 @@ msgid "ymir_window_muster_time"
 msgstr "The muster - time left: %1"
 
 msgid "ymir_window_no_runners"
-msgstr "No Runners - your forge will run dry!"
+msgstr "No Runners - your kindling will burn out!"
 
 msgid "ymir_window_objective_title"
 msgstr "Your job now"
@@ -35624,7 +37865,7 @@ msgid "ymir_window_race_time"
 msgstr "The forge race - time left: %1"
 
 msgid "ymir_window_runner_goto"
-msgstr "Bring kindling to your stockpile - it has %1"
+msgstr "Walk kindling into your tower"
 
 msgid "ymir_window_team_roles"
 msgstr "%1 - %2 - %3"
@@ -35659,3 +37900,626 @@ msgstr "You: quenched the rune"
 
 msgid "ymir_you_start"
 msgstr "You: started the rune"
+
+#. Zealot standings: the bounty gold claimed board's title.
+msgid "zealot_board_bounty_gold"
+msgstr "Zealot bounty gold"
+
+#. Zealot standings: the deaths board's title.
+msgid "zealot_board_deaths"
+msgstr "Zealot deaths"
+
+#. Zealot standings: the kills board's title.
+msgid "zealot_board_kills"
+msgstr "Zealot kills"
+
+#. Zealot standings: the score board's title.
+msgid "zealot_board_score"
+msgstr "Zealot score"
+
+msgid "zealot_god_board_score"
+msgstr "Zealot score"
+
+#. Zealotry: the map label of a sighted zealot. Runtime parameters: %1 the zealot's name, %2 their god.
+msgid "zealot_marker"
+msgstr "%1, zealot of %2"
+
+#. Zealotry tab (Devotion window), The Hunt: seen %1 minutes ago (short form).
+msgid "zealot_tab_ago_m"
+msgstr "%1m ago"
+
+#. Zealotry tab (Devotion window), The Hunt: seen %1 seconds ago (short form).
+msgid "zealot_tab_ago_s"
+msgstr "%1s ago"
+
+#. Zealotry tab (Devotion window), The Hunt: distance over five kilometres.
+msgid "zealot_tab_band_far"
+msgstr ">5 km"
+
+#. Zealotry tab (Devotion window), The Hunt: distance of one to five kilometres.
+msgid "zealot_tab_band_mid"
+msgstr "1-5 km"
+
+#. Zealotry tab (Devotion window), The Hunt: distance under one kilometre.
+msgid "zealot_tab_band_near"
+msgstr "<1 km"
+
+#. Zealotry tab (Devotion window), The Oath: the banner line when the player serves no god.
+msgid "zealot_tab_banner_nogod_line"
+msgstr "Only those who serve one of the gods of Agon may swear the oath."
+
+#. Zealotry tab (Devotion window), The Oath: the banner line on another god's page; %1 the page's god, %2 the god the player serves.
+msgid "zealot_tab_banner_other_line"
+msgstr "Only the servants of %1 may swear the oath to %1. You serve %2."
+
+#. Zealotry tab (Devotion window), The Oath: the banner heading when the player is not a zealot.
+msgid "zealot_tab_banner_swear"
+msgstr "Swear the Zealot's Oath"
+
+#. Zealotry tab (Devotion window), The Oath: the banner line when the player is not a zealot; %1 the god they serve.
+msgid "zealot_tab_banner_swear_line"
+msgstr ""
+"Pledge your blood and blade to %1. Hunt rival zealots, earn their bounties, "
+"and walk the roads of Agon as a marked warrior."
+
+#. Zealotry tab (Devotion window), The Oath: the banner heading of an active zealot; %1 the god.
+msgid "zealot_tab_banner_zealot"
+msgstr "Zealot of %1"
+
+#. Zealotry tab (Devotion window), The Oath: the banner line under the heading of an active zealot; %1 the god.
+msgid "zealot_tab_banner_zealot_line"
+msgstr "You have sworn your blood and blade to %1."
+
+#. Zealotry tab (Devotion window), The Oath: the banner heading of an active zealot whose god is not known.
+msgid "zealot_tab_banner_zealot_nogod"
+msgstr "Zealot"
+
+#. Zealotry tab (Devotion window), The Hunt: label of the bar for the distance travelled towards the next sightings.
+msgid "zealot_tab_bar_distance"
+msgstr "Distance traveled"
+
+#. Zealotry tab (Devotion window), The Hunt: the distance bar's value; %1 metres done, %2 metres needed.
+msgid "zealot_tab_bar_metres"
+msgstr "%1 / %2 m"
+
+#. Zealotry tab (Devotion window), The Hunt: the time bar's value; %1 seconds passed, %2 seconds needed.
+msgid "zealot_tab_bar_seconds"
+msgstr "%1 / %2 s"
+
+#. Zealotry tab (Devotion window), The Hunt: label of the bar for the time passed towards the next sightings.
+msgid "zealot_tab_bar_time"
+msgstr "Time elapsed"
+
+#. Zealotry tab, Leaderboard: shown while a page is asked for and has not come yet.
+msgid "zealot_tab_board_asking"
+msgstr "Asking for the standings..."
+
+#. Zealotry tab, Leaderboard: a name search found no one.
+msgid "zealot_tab_board_empty_search"
+msgstr "No zealot by that name is on the standings."
+
+#. Zealotry tab, Leaderboard: a page past the last one (the standings shrank).
+msgid "zealot_tab_board_past_end"
+msgstr "No more zealots on the standings. Go back a page."
+
+#. Zealotry tab (Devotion window), The Oath: the manifestation bonus value, short; %1 the percentage.
+msgid "zealot_tab_bonus_short"
+msgstr "+%1%"
+
+#. Zealotry tab (Devotion window), The Oath: the manifestation bonus value; %1 the percentage.
+msgid "zealot_tab_bonus_value"
+msgstr "+%1% Favor & Devotion"
+
+#. Zealotry tab (Devotion window), Leaderboard: column head and footer label: the bounty gold a zealot has claimed.
+msgid "zealot_tab_col_claimed"
+msgstr "Gold claimed"
+
+#. Zealotry tab, Leaderboard: column head, zealot deaths.
+msgid "zealot_tab_col_deaths"
+msgstr "Deaths"
+
+#. Zealotry tab, The Hunt: column head, how far the zealot was (within 1 km, 1 to 5 km, beyond 5 km).
+msgid "zealot_tab_col_distance"
+msgstr "Distance"
+
+#. Zealotry tab: column head, the zealot's god.
+msgid "zealot_tab_col_god"
+msgstr "God"
+
+#. Zealotry tab, Leaderboard: column head, zealot kills.
+msgid "zealot_tab_col_kills"
+msgstr "Kills"
+
+#. Zealotry tab (Devotion window), The Hunt: column head: where the zealot was last seen.
+msgid "zealot_tab_col_last_known"
+msgstr "Last known location"
+
+#. Zealotry tab, Leaderboard: column head, the place on the standings.
+msgid "zealot_tab_col_rank"
+msgstr "Rank"
+
+#. Zealotry tab, Leaderboard: column head, the zealot score.
+msgid "zealot_tab_col_score"
+msgstr "Score"
+
+#. Zealotry tab (Devotion window), The Hunt: column head: how long ago the zealot was seen.
+msgid "zealot_tab_col_sighted"
+msgstr "Sighted"
+
+#. Zealotry tab: column head, the zealot's name.
+msgid "zealot_tab_col_zealot"
+msgstr "Zealot"
+
+#. Zealotry tab (Devotion window), The Oath: the confirmation's accept button.
+msgid "zealot_tab_confirm_accept"
+msgstr "Swear the Oath"
+
+#. Zealotry tab (Devotion window), The Oath: confirmation line; %1 the entry gold.
+msgid "zealot_tab_confirm_cost"
+msgstr ""
+"%1 gold is taken from your wallet. It is never refunded, even if you "
+"renounce the oath."
+
+#. Zealotry tab (Devotion window), The Oath: confirmation line; %1 the god.
+msgid "zealot_tab_confirm_god"
+msgstr "You swear your blood and blade to %1."
+
+#. Zealotry tab (Devotion window), The Oath: confirmation line about the risk.
+msgid "zealot_tab_confirm_risk"
+msgstr ""
+"Outside blue zones you are rogue, and other zealots can see roughly where "
+"you are."
+
+#. Zealotry tab (Devotion window), The Oath: title of the confirmation before swearing.
+msgid "zealot_tab_confirm_title"
+msgstr "Swear the Zealot's Oath?"
+
+#. Zealotry tab: a duration of a day or more; %1 days, %2 hours.
+msgid "zealot_tab_dur_dh"
+msgstr "%1d %2h"
+
+#. Zealotry tab: a duration under a day; %1 hours, %2 minutes.
+msgid "zealot_tab_dur_hm"
+msgstr "%1h %2m"
+
+#. Zealotry tab: a duration under an hour; %1 minutes, %2 seconds (two digits).
+msgid "zealot_tab_dur_ms"
+msgstr "%1m %2s"
+
+#. Zealotry tab: a duration under a minute; %1 seconds.
+msgid "zealot_tab_dur_s"
+msgstr "%1s"
+
+#. Zealotry tab (Devotion window), The Oath: an amount of gold; %1 the amount with thousands separators.
+msgid "zealot_tab_gold"
+msgstr "%1 gold"
+
+#. Zealotry tab (Devotion window), The Hunt: the table's message when every sighting has grown too old.
+msgid "zealot_tab_hunt_empty_expired"
+msgstr ""
+"Your intelligence has expired. Continue traveling to gather new sightings."
+
+#. Zealotry tab (Devotion window), The Hunt: the table's message before the first sightings came.
+msgid "zealot_tab_hunt_empty_first"
+msgstr ""
+"Travel beyond the protection of blue zones to gather your first sightings."
+
+#. Zealotry tab (Devotion window), The Hunt: the table's message when the last sightings held nobody.
+msgid "zealot_tab_hunt_empty_nobody"
+msgstr "No other zealots have been sighted."
+
+#. Zealotry tab (Devotion window), The Hunt: the table's message for a player who is not a zealot.
+msgid "zealot_tab_hunt_empty_none"
+msgstr "You must swear the Zealot's Oath to hunt other zealots."
+
+#. Zealotry tab (Devotion window), The Hunt: line under the bars when the player's travel does not count right now (a blue zone, a boat, swimming).
+msgid "zealot_tab_hunt_line_blue"
+msgstr "Travel outside blue zones to gather intelligence."
+
+#. Zealotry tab (Devotion window), The Hunt: line under the bars when both are short; %1 metres left, %2 seconds left.
+msgid "zealot_tab_hunt_line_both"
+msgstr "Travel another %1 m and wait %2 seconds."
+
+#. Zealotry tab (Devotion window), The Hunt: line under the bars when both are complete and the sightings are about to arrive.
+msgid "zealot_tab_hunt_line_due"
+msgstr "Both done: new sightings are on their way."
+
+#. Zealotry tab (Devotion window), The Hunt: line under the bars when only distance is short; %1 metres left.
+msgid "zealot_tab_hunt_line_metres"
+msgstr "Travel another %1 m on land outside blue zones."
+
+#. Zealotry tab (Devotion window), The Hunt: line under the bars when one second is left.
+msgid "zealot_tab_hunt_line_second"
+msgstr "Next sightings available in 1 second."
+
+#. Zealotry tab (Devotion window), The Hunt: line under the bars when only time is short; %1 seconds left (more than one).
+msgid "zealot_tab_hunt_line_seconds"
+msgstr "Next sightings available in %1 seconds."
+
+#. Zealotry tab (Devotion window), The Hunt: legend under the table: the hollow skull marks a zealot of your own god, who carries no bounty for you.
+msgid "zealot_tab_legend_own"
+msgstr "No bounty awarded for zealots of your own god"
+
+#. Zealotry tab (Devotion window), The Hunt: legend under the table: the solid skull marks a zealot of a rival god.
+msgid "zealot_tab_legend_rival"
+msgstr "Rival god"
+
+#. Zealotry tab (Devotion window), The Hunt: the heading of the box that shows progress towards the next sightings of rival zealots.
+msgid "zealot_tab_next_sighting"
+msgstr "Next sighting"
+
+#. Zealotry tab (Devotion window), The Oath: The Zealot's Oath section line.
+msgid "zealot_tab_oath_again"
+msgstr ""
+"There is no waiting time. When an oath ends you may swear a new one by "
+"paying again."
+
+#. Zealotry tab (Devotion window), The Oath: The Zealot's Oath section line; %1 the entry gold.
+msgid "zealot_tab_oath_cost"
+msgstr "The oath costs %1 gold from your wallet. It is never refunded."
+
+#. Zealotry tab (Devotion window), The Oath: The Zealot's Oath section line.
+msgid "zealot_tab_oath_god"
+msgstr ""
+"You swear to the god you serve. The oath is open to premium accounts only."
+
+#. Zealotry tab (Devotion window), The Oath: The Zealot's Oath section line.
+msgid "zealot_tab_oath_logout"
+msgstr ""
+"Your oath holds when you log out, and lasts until you die or renounce it."
+
+#. Zealotry tab (Devotion window), The Oath: The Zealot's Oath section line; %1 seconds the rogue mark lasts in a blue zone.
+msgid "zealot_tab_oath_rogue"
+msgstr ""
+"Outside blue zones you are rogue, yellow zones included. On entering a blue "
+"zone the mark lasts %1 seconds more."
+
+#. Zealotry tab (Devotion window), The Oath: The Zealot's Oath section line.
+msgid "zealot_tab_oath_seen"
+msgstr ""
+"Other zealots can see roughly where you are, and you see them in The Hunt."
+
+#. Zealotry tab (Devotion window), The Oath: The Zealot's Oath section line.
+msgid "zealot_tab_oath_what"
+msgstr ""
+"A zealot has sworn to hunt the zealots of the other gods of Agon for the "
+"bounties on their heads."
+
+#. Zealotry tab, Leaderboard: the next page button.
+msgid "zealot_tab_page_next"
+msgstr "Next"
+
+#. Zealotry tab, Leaderboard: the previous page button.
+msgid "zealot_tab_page_prev"
+msgstr "Previous"
+
+#. Zealotry tab (Devotion window), Leaderboard: button: the standings of all time.
+msgid "zealot_tab_period_all"
+msgstr "All Time"
+
+#. Zealotry tab (Devotion window), Leaderboard: button: the standings of the current week.
+msgid "zealot_tab_period_week"
+msgstr "This Week"
+
+#. Zealotry tab, The Hunt: a sighting where the map has no tile name.
+msgid "zealot_tab_place_unknown"
+msgstr "Unknown place"
+
+#. Zealotry tab (Devotion window), Leaderboard: footer value: the player's place; %1 the place number.
+msgid "zealot_tab_rank_value"
+msgstr "#%1"
+
+#. Zealotry tab (Devotion window), The Oath: Renouncing section line.
+msgid "zealot_tab_ren_break"
+msgstr ""
+"The prayer breaks if you die, mount, take damage from a player, move out of "
+"reach or log out."
+
+#. Zealotry tab (Devotion window), The Oath: Renouncing section line.
+msgid "zealot_tab_ren_death"
+msgstr ""
+"Death ends your oath, unless you fall in a god event or a practice match."
+
+#. Zealotry tab (Devotion window), The Oath: Renouncing section line.
+msgid "zealot_tab_ren_place"
+msgstr ""
+"To renounce it, go to a chaos-city temple or the altar of your own god."
+
+#. Zealotry tab (Devotion window), The Oath: Renouncing section line; %1 metres of reach, %2 seconds of prayer.
+msgid "zealot_tab_ren_pray"
+msgstr ""
+"Use its prayer altar, or your god's altar, within %1 m: choose Renounce, "
+"then pray on foot for %2 seconds."
+
+#. Zealotry tab (Devotion window), The Oath: Renouncing section line.
+msgid "zealot_tab_ren_refund"
+msgstr ""
+"Renouncing refunds nothing: your pledge is lost and your bounty is destroyed."
+
+#. Zealotry tab (Devotion window), The Oath: Renouncing section line.
+msgid "zealot_tab_ren_refused"
+msgstr "You cannot begin while in combat, downed or mounted."
+
+#. Zealotry tab (Devotion window), Leaderboard: time left until the weekly standings begin again; %1 a duration such as 2d 14h.
+msgid "zealot_tab_resets_in"
+msgstr "Resets in %1"
+
+#. Zealotry tab (Devotion window), The Oath: Rewards section line; %1 the percentage.
+msgid "zealot_tab_rew_bonus"
+msgstr ""
+"Monster kills in a manifestation earn %1% more Favor and Devotion while you "
+"stand on lawless (red) ground."
+
+#. Zealotry tab (Devotion window), The Oath: Rewards section line; %1 the bounty.
+msgid "zealot_tab_rew_bounty"
+msgstr "Every zealot carries a bounty of %1 gold."
+
+#. Zealotry tab (Devotion window), The Oath: Rewards section line.
+msgid "zealot_tab_rew_death"
+msgstr ""
+"Any other death ends your oath: your bounty goes to the one who takes your "
+"head, or is destroyed."
+
+#. Zealotry tab (Devotion window), The Oath: Rewards section line.
+msgid "zealot_tab_rew_none"
+msgstr "Zealots of your own god, party members and clanmates pay no bounty."
+
+#. Zealotry tab (Devotion window), The Oath: Rewards section line; %1 the gold paid.
+msgid "zealot_tab_rew_payout"
+msgstr ""
+"Take the head of a zealot of another god and %1 gold of their bounty is paid "
+"to you. The rest is destroyed."
+
+#. Zealotry tab (Devotion window), The Oath: Rewards section line.
+msgid "zealot_tab_rew_protected"
+msgstr ""
+"Dying in a god event or a practice match leaves your oath and your bounty "
+"untouched."
+
+#. Zealotry tab (Devotion window), The Oath: Rewards section line; %1 minutes of exposure.
+msgid "zealot_tab_rew_score"
+msgstr ""
+"A bounty is paid for every head that qualifies, but the standings score a "
+"kill only when the victim has %1 minutes of exposure, and the same victim "
+"only once a day."
+
+#. Zealotry tab (Devotion window), The Oath: expandable section title.
+msgid "zealot_tab_sec_oath"
+msgstr "The Zealot's Oath"
+
+#. Zealotry tab (Devotion window), The Oath: expandable section title.
+msgid "zealot_tab_sec_renounce"
+msgstr "Renouncing Zealotry"
+
+#. Zealotry tab (Devotion window), The Oath: expandable section title.
+msgid "zealot_tab_sec_rewards"
+msgstr "Rewards & Bounties"
+
+#. Zealotry tab (Devotion window), The Oath: expandable section title.
+msgid "zealot_tab_sec_travel"
+msgstr "Travel & Restrictions"
+
+#. Zealotry tab (Devotion window), The Oath: label over the manifestation bonus.
+msgid "zealot_tab_stat_bonus"
+msgstr "Manifestation bonus"
+
+#. Zealotry tab (Devotion window), The Oath: label over the bounty value.
+msgid "zealot_tab_stat_bounty"
+msgstr "Bounty on your head"
+
+#. Zealotry tab (Devotion window), The Oath: label over the bounty gold claimed during this oath.
+msgid "zealot_tab_stat_claimed"
+msgstr "Gold claimed"
+
+#. Zealotry tab (Devotion window), The Oath: label over how long ago the oath was sworn.
+msgid "zealot_tab_stat_duration"
+msgstr "Oath duration"
+
+#. Zealotry tab (Devotion window), The Oath: label over the bounty paid for a rival zealot's head (not a zealot).
+msgid "zealot_tab_stat_enemy_bounty"
+msgstr "Enemy bounty"
+
+#. Zealotry tab (Devotion window), The Oath: label over the exposure time.
+msgid "zealot_tab_stat_exposure"
+msgstr "Exposure time"
+
+#. Zealotry tab (Devotion window), The Oath: label over the entry cost of the oath (not a zealot).
+msgid "zealot_tab_stat_pledge"
+msgstr "Blood pledge"
+
+#. Zealotry tab (Devotion window), The Oath: label over the zealots slain during this oath.
+msgid "zealot_tab_stat_slain"
+msgstr "Zealots slain"
+
+#. Zealotry tab (Devotion window), The Oath: the Swear button; %1 the entry gold.
+msgid "zealot_tab_swear_button"
+msgstr "Swear the Oath - %1 gold"
+
+#. Zealotry tab (Devotion window), The Oath: why the Swear button is off: not enough gold; %1 the entry gold.
+msgid "zealot_tab_swear_gold"
+msgstr "You need %1 gold in your wallet to swear the oath."
+
+#. Zealotry tab (Devotion window), The Oath: why the Swear button is off: no god served.
+msgid "zealot_tab_swear_nogod"
+msgstr "Serve a god before you swear the oath."
+
+#. Zealotry tab (Devotion window), The Oath: why the Swear button is off on another god's page; %1 the god served.
+msgid "zealot_tab_swear_other"
+msgstr "Open the page of %1, the god you serve, to swear the oath."
+
+#. Zealotry tab (Devotion window), The Oath: tooltip of the Swear button when it is on.
+msgid "zealot_tab_swear_tip"
+msgstr ""
+"Your god, your wallet and your state are checked again when you swear: in "
+"combat, downed, in a god event or in an instance the oath is refused."
+
+#. Zealotry tab (Devotion window), The Oath: why the Swear button is off: not a premium account.
+msgid "zealot_tab_swear_trial"
+msgstr "The zealot's oath is open to premium accounts only."
+
+#. Zealotry tab (Devotion window), The Oath: heading over the current oath's figures.
+msgid "zealot_tab_this_oath"
+msgstr "This oath"
+
+#. Zealotry tab (Devotion window), The Oath: tooltip of the manifestation bonus; %1 the percentage.
+msgid "zealot_tab_tip_bonus"
+msgstr ""
+"Monster kills in a manifestation earn %1% more Favor and Devotion while you "
+"stand on lawless (red) ground. Neutral, lawful and blue ground give the "
+"normal amount."
+
+#. Zealotry tab (Devotion window), The Oath: tooltip of the bounty; %1 the bounty, %2 the share paid to the head-taker.
+msgid "zealot_tab_tip_bounty"
+msgstr ""
+"Every zealot carries a bounty of %1 gold. If a zealot of another god takes "
+"your head, %2 gold of it is paid to them and the rest is destroyed."
+
+#. Zealotry tab (Devotion window), The Oath: tooltip of the gold claimed during this oath.
+msgid "zealot_tab_tip_claimed"
+msgstr "Bounty gold paid to you during this oath."
+
+#. Zealotry tab (Devotion window), The Oath: tooltip of the oath duration.
+msgid "zealot_tab_tip_duration"
+msgstr "Time since you swore this oath, time logged out included."
+
+#. Zealotry tab (Devotion window), The Oath: tooltip of the enemy bounty; %1 the gold paid.
+msgid "zealot_tab_tip_enemy_bounty"
+msgstr ""
+"Take the head of a zealot of another god and %1 gold of their bounty is paid "
+"to you. Zealots of your own god, party members and clanmates pay nothing."
+
+#. Zealotry tab (Devotion window), The Oath: tooltip of the exposure time; %1 minutes needed before a kill of this zealot scores.
+msgid "zealot_tab_tip_exposure"
+msgstr ""
+"Time spent alive in the world outside blue zones since you swore this oath. "
+"Time logged out, dead or downed does not count. Another zealot scores on the "
+"standings for slaying you only once you have %1 minutes of exposure."
+
+#. Zealotry tab (Devotion window), The Hunt: tooltip line; %1 minutes.
+msgid "zealot_tab_tip_hunt_last"
+msgstr ""
+"Zealots are displayed at their last known locations. Sightings expire after "
+"%1 minutes."
+
+#. Zealotry tab (Devotion window), The Hunt: tooltip line: what travel counts.
+msgid "zealot_tab_tip_hunt_moves"
+msgstr ""
+"Travel on foot or horseback outside blue zones. Swimming, sailing, riding as "
+"a passenger, teleporting, and traveling in circles do not count."
+
+#. Zealotry tab (Devotion window), The Hunt: tooltip line; %1 metres, %2 seconds.
+msgid "zealot_tab_tip_hunt_need"
+msgstr ""
+"New sightings become available every %2 seconds, provided you have traveled "
+"at least %1 meters from your last sighting location."
+
+#. Zealotry tab (Devotion window), The Hunt: tooltip over the legend.
+msgid "zealot_tab_tip_legend"
+msgstr ""
+"Zealots of rival gods carry a bounty you can claim. Zealots of your own god "
+"are shown but carry none for you. Party members and clanmates are never "
+"listed."
+
+#. Zealotry tab (Devotion window), The Oath: tooltip of the blood pledge; %1 the entry gold.
+msgid "zealot_tab_tip_pledge"
+msgstr ""
+"Swearing the oath takes %1 gold from your wallet. It is never refunded."
+
+#. Zealotry tab (Devotion window), Leaderboard: Score tooltip line.
+msgid "zealot_tab_tip_score_pair"
+msgstr ""
+"The same rival scores for you once a day. Kills and gold claimed count every "
+"zealot head you take."
+
+#. Zealotry tab (Devotion window), Leaderboard: Score tooltip line; %1 the points.
+msgid "zealot_tab_tip_score_points"
+msgstr "Each kill that scores is worth %1 points."
+
+#. Zealotry tab (Devotion window), Leaderboard: Score tooltip line; %1 minutes.
+msgid "zealot_tab_tip_score_rule"
+msgstr ""
+"A kill scores when you take the head of a zealot of another god who has been "
+"exposed for %1 minutes, outside your party and clan."
+
+#. Zealotry tab (Devotion window), Leaderboard: Score tooltip line.
+msgid "zealot_tab_tip_score_week"
+msgstr "The weekly standings begin again each Monday at 00:00 UTC."
+
+#. Zealotry tab (Devotion window), The Oath: tooltip of the zealots slain during this oath.
+msgid "zealot_tab_tip_slain"
+msgstr ""
+"Zealots whose heads you took during this oath, whether or not their bounty "
+"was paid to you."
+
+#. Zealotry tab (Devotion window), The Oath: Travel section line.
+msgid "zealot_tab_trv_devotion"
+msgstr ""
+"All devotion travel still carries you: the Pilgrim's Token, the Divine "
+"Passage, altar and shrine travel, god event portals and omen portals."
+
+#. Zealotry tab (Devotion window), The Oath: Travel section line.
+msgid "zealot_tab_trv_mounts"
+msgstr ""
+"Mounts, ships and rafts still carry you, and you may cross Agon on foot."
+
+#. Zealotry tab (Devotion window), The Oath: Travel section line.
+msgid "zealot_tab_trv_refused"
+msgstr ""
+"You cannot recall, teleport by spell or rune, or be summoned, and ordinary "
+"portals, portal chambers and the village teleporter refuse you."
+
+#. Zealotry tab (Devotion window), Leaderboard: footer value when the player has no place on the standings shown.
+msgid "zealot_tab_unranked"
+msgstr "Unranked"
+
+#. Zealotry tab (Devotion window), The Oath: a figure not known yet.
+msgid "zealot_tab_value_none"
+msgstr "-"
+
+#. Zealotry tab of the Devotion window: the view button for the zealot standings.
+msgid "zealot_tab_view_board"
+msgstr "Leaderboard"
+
+#. Zealotry tab of the Devotion window: the view button for the zealots sighted.
+msgid "zealot_tab_view_hunt"
+msgstr "The Hunt"
+
+#. Zealotry tab of the Devotion window: the view button for the player's own oath.
+msgid "zealot_tab_view_oath"
+msgstr "The Oath"
+
+#. Zealotry tab (Devotion window), The Oath: the warning over the Swear button.
+msgid "zealot_tab_warning"
+msgstr ""
+"Your pledge is non-refundable, even if you voluntarily renounce your oath."
+
+#. Zealotry tab (Devotion window), Leaderboard: footer label: the player's own place on the standings shown.
+msgid "zealot_tab_your_rank"
+msgstr "Your rank"
+
+#. Zealotry, temple prayer altar: the question's text when the prayer for alignment cannot help.
+msgid "zealot_temple_body"
+msgstr ""
+"Your sworn bounty is lost. Renouncing is a 25 second prayer here, on foot."
+
+#. Zealotry, temple prayer altar: the question's text when the zealot may also pray for alignment.
+msgid "zealot_temple_body_pray"
+msgstr ""
+"Your sworn bounty is lost. Renouncing is a 25 second prayer here, on foot. "
+"Or pray for your alignment as usual."
+
+#. Zealotry, temple prayer altar: button: do nothing.
+msgid "zealot_temple_cancel"
+msgstr "Not Now"
+
+#. Zealotry, temple prayer altar: button: the temple's usual prayer for alignment instead.
+msgid "zealot_temple_pray"
+msgstr "Pray for Alignment"
+
+#. Zealotry, temple prayer altar: button: begin the renunciation prayer.
+msgid "zealot_temple_renounce"
+msgstr "Renounce"
+
+#. Zealotry, temple prayer altar: the title of the question a zealot gets on using a temple prayer altar.
+msgid "zealot_temple_title"
+msgstr "Renounce Zealotry?"
