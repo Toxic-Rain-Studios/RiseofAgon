@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-25 20:41+0000\n"
+"PO-Revision-Date: 2026-12-29 08:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Spanish <https://weblate.riseofagon.com/projects/darkfall/"
 "chat/es/>\n"
@@ -7403,10 +7403,11 @@ msgstr "No se puede realizar esta acción con un escudo equipado."
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_ATTACHED"
 msgstr "El artículo %1 no se puede adjuntar mientras realiza esta operación."
 
+#, fuzzy
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_MOUNTED"
 msgstr ""
-"Sólo las armas entregadas individuales pueden ser desheath mientras están en"
-" un montura."
+"Sólo las armas entregadas individuales pueden ser desheath mientras están en "
+"un montura."
 
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_SESSION_STARTED"
 msgstr ""
