@@ -21675,11 +21675,10 @@ msgid "map_tt_territory_bonus_durability_here"
 msgstr "Here: gear durability %1% less wear"
 
 msgid "map_tt_territory_bonus_here"
-msgstr ""
-"Here: Slayer & Mastery XP +%1%, harvest yield +%2% (%3: %4% of the bonus)"
+msgstr "Here: Slayer & Mastery XP +%1%, rare finds +%2% (%3: %4% of the bonus)"
 
 msgid "map_tt_territory_bonus_split"
-msgstr "Bonus: Slayer & Mastery XP +%1%, harvest yield +%2%"
+msgstr "Bonus: Slayer & Mastery XP +%1%, rare finds +%2%"
 
 msgid "map_tt_territory_pulse"
 msgstr "A pulsing territory has a glyph under challenge."
@@ -24862,6 +24861,12 @@ msgstr ""
 "Raises the Slayer experience and PvE Mastery points you earn from monster "
 "kills. Skill experience is not boosted."
 
+msgid "minimap_territory_tip_rare_finds"
+msgstr ""
+"Raises your chance of a rare find when mining, logging or gathering herbs: "
+"at +100% it is doubled. It does not change how much you gather. City nodes "
+"and fishing are not affected."
+
 msgid "minimap_territory_tip_reagent_save"
 msgstr ""
 "Each spell you cast has this chance to use one fewer of one of its reagents, "
@@ -26679,6 +26684,9 @@ msgstr "PvE loot"
 
 msgid "paperdoll_territory_bonus_pve_xp"
 msgstr "Slayer & Mastery XP"
+
+msgid "paperdoll_territory_bonus_rare_finds"
+msgstr "Rare finds"
 
 msgid "paperdoll_territory_bonus_reagent_save"
 msgstr "Reagent conservation"
