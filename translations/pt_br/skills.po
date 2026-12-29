@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-12-03 09:56+0000\n"
+"PO-Revision-Date: 2026-12-29 15:27+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://weblate.riseofagon.com/projects/"
 "darkfall/skills/pt_BR/>\n"
@@ -22,12 +22,14 @@ msgstr "Descrição da habilidade"
 msgid "s_Other Skills"
 msgstr "Outras competências"
 
+#, fuzzy
 msgid "desc_s_Other Skills"
 msgstr "Descrição das outras competências"
 
 msgid "s_Basic Movement Skills"
 msgstr "Habilidades básicas de movimento"
 
+#, fuzzy
 msgid "desc_s_Basic Movement Skills"
 msgstr "Descrição das habilidades de movimento s_basic"
 
@@ -52,6 +54,7 @@ msgstr ""
 msgid "s_Jog"
 msgstr "Correr"
 
+#, fuzzy
 msgid "desc_s_Jog"
 msgstr "Descrição de s_jog"
 
@@ -100,12 +103,14 @@ msgstr "Descrição de s_walk"
 msgid "s_Strafe Left"
 msgstr "Strafe esquerda"
 
+#, fuzzy
 msgid "desc_s_Strafe Left"
 msgstr "Descrição de s_strafe esquerda"
 
 msgid "s_Strafe Right"
 msgstr "Strafe right"
 
+#, fuzzy
 msgid "desc_s_Strafe Right"
 msgstr "Descrição de s_strafe right"
 
@@ -118,6 +123,7 @@ msgstr ""
 msgid "s_Walk"
 msgstr "Andar"
 
+#, fuzzy
 msgid "desc_s_Walk"
 msgstr "Descrição de s_walk"
 
@@ -166,12 +172,14 @@ msgstr ""
 msgid "s_Manipulate Skills"
 msgstr "Manipular as competências"
 
+#, fuzzy
 msgid "desc_s_Manipulate Skills"
 msgstr "Descrição das habilidades de s_manipulate"
 
 msgid "s_Drink"
 msgstr "Bebida"
 
+#, fuzzy
 msgid "desc_s_Drink"
 msgstr "Descrição do objeto s_consume"
 
@@ -184,6 +192,7 @@ msgstr ""
 msgid "s_Examine Object"
 msgstr "Examinar objeto"
 
+#, fuzzy
 msgid "desc_s_Examine Object"
 msgstr "Descrição do objeto s_examine"
 
@@ -214,12 +223,14 @@ msgstr ""
 msgid "s_Placement Skills"
 msgstr "Competências de colocação"
 
+#, fuzzy
 msgid "desc_s_Placement Skills"
 msgstr "Descrição das competências de colocação"
 
 msgid "s_Place Object"
 msgstr "Colocar o objeto"
 
+#, fuzzy
 msgid "desc_s_Place Object"
 msgstr "Descrição do objeto s_place"
 
@@ -238,6 +249,7 @@ msgstr "Descrição do objeto s_unsheathhe"
 msgid "s_Take Object"
 msgstr "Tomar o objeto"
 
+#, fuzzy
 msgid "desc_s_Take Object"
 msgstr "Descrição do objeto_take"
 
@@ -268,24 +280,28 @@ msgstr "Descrição do objeto s_use"
 msgid "s_Positioning Skills"
 msgstr "Competências de posicionamento"
 
+#, fuzzy
 msgid "desc_s_Positioning Skills"
 msgstr "Descrição das competências de posicionamento"
 
 msgid "s_Crouch"
 msgstr "Agachar"
 
+#, fuzzy
 msgid "desc_s_Crouch"
 msgstr "Descrição de s_crouch"
 
 msgid "s_Kneel"
 msgstr "Ajoelhar"
 
+#, fuzzy
 msgid "desc_s_Kneel"
 msgstr "Descrição de s_kneel"
 
 msgid "s_Lie"
 msgstr "Mentira"
 
+#, fuzzy
 msgid "desc_s_Lie"
 msgstr "Descrição de s_lie"
 
@@ -304,18 +320,21 @@ msgstr ""
 msgid "s_Teleport"
 msgstr "Teletransporte"
 
+#, fuzzy
 msgid "desc_s_Teleport"
 msgstr "Descrição de s_teleport"
 
 msgid "s_Teleport Runebook"
 msgstr "Teletransporte Runebook"
 
+#, fuzzy
 msgid "desc_s_Teleport Runebook"
 msgstr "Descrição de s_teleport"
 
 msgid "s_Skills"
 msgstr "Habilidades"
 
+#, fuzzy
 msgid "desc_s_Skills"
 msgstr "Descrição de s_skills"
 
@@ -370,6 +389,7 @@ msgstr "Aumenta os danos causados ao manusear armas sem corte."
 msgid "s_Combat Enhancements"
 msgstr "Combater melhorias"
 
+#, fuzzy
 msgid "desc_s_Combat Enhancements"
 msgstr "Descrição das melhorias s_combat"
 
@@ -1373,6 +1393,7 @@ msgstr "Aumenta o alcance de identificação."
 msgid "s_Stamina"
 msgstr "Vigor"
 
+#, fuzzy
 msgid "desc_s_Stamina"
 msgstr "Descrição de s_stamina"
 
@@ -1891,6 +1912,7 @@ msgstr "Reduz o custo da resistência dos feitiços."
 msgid "s_Stealth Skills"
 msgstr "Competências furtivas"
 
+#, fuzzy
 msgid "desc_s_Stealth Skills"
 msgstr "Descrição das habilidades de movimento s_stealth"
 
@@ -1927,6 +1949,7 @@ msgstr "Ataques e poderes usados para equipar armas. "
 msgid "s_Axe Skills"
 msgstr "Competências em machado"
 
+#, fuzzy
 msgid "desc_s_Axe Skills"
 msgstr "Descrição das competências s_axe"
 
@@ -2047,6 +2070,7 @@ msgstr ""
 msgid "s_Club and Mace Skills"
 msgstr "Habilidades clube e maça"
 
+#, fuzzy
 msgid "desc_s_Club and Mace Skills"
 msgstr "Descrição das competências s_club e mace"
 
@@ -2155,6 +2179,7 @@ msgstr ""
 msgid "s_Greataxe Skills"
 msgstr "Habilidades de greataxe"
 
+#, fuzzy
 msgid "desc_s_Greataxe Skills"
 msgstr "Descrição das habilidades de s_grexaxe"
 
@@ -2383,6 +2408,7 @@ msgstr ""
 msgid "s_Greatsword Skills"
 msgstr "Habilidades de grande espada"
 
+#, fuzzy
 msgid "desc_s_Greatsword Skills"
 msgstr "Descrição das habilidades de s_greatsword"
 
@@ -2491,6 +2517,7 @@ msgstr ""
 msgid "s_Knife Skills"
 msgstr "Habilidades de faca"
 
+#, fuzzy
 msgid "desc_s_Knife Skills"
 msgstr "Descrição do combate s_knife"
 
@@ -2678,6 +2705,7 @@ msgstr ""
 msgid "s_Polearm Skills"
 msgstr "Polearm skills"
 
+#, fuzzy
 msgid "desc_s_Polearm Skills"
 msgstr "Descrição de s_polearms"
 
@@ -2920,6 +2948,7 @@ msgstr ""
 msgid "s_Sword Skills"
 msgstr "Habilidades de espada"
 
+#, fuzzy
 msgid "desc_s_Sword Skills"
 msgstr "Descrição das competências de s_sword"
 
@@ -3412,6 +3441,7 @@ msgstr ""
 msgid "s_Ranged Skills"
 msgstr "Competências variadas"
 
+#, fuzzy
 msgid "desc_s_Ranged Skills"
 msgstr "Descrição de competências_ranged"
 
@@ -3497,6 +3527,7 @@ msgstr "Descrição de s_precise shot"
 msgid "s_Thrown Weapons"
 msgstr "Armas lançadas"
 
+#, fuzzy
 msgid "desc_s_Thrown Weapons"
 msgstr "Descrição das armas lançadas"
 
@@ -3575,6 +3606,7 @@ msgstr ""
 msgid "s_Spells"
 msgstr "Feitiços"
 
+#, fuzzy
 msgid "desc_s_Spells"
 msgstr "Descrição de s_spells"
 

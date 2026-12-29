@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-12-29 08:26+0000\n"
+"PO-Revision-Date: 2026-12-29 15:27+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://weblate.riseofagon.com/projects/"
 "darkfall/chat/pt_BR/>\n"
@@ -8042,6 +8042,7 @@ msgstr "Item de inventário não embainhado: %1"
 msgid "NOTIFICATION_INVENTORY_MAX_DEPTH_EXCEEDED"
 msgstr "A profundidade máxima da árvore de inventário é excedida."
 
+#, fuzzy
 msgid "NOTIFICATION_INVENTORY_MAX_NUMBER_OF_EQUAL_ITEMS_EXCEEDED"
 msgstr "Excede-se o número máximo de itens com o mesmo tipo de recurso."
 
