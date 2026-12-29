@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-11-25 20:41+0000\n"
+"PO-Revision-Date: 2026-12-29 08:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://weblate.riseofagon.com/projects/"
 "darkfall/chat/pt_BR/>\n"
@@ -7392,6 +7392,7 @@ msgstr "Você não pode executar esta ação com um Escudo equipado."
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_ATTACHED"
 msgstr "O item %1 não pode ser anexado durante a execução desta operação."
 
+#, fuzzy
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_MOUNTED"
 msgstr "Só armas de mão única podem ser desembainhadas num monte."
 

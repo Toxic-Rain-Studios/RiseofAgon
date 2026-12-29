@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-12-16 12:28+0000\n"
+"PO-Revision-Date: 2026-12-29 08:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://weblate.riseofagon.com/projects/"
 "darkfall/resources/pt_BR/>\n"
@@ -8177,6 +8177,7 @@ msgstr "Uma cobertura de cabeça muito cara."
 msgid "r_Hood Simple Acolyte_robe_01"
 msgstr "Capuz simples acolyte_ robe_01"
 
+#, fuzzy
 msgid "desc_r_Hood Simple Acolyte_robe_01"
 msgstr ""
 " Devolve este capuz a um Acólito do Observador imediatamente, para que não "
@@ -8272,12 +8273,14 @@ msgstr ""
 msgid "r_Hood Acolyte"
 msgstr "Acólito de capô"
 
+#, fuzzy
 msgid "desc_r_Hood Acolyte"
 msgstr "Um capuz que é popular entre os acólitos do observador."
 
 msgid "r_Robe Acolyte"
 msgstr "Acólito de roupão"
 
+#, fuzzy
 msgid "desc_r_Robe Acolyte"
 msgstr "Um manto que é popular entre os acólitos do observador."
 
@@ -8304,6 +8307,7 @@ msgstr ""
 msgid "r_Acolyte_robe_01"
 msgstr "Acolyte_robe_01"
 
+#, fuzzy
 msgid "desc_r_Acolyte_robe_01"
 msgstr ""
 "Devolve este manto a um Acólito do Observador imediatamente, para que o "
