@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-12-16 12:28+0000\n"
+"PO-Revision-Date: 2026-12-29 08:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: French <https://weblate.riseofagon.com/projects/darkfall/"
 "resources/fr/>\n"
@@ -8246,6 +8246,7 @@ msgstr "Une couverture de tête très chère."
 msgid "r_Hood Simple Acolyte_robe_01"
 msgstr "Hotte simple acolyte_robe_01"
 
+#, fuzzy
 msgid "desc_r_Hood Simple Acolyte_robe_01"
 msgstr ""
 " Rendez cette capuche à un Acolyte de l'Observateur immédiatement de peur "
@@ -8341,12 +8342,14 @@ msgstr ""
 msgid "r_Hood Acolyte"
 msgstr "Acolyte de capuche"
 
+#, fuzzy
 msgid "desc_r_Hood Acolyte"
 msgstr "Une capuche populaire parmi les acolytes de l'observateur."
 
 msgid "r_Robe Acolyte"
 msgstr "Acolyte de robe"
 
+#, fuzzy
 msgid "desc_r_Robe Acolyte"
 msgstr "Une robe populaire parmi les acolytes de l'observateur."
 
@@ -8371,6 +8374,7 @@ msgstr "Un vêtement effroyable, populaire parmi les plus riches."
 msgid "r_Acolyte_robe_01"
 msgstr "Acolyte_robe_01"
 
+#, fuzzy
 msgid "desc_r_Acolyte_robe_01"
 msgstr ""
 "Rendez cette robe à un Acolyte de l'Aperspecteur de peur que l'Aperspecteur "

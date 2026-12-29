@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-11-25 20:41+0000\n"
+"PO-Revision-Date: 2026-12-29 08:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: French <https://weblate.riseofagon.com/projects/darkfall/chat/"
 "fr/>\n"
@@ -7584,6 +7584,7 @@ msgstr "Vous ne pouvez pas effectuer cette action avec un bouclier équipé."
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_ATTACHED"
 msgstr "L'article %1 ne peut pas être attaché lors de cette opération."
 
+#, fuzzy
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_MOUNTED"
 msgstr ""
 "Seules les armes à main unique peuvent être déchauffées sur une monture."
