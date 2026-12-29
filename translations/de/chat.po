@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-11-25 20:41+0000\n"
+"PO-Revision-Date: 2026-12-29 08:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: German <https://weblate.riseofagon.com/projects/darkfall/chat/"
 "de/>\n"
@@ -7639,6 +7639,7 @@ msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_ATTACHED"
 msgstr ""
 "Item %1 kann nicht angehängt werden, während dieser Vorgang ausgeführt wird."
 
+#, fuzzy
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_MOUNTED"
 msgstr "Nur einhändige Waffen können auf einem Reittier ausgezogen werden."
 
