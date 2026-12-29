@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-10-11 00:23+0000\n"
+"PO-Revision-Date: 2026-12-29 08:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
 "weblate.riseofagon.com/projects/darkfall/chat/zh_Hans/>\n"
@@ -6887,6 +6887,7 @@ msgstr "你无法在配备盾牌时执行此操作."
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_ATTACHED"
 msgstr "在执行此操作时不能附加物品%1."
 
+#, fuzzy
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_MOUNTED"
 msgstr "在坐骑上时,只能使用单手武器."
 
