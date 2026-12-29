@@ -13341,6 +13341,9 @@ msgstr ""
 "You have begun channelling to cancel the challenge on this glyph. Hold your "
 "ground!"
 
+msgid "glyph_challenge_taken_over"
+msgstr "%2 has taken over the challenge for %1."
+
 msgid "glyph_challenged"
 msgstr ""
 "The rune glyph in %1 is under challenge! Your alliance has %2 minutes to "
@@ -13364,8 +13367,8 @@ msgstr "Friendly fire is off again."
 
 msgid "glyph_friendly_fire_on"
 msgstr ""
-"Friendly fire is ON here: your own faction can hurt you on this contested "
-"tile."
+"Friendly fire is ON here: your own faction can hurt you in this contested "
+"area."
 
 #. Glyph harvest: another player is collecting.
 msgid "glyph_harvest_busy"
@@ -18304,7 +18307,7 @@ msgid "journal_housing_tenants_header"
 msgstr "Tenants"
 
 msgid "journal_housing_tile_label"
-msgstr "Tile"
+msgstr "Area"
 
 msgid "journal_meditation_active_label"
 msgstr "Currently training"
@@ -34667,6 +34670,9 @@ msgstr "Above bars"
 msgid "vital_stats_name_position_inside_health_bar"
 msgstr "Inside health bar"
 
+msgid "vital_stats_xp_bar"
+msgstr "Character level XP"
+
 msgid "vital_stats_xp_toward"
 msgstr "%1% toward %2 %3"
 
@@ -34937,6 +34943,30 @@ msgstr "{spent} FP paid in bonuses"
 #. War Council: {office}, {name}
 msgid "war_council_cand"
 msgstr "{office} candidate: {name}"
+
+msgid "war_council_closed_no_recall"
+msgstr "No recall vote is open for {office}."
+
+msgid "war_council_closed_not_started"
+msgstr "The faction government has not started yet."
+
+msgid "war_council_closed_petition"
+msgstr "Recall petitions are only possible during the term of office."
+
+msgid "war_council_closed_recall_open"
+msgstr "A recall vote is already open for {office}."
+
+msgid "war_council_closed_stand"
+msgstr "Nominations for {office} are not open."
+
+msgid "war_council_closed_unknown"
+msgstr "The War Council is not ready yet. Try again in a minute."
+
+msgid "war_council_closed_vacant"
+msgstr "The office of {office} is vacant, so there is nobody to recall."
+
+msgid "war_council_closed_vote"
+msgstr "Voting for {office} is not open."
 
 msgid "war_council_command_help"
 msgstr "Open your faction's War Council window"
@@ -35688,6 +35718,35 @@ msgstr "Recall {name} ({office})"
 
 msgid "war_council_refresh"
 msgstr "Refresh"
+
+msgid "war_council_refused_account"
+msgstr ""
+"Your account must be {need} days old to do this. It is {have} days old."
+
+msgid "war_council_refused_days"
+msgstr ""
+"You need {need} active days in the last {window} days. You have {have}."
+
+msgid "war_council_refused_disabled"
+msgstr "The faction government is closed right now."
+
+msgid "war_council_refused_lock"
+msgstr "Your faction could not be checked. Try again in a minute."
+
+msgid "war_council_refused_no_character"
+msgstr "You need a character of this faction to do this."
+
+msgid "war_council_refused_not_lawful"
+msgstr "Only lawful characters that are not rogue can do this."
+
+msgid "war_council_refused_other_faction"
+msgstr "This account already takes part for another faction in this cycle."
+
+msgid "war_council_refused_tenure"
+msgstr "You need {need} days in this faction to do this. You have {have}."
+
+msgid "war_council_refused_unknown"
+msgstr "Your account could not be checked. Try again in a minute."
 
 #. War Council: {office}, {name}, {votes}
 msgid "war_council_res"

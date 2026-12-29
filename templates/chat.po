@@ -7089,6 +7089,12 @@ msgstr "You are on cooldown in this channel for %1 minutes and %2 seconds."
 msgid "NOTIFICATION_CHAT_ACCESS_DENIED_COOLDOWN_SECONDS"
 msgstr "You are on cooldown in this channel for %1 seconds."
 
+msgid "NOTIFICATION_CHAT_ACCESS_DENIED_FOR_NON_REDS"
+msgstr "You cannot write in this channel while you are lawful."
+
+msgid "NOTIFICATION_CHAT_ACCESS_DENIED_FOR_REDS"
+msgstr "You cannot write in this channel while you are lawless."
+
 msgid "NOTIFICATION_CHAT_ACCESS_DENIED_NEWPLAYERS"
 msgstr "You don't have access to the Help channel."
 
@@ -7104,6 +7110,12 @@ msgstr "%1 is ignoring you"
 
 msgid "NOTIFICATION_CHAT_RATE_LIMITED"
 msgstr "The message '%2' was not delivered, you are sending too fast."
+
+msgid "NOTIFICATION_CHAT_RED_RESTRICTIONS_DISABLED"
+msgstr "You are lawful again. The lawful chat channels are open to you."
+
+msgid "NOTIFICATION_CHAT_RED_RESTRICTIONS_ENABLED"
+msgstr "You are now lawless. Some chat channels are closed to you."
 
 msgid "NOTIFICATION_CHAT_REPORT_RECEIVED"
 msgstr ""
@@ -10203,7 +10215,7 @@ msgid "NOTIFICATION_INVENTORY_MAX_DEPTH_EXCEEDED"
 msgstr "The maximum depth of the inventory tree is exceeded."
 
 msgid "NOTIFICATION_INVENTORY_MAX_NUMBER_OF_EQUAL_ITEMS_EXCEEDED"
-msgstr "The maximum number of items with the same resourcetype is exceeded."
+msgstr "You cannot carry any more of this item."
 
 msgid "NOTIFICATION_INVENTORY_MAX_NUMBER_OF_ITEMS_EXCEEDED"
 msgstr "The maximum number of items is exceeded."
@@ -14126,6 +14138,9 @@ msgstr "%1 is not open right now. It will open in %2."
 
 msgid "NOTIFICATION_TRADE_ROUTE_SYSTEM_OPENED_GLOBAL"
 msgstr "%1 is now open for business."
+
+msgid "NOTIFICATION_TRADE_ROUTE_WRONG_ENDSTATION"
+msgstr "This is not the right place to deliver these trade goods."
 
 msgid "NOTIFICATION_TRADE_ROUTE_YOU_DONT_HAVE_ANYTHING_TO_DELIVER"
 msgstr "You don't have anything to deliver."

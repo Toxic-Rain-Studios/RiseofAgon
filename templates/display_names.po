@@ -1657,6 +1657,15 @@ msgstr "Bone Exarch"
 msgid "display_name_r_Bone Knight"
 msgstr "Bone Knight"
 
+msgid "display_name_r_Bone_Roll_Double_Harvest"
+msgstr "Double Harvest"
+
+msgid "display_name_r_Bone_Roll_Haste"
+msgstr "Haste"
+
+msgid "display_name_r_Bone_Roll_Kinetic_Surge"
+msgstr "Kinetic Surge"
+
 msgid "display_name_r_Bone_Roll_Pile_Large"
 msgstr "Heap of Bones"
 
@@ -1668,6 +1677,9 @@ msgstr "Bone"
 
 msgid "display_name_r_Bone_Roll_Skull"
 msgstr "Valdazeer's Skull"
+
+msgid "display_name_r_Bone_Roll_Weightless"
+msgstr "Weightless"
 
 msgid "display_name_r_Boneblade"
 msgstr "Boneblade"
@@ -2160,6 +2172,9 @@ msgstr "City Markers"
 
 msgid "display_name_r_City Vault"
 msgstr "City Vault"
+
+msgid "display_name_r_City Vault Hatch"
+msgstr "City Vault Hatch"
 
 msgid "display_name_r_Clan Advanced Shipyard"
 msgstr "Advanced Shipyard"
@@ -10959,11 +10974,20 @@ msgstr "NPC Alfar Dress Female"
 msgid "display_name_r_NPC Alfar Elder Male"
 msgstr "NPC Alfar Elder Male"
 
+msgid "display_name_r_NPC Alfar Elder Male_2"
+msgstr "Alfar Elder"
+
 msgid "display_name_r_NPC Alfar Fighter Female"
 msgstr "NPC Alfar Fighter Female"
 
 msgid "display_name_r_NPC Alfar Fighter Male"
 msgstr "NPC Alfar Fighter Male"
+
+msgid "display_name_r_NPC Alfar Fighter Male_2"
+msgstr "Alfar Fighter"
+
+msgid "display_name_r_NPC Alfar Fleshy"
+msgstr "Fleshy"
 
 msgid "display_name_r_NPC Alfar Normal Female"
 msgstr "NPC Alfar Normal Female"
@@ -10989,11 +11013,23 @@ msgstr "NPC Dwarf Dress Female"
 msgid "display_name_r_NPC Dwarf Elder Male"
 msgstr "NPC Dwarf Elder Male"
 
+msgid "display_name_r_NPC Dwarf Elder Male_2"
+msgstr "Dwarf Elder"
+
 msgid "display_name_r_NPC Dwarf Fighter Female"
 msgstr "NPC Dwarf Fighter Female"
 
 msgid "display_name_r_NPC Dwarf Fighter Male"
 msgstr "NPC Dwarf Fighter Male"
+
+msgid "display_name_r_NPC Dwarf Fighter Male_2"
+msgstr "Dwarf Fighter"
+
+msgid "display_name_r_NPC Dwarf Forty Greybawls"
+msgstr "Forty Greybawls"
+
+msgid "display_name_r_NPC Dwarf Loota"
+msgstr "Loota"
 
 msgid "display_name_r_NPC Dwarf Normal Female"
 msgstr "NPC Dwarf Normal Female"
@@ -11007,11 +11043,17 @@ msgstr "NPC Dwarf Robe Female"
 msgid "display_name_r_NPC Dwarves"
 msgstr "NPC Dwarves"
 
+msgid "display_name_r_NPC Human Agent Gallius"
+msgstr "Agent Gallius"
+
 msgid "display_name_r_NPC Human Big Female"
 msgstr "NPC Human Big Female"
 
 msgid "display_name_r_NPC Human Big Male"
 msgstr "NPC Human Big Male"
+
+msgid "display_name_r_NPC Human Bound the Ferryman"
+msgstr "Bound"
 
 msgid "display_name_r_NPC Human Dress Female"
 msgstr "NPC Human Dress Female"
@@ -11019,17 +11061,26 @@ msgstr "NPC Human Dress Female"
 msgid "display_name_r_NPC Human Elder Male"
 msgstr "NPC Human Elder Male"
 
+msgid "display_name_r_NPC Human Elder Male_2"
+msgstr "Human Elder"
+
 msgid "display_name_r_NPC Human Fighter Female"
 msgstr "NPC Human Fighter Female"
 
 msgid "display_name_r_NPC Human Fighter Male"
 msgstr "NPC Human Fighter Male"
 
+msgid "display_name_r_NPC Human Fighter Male_2"
+msgstr "Human Fighter"
+
 msgid "display_name_r_NPC Human Normal Female"
 msgstr "NPC Human Normal Female"
 
 msgid "display_name_r_NPC Human Normal Male"
 msgstr "NPC Human Normal Male"
+
+msgid "display_name_r_NPC Human Red Chicken"
+msgstr "Red Chicken"
 
 msgid "display_name_r_NPC Human Robe Female"
 msgstr "NPC Human Robe Female"
@@ -11052,11 +11103,17 @@ msgstr "NPC Mahirim Dress Female"
 msgid "display_name_r_NPC Mahirim Elder Male"
 msgstr "NPC Mahirim Elder Male"
 
+msgid "display_name_r_NPC Mahirim Elder Male_2"
+msgstr "Mahirim Elder"
+
 msgid "display_name_r_NPC Mahirim Fighter Female"
 msgstr "NPC Mahirim Fighter Female"
 
 msgid "display_name_r_NPC Mahirim Fighter Male"
 msgstr "NPC Mahirim Fighter Male"
+
+msgid "display_name_r_NPC Mahirim Fighter Male_2"
+msgstr "Mahirim Fighter"
 
 msgid "display_name_r_NPC Mahirim Normal Female"
 msgstr "NPC Mahirim Normal Female"
@@ -11067,8 +11124,17 @@ msgstr "NPC Mahirim Normal Male"
 msgid "display_name_r_NPC Mahirim Robe Female"
 msgstr "NPC Mahirim Robe Female"
 
+msgid "display_name_r_NPC Mahirim Sendog"
+msgstr "Sendog"
+
+msgid "display_name_r_NPC Mahirim Tiikkii Thecharming"
+msgstr "Tiikkii Thecharming"
+
 msgid "display_name_r_NPC Mahirims"
 msgstr "NPC Mahirims"
+
+msgid "display_name_r_NPC Mirdain Agent Archaeus"
+msgstr "Agent Archaeus"
 
 msgid "display_name_r_NPC Mirdain Big Female"
 msgstr "NPC Mirdain Big Female"
@@ -11082,11 +11148,17 @@ msgstr "NPC Mirdain Dress Female"
 msgid "display_name_r_NPC Mirdain Elder Male"
 msgstr "NPC Mirdain Elder Male"
 
+msgid "display_name_r_NPC Mirdain Elder Male_2"
+msgstr "Mirdain Elder"
+
 msgid "display_name_r_NPC Mirdain Fighter Female"
 msgstr "NPC Mirdain Fighter Female"
 
 msgid "display_name_r_NPC Mirdain Fighter Male"
 msgstr "NPC Mirdain Fighter Male"
+
+msgid "display_name_r_NPC Mirdain Fighter Male_2"
+msgstr "Mirdain Fighter"
 
 msgid "display_name_r_NPC Mirdain Normal Female"
 msgstr "NPC Mirdain Normal Female"
@@ -11109,17 +11181,29 @@ msgstr "NPC Ork Big Female"
 msgid "display_name_r_NPC Ork Big Male"
 msgstr "NPC Ork Big Male"
 
+msgid "display_name_r_NPC Ork Dawgone Slayer"
+msgstr "Dawgone Slayer"
+
 msgid "display_name_r_NPC Ork Dress Female"
 msgstr "NPC Ork Dress Female"
 
 msgid "display_name_r_NPC Ork Elder Male"
 msgstr "NPC Ork Elder Male"
 
+msgid "display_name_r_NPC Ork Elder Male_2"
+msgstr "Ork Elder"
+
 msgid "display_name_r_NPC Ork Fighter Female"
 msgstr "NPC Ork Fighter Female"
 
 msgid "display_name_r_NPC Ork Fighter Male"
 msgstr "NPC Ork Fighter Male"
+
+msgid "display_name_r_NPC Ork Fighter Male_2"
+msgstr "Ork Fighter"
+
+msgid "display_name_r_NPC Ork Kelet Roughskin"
+msgstr "Kelet Roughskin"
 
 msgid "display_name_r_NPC Ork Normal Female"
 msgstr "NPC Ork Normal Female"
@@ -11132,6 +11216,9 @@ msgstr "NPC Ork Robe Female"
 
 msgid "display_name_r_NPC Ork Slayer Master"
 msgstr "Slayer Master Aero"
+
+msgid "display_name_r_NPC Ork Tygore Spinebreaker"
+msgstr "Tygore Spinebreaker"
 
 msgid "display_name_r_NPC Orks"
 msgstr "NPC Orks"
@@ -12609,6 +12696,15 @@ msgstr "Portal"
 msgid "display_name_r_Portal Vortex"
 msgstr "Portal"
 
+msgid "display_name_r_Portal Warden Alfar"
+msgstr "Portal Warden"
+
+msgid "display_name_r_Portal Warden Human"
+msgstr "Portal Warden"
+
+msgid "display_name_r_Portal Warden Wolf"
+msgstr "Portal Warden"
+
 msgid "display_name_r_Portal Yssam"
 msgstr "Portal"
 
@@ -13498,13 +13594,13 @@ msgid "display_name_r_Sahuls Darktaint"
 msgstr "Sahul's Darktaint"
 
 msgid "display_name_r_Sail_1"
-msgstr "a sail"
+msgstr "Sail"
 
 msgid "display_name_r_Sail_2"
-msgstr "sail2"
+msgstr "Sail"
 
 msgid "display_name_r_Sail_3"
-msgstr "sail3"
+msgstr "Sail"
 
 msgid "display_name_r_Sailcloth"
 msgstr "Sailcloth"
@@ -14773,43 +14869,43 @@ msgid "display_name_r_Ship_01"
 msgstr "Pinnace"
 
 msgid "display_name_r_Ship_01_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Ship_02"
 msgstr "Sloop"
 
 msgid "display_name_r_Ship_02_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Ship_03"
 msgstr "Schooner"
 
 msgid "display_name_r_Ship_03_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Ship_04"
 msgstr "Brigantine"
 
 msgid "display_name_r_Ship_04_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Ship_05"
 msgstr "Reed Trawler"
 
 msgid "display_name_r_Ship_05_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Ship_06"
 msgstr "Composite Raft"
 
 msgid "display_name_r_Ship_06_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Ship_07"
 msgstr "Large Raft"
 
 msgid "display_name_r_Ship_07_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Ships Helm"
 msgstr "Ships Helm"
@@ -15099,6 +15195,9 @@ msgstr "Slayer's Collector"
 msgid "display_name_r_Slayer Collector Item"
 msgstr "Slayer's Collector"
 
+msgid "display_name_r_Slayer Contract Board"
+msgstr "Slayer Contract Board"
+
 msgid "display_name_r_Slayer Contract Handins"
 msgstr "Slayer Contracts"
 
@@ -15219,7 +15318,7 @@ msgid "display_name_r_Small Ship_01"
 msgstr "Launch"
 
 msgid "display_name_r_Small Ship_01 Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Small Table and Chairs"
 msgstr "Small Table and Chairs"
@@ -16790,25 +16889,25 @@ msgid "display_name_r_Warship_01"
 msgstr "Barque"
 
 msgid "display_name_r_Warship_01_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Warship_02"
 msgstr "Ship-of-the-line"
 
 msgid "display_name_r_Warship_02_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Warship_03"
 msgstr "Frigate"
 
 msgid "display_name_r_Warship_03_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Warship_04"
 msgstr "Manowar"
 
 msgid "display_name_r_Warship_04_Sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_Water"
 msgstr "Water"
@@ -18022,6 +18121,9 @@ msgstr "Blueberries"
 msgid "display_name_r_blueberry cobbler"
 msgstr "Blueberry Cobbler"
 
+msgid "display_name_r_bomb balloon"
+msgstr "Bomb"
+
 msgid "display_name_r_bone amulet"
 msgstr "Bone Amulet"
 
@@ -18248,6 +18350,15 @@ msgid "display_name_r_camp fire item"
 msgstr "Camp Fire"
 
 msgid "display_name_r_cannonball"
+msgstr "Cannonball"
+
+msgid "display_name_r_cannonball catapult"
+msgstr "Cannonball"
+
+msgid "display_name_r_cannonball funhulk_02"
+msgstr "Cannonball"
+
+msgid "display_name_r_cannonball funhulk_03"
 msgstr "Cannonball"
 
 msgid "display_name_r_carcass bone"
@@ -19924,7 +20035,7 @@ msgid "display_name_r_medallion"
 msgstr "Medallion"
 
 msgid "display_name_r_medium ship_01 sail_01"
-msgstr ""
+msgstr "Sail"
 
 msgid "display_name_r_melechar guard"
 msgstr "Melechar Guard"
@@ -20820,7 +20931,7 @@ msgid "display_name_r_radiant quartz"
 msgstr "Radiant Quartz"
 
 msgid "display_name_r_raft_01_sail_01"
-msgstr "sail3"
+msgstr "Sail"
 
 msgid "display_name_r_rare_chest_demon"
 msgstr "Demon Chest Container"
