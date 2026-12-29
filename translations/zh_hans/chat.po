@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-29 08:26+0000\n"
+"PO-Revision-Date: 2026-12-29 15:27+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
 "weblate.riseofagon.com/projects/darkfall/chat/zh_Hans/>\n"
@@ -7473,6 +7473,7 @@ msgstr "库存物品拆封: %1"
 msgid "NOTIFICATION_INVENTORY_MAX_DEPTH_EXCEEDED"
 msgstr "超过库存的最大深度."
 
+#, fuzzy
 msgid "NOTIFICATION_INVENTORY_MAX_NUMBER_OF_EQUAL_ITEMS_EXCEEDED"
 msgstr "超过具有相同资源类型的物品的最大数量."
 

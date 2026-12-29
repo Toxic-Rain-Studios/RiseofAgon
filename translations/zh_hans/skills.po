@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-03 09:56+0000\n"
+"PO-Revision-Date: 2026-12-29 15:27+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
 "weblate.riseofagon.com/projects/darkfall/skills/zh_Hans/>\n"
@@ -20,12 +20,14 @@ msgstr "技能描述"
 msgid "s_Other Skills"
 msgstr "其他技能"
 
+#, fuzzy
 msgid "desc_s_Other Skills"
 msgstr "Description of s_Other Skills"
 
 msgid "s_Basic Movement Skills"
 msgstr "基本运动技能"
 
+#, fuzzy
 msgid "desc_s_Basic Movement Skills"
 msgstr "Description of s_Basic Movement Skills"
 
@@ -50,6 +52,7 @@ msgstr ""
 msgid "s_Jog"
 msgstr "慢跑"
 
+#, fuzzy
 msgid "desc_s_Jog"
 msgstr "Description of s_Jog"
 
@@ -98,12 +101,14 @@ msgstr "Description of s_Walk"
 msgid "s_Strafe Left"
 msgstr "左平移"
 
+#, fuzzy
 msgid "desc_s_Strafe Left"
 msgstr "Description of s_Strafe Left"
 
 msgid "s_Strafe Right"
 msgstr "右平移"
 
+#, fuzzy
 msgid "desc_s_Strafe Right"
 msgstr "Description of s_Strafe Right"
 
@@ -116,6 +121,7 @@ msgstr ""
 msgid "s_Walk"
 msgstr "行走"
 
+#, fuzzy
 msgid "desc_s_Walk"
 msgstr "Description of s_Walk"
 
@@ -164,12 +170,14 @@ msgstr ""
 msgid "s_Manipulate Skills"
 msgstr "操纵技能"
 
+#, fuzzy
 msgid "desc_s_Manipulate Skills"
 msgstr "Description of s_Manipulate Skills"
 
 msgid "s_Drink"
 msgstr "饮料"
 
+#, fuzzy
 msgid "desc_s_Drink"
 msgstr "Description of s_Consume Object"
 
@@ -182,6 +190,7 @@ msgstr ""
 msgid "s_Examine Object"
 msgstr "检查对象"
 
+#, fuzzy
 msgid "desc_s_Examine Object"
 msgstr "Description of s_Examine Object"
 
@@ -206,12 +215,14 @@ msgstr "当使用船轮时,按下鼠标左键发射已部署的深度袭击器. 
 msgid "s_Placement Skills"
 msgstr "放置技能"
 
+#, fuzzy
 msgid "desc_s_Placement Skills"
 msgstr "Description of s_Placement Skills"
 
 msgid "s_Place Object"
 msgstr "放置对象"
 
+#, fuzzy
 msgid "desc_s_Place Object"
 msgstr "Description of s_Place Object"
 
@@ -230,6 +241,7 @@ msgstr "Description of s_Unsheathe Object"
 msgid "s_Take Object"
 msgstr "拿起对象"
 
+#, fuzzy
 msgid "desc_s_Take Object"
 msgstr "Description of s_Take Object"
 
@@ -260,24 +272,28 @@ msgstr "Description of s_Use Object"
 msgid "s_Positioning Skills"
 msgstr "定位技能"
 
+#, fuzzy
 msgid "desc_s_Positioning Skills"
 msgstr "Description of s_Positioning Skills"
 
 msgid "s_Crouch"
 msgstr "蹲下"
 
+#, fuzzy
 msgid "desc_s_Crouch"
 msgstr "Description of s_Crouch"
 
 msgid "s_Kneel"
 msgstr "跪下"
 
+#, fuzzy
 msgid "desc_s_Kneel"
 msgstr "Description of s_Kneel"
 
 msgid "s_Lie"
 msgstr "躺下"
 
+#, fuzzy
 msgid "desc_s_Lie"
 msgstr "Description of s_Lie"
 
@@ -296,18 +312,21 @@ msgstr ""
 msgid "s_Teleport"
 msgstr "传送"
 
+#, fuzzy
 msgid "desc_s_Teleport"
 msgstr "Description of s_Teleport"
 
 msgid "s_Teleport Runebook"
 msgstr "传送符文书"
 
+#, fuzzy
 msgid "desc_s_Teleport Runebook"
 msgstr "Description of s_Teleport"
 
 msgid "s_Skills"
 msgstr "技能"
 
+#, fuzzy
 msgid "desc_s_Skills"
 msgstr "Description of s_Skills"
 
@@ -362,6 +381,7 @@ msgstr "增加使用单手钝器时造成的伤害."
 msgid "s_Combat Enhancements"
 msgstr "战斗增强"
 
+#, fuzzy
 msgid "desc_s_Combat Enhancements"
 msgstr "Description of s_Combat Enhancements"
 
@@ -1275,6 +1295,7 @@ msgstr "增加识别范围."
 msgid "s_Stamina"
 msgstr "耐力"
 
+#, fuzzy
 msgid "desc_s_Stamina"
 msgstr "Description of s_Stamina"
 
@@ -1755,6 +1776,7 @@ msgstr "降低施法的耐力消耗."
 msgid "s_Stealth Skills"
 msgstr "隐身技能"
 
+#, fuzzy
 msgid "desc_s_Stealth Skills"
 msgstr "Description of s_Stealth Movement Skills"
 
@@ -1791,6 +1813,7 @@ msgstr "装备近战武器时使用的攻击和力量. "
 msgid "s_Axe Skills"
 msgstr "单手斧技能"
 
+#, fuzzy
 msgid "desc_s_Axe Skills"
 msgstr "Description of s_Axe Skills"
 
@@ -1911,6 +1934,7 @@ msgstr ""
 msgid "s_Club and Mace Skills"
 msgstr "锤和棒技能"
 
+#, fuzzy
 msgid "desc_s_Club and Mace Skills"
 msgstr "Description of s_Club and Mace Skills"
 
@@ -2019,6 +2043,7 @@ msgstr ""
 msgid "s_Greataxe Skills"
 msgstr "双手斧技能"
 
+#, fuzzy
 msgid "desc_s_Greataxe Skills"
 msgstr "Description of s_Greataxe Skills"
 
@@ -2247,6 +2272,7 @@ msgstr ""
 msgid "s_Greatsword Skills"
 msgstr "双手剑技能"
 
+#, fuzzy
 msgid "desc_s_Greatsword Skills"
 msgstr "Description of s_Greatsword Skills"
 
@@ -2355,6 +2381,7 @@ msgstr ""
 msgid "s_Knife Skills"
 msgstr "匕首技能"
 
+#, fuzzy
 msgid "desc_s_Knife Skills"
 msgstr "Description of s_Knife Fighting"
 
@@ -2541,6 +2568,7 @@ msgstr ""
 msgid "s_Polearm Skills"
 msgstr "长柄武器技能"
 
+#, fuzzy
 msgid "desc_s_Polearm Skills"
 msgstr "Description of s_Polearms"
 
@@ -2781,6 +2809,7 @@ msgstr ""
 msgid "s_Sword Skills"
 msgstr "单手剑技能"
 
+#, fuzzy
 msgid "desc_s_Sword Skills"
 msgstr "Description of s_Sword Skills"
 
@@ -3273,6 +3302,7 @@ msgstr ""
 msgid "s_Ranged Skills"
 msgstr "远程技能"
 
+#, fuzzy
 msgid "desc_s_Ranged Skills"
 msgstr "Description of s_Ranged Skills"
 
@@ -3358,6 +3388,7 @@ msgstr "Description of s_Precise Shot"
 msgid "s_Thrown Weapons"
 msgstr "投掷武器"
 
+#, fuzzy
 msgid "desc_s_Thrown Weapons"
 msgstr "Description of s_Thrown Weapons"
 
@@ -3436,6 +3467,7 @@ msgstr ""
 msgid "s_Spells"
 msgstr "法术"
 
+#, fuzzy
 msgid "desc_s_Spells"
 msgstr "持久死灵法术"
 
