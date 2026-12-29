@@ -14407,6 +14407,14 @@ msgstr "Unsaved changes"
 msgid "heraldry_wear"
 msgstr "Wear"
 
+#. Holding Prosperity window. %1 is the building's name, %2 its level, %3 the highest level.
+msgid "holding_buildable_level"
+msgstr "%1 (level %2 of %3)"
+
+#. Holding Prosperity window, a building the holding does not have yet. %1 is the building's name.
+msgid "holding_buildable_new"
+msgstr "%1 (new)"
+
 msgid "holding_maintenance_due"
 msgstr "%1%2%3%4%5"
 
@@ -14433,6 +14441,14 @@ msgstr "Payment not due"
 
 msgid "holding_section_vulnerability"
 msgstr "VULNERABILITY"
+
+#. In "<city> has constructed ...". %1 is the building's name, %2 its new level.
+msgid "holding_structure_level"
+msgstr "%1 (level %2)"
+
+#. In "<city> has constructed ...", when the building has no name.
+msgid "holding_structure_unknown"
+msgstr "Structure"
 
 msgid "holding_vulnerability_schedule"
 msgstr "Vulnerable daily %1 (%2)"
