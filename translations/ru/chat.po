@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-12-29 08:26+0000\n"
+"PO-Revision-Date: 2026-12-29 15:27+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Russian <https://weblate.riseofagon.com/projects/darkfall/"
 "chat/ru/>\n"
@@ -8076,6 +8076,7 @@ msgstr "Товарный знак без обшивки: %1"
 msgid "NOTIFICATION_INVENTORY_MAX_DEPTH_EXCEEDED"
 msgstr "Максимальная глубина дерева инвентаризации превышена."
 
+#, fuzzy
 msgid "NOTIFICATION_INVENTORY_MAX_NUMBER_OF_EQUAL_ITEMS_EXCEEDED"
 msgstr ""
 "Превышается максимальное количество предметов с одинаковым ресурсным типом."

@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-12-03 09:56+0000\n"
+"PO-Revision-Date: 2026-12-29 15:27+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Russian <https://weblate.riseofagon.com/projects/darkfall/"
 "skills/ru/>\n"
@@ -23,12 +23,14 @@ msgstr "Описание мастерства"
 msgid "s_Other Skills"
 msgstr "Другие навыки"
 
+#, fuzzy
 msgid "desc_s_Other Skills"
 msgstr "Описание других навыков s_other"
 
 msgid "s_Basic Movement Skills"
 msgstr "Основные навыки движения"
 
+#, fuzzy
 msgid "desc_s_Basic Movement Skills"
 msgstr "S_basic двигательные навыки"
 
@@ -53,6 +55,7 @@ msgstr ""
 msgid "s_Jog"
 msgstr "Бег"
 
+#, fuzzy
 msgid "desc_s_Jog"
 msgstr "Описание s_jog"
 
@@ -101,12 +104,14 @@ msgstr "Описание игры s_walk"
 msgid "s_Strafe Left"
 msgstr "Левый бродяга"
 
+#, fuzzy
 msgid "desc_s_Strafe Left"
 msgstr "Обсуждение s_strafe Left"
 
 msgid "s_Strafe Right"
 msgstr "Правый траф"
 
+#, fuzzy
 msgid "desc_s_Strafe Right"
 msgstr "Описание права s_strafe"
 
@@ -119,6 +124,7 @@ msgstr ""
 msgid "s_Walk"
 msgstr "Ходить"
 
+#, fuzzy
 msgid "desc_s_Walk"
 msgstr "Описание игры s_walk"
 
@@ -167,12 +173,14 @@ msgstr ""
 msgid "s_Manipulate Skills"
 msgstr "Манипулирование навыками"
 
+#, fuzzy
 msgid "desc_s_Manipulate Skills"
 msgstr "Описание навыков s_manipulate"
 
 msgid "s_Drink"
 msgstr "Пить"
 
+#, fuzzy
 msgid "desc_s_Drink"
 msgstr "Описание объекта s_consume"
 
@@ -185,6 +193,7 @@ msgstr ""
 msgid "s_Examine Object"
 msgstr "Исследовать объект"
 
+#, fuzzy
 msgid "desc_s_Examine Object"
 msgstr "Описание объекта s_examine"
 
@@ -215,12 +224,14 @@ msgstr ""
 msgid "s_Placement Skills"
 msgstr "Навыки размещения"
 
+#, fuzzy
 msgid "desc_s_Placement Skills"
 msgstr "Описание навыков s_placement"
 
 msgid "s_Place Object"
 msgstr "Объект размещения"
 
+#, fuzzy
 msgid "desc_s_Place Object"
 msgstr "Описание объекта s_place"
 
@@ -239,6 +250,7 @@ msgstr "Описание объекта s_unsheathe"
 msgid "s_Take Object"
 msgstr "Выбрать объект"
 
+#, fuzzy
 msgid "desc_s_Take Object"
 msgstr "Описание объекта s_take"
 
@@ -269,24 +281,28 @@ msgstr "Описание объекта s_use"
 msgid "s_Positioning Skills"
 msgstr "Навыки позиционирования"
 
+#, fuzzy
 msgid "desc_s_Positioning Skills"
 msgstr "Описание навыков s_позиционирования"
 
 msgid "s_Crouch"
 msgstr "Присесть"
 
+#, fuzzy
 msgid "desc_s_Crouch"
 msgstr "Описание игры s_crouch"
 
 msgid "s_Kneel"
 msgstr "Коленный сустав"
 
+#, fuzzy
 msgid "desc_s_Kneel"
 msgstr "Описание s_kneel"
 
 msgid "s_Lie"
 msgstr "Лгать"
 
+#, fuzzy
 msgid "desc_s_Lie"
 msgstr "Описание игры s_lie"
 
@@ -305,18 +321,21 @@ msgstr ""
 msgid "s_Teleport"
 msgstr "Телепортация"
 
+#, fuzzy
 msgid "desc_s_Teleport"
 msgstr "Описание игры s_teleport"
 
 msgid "s_Teleport Runebook"
 msgstr "Телепорт Runebook"
 
+#, fuzzy
 msgid "desc_s_Teleport Runebook"
 msgstr "Описание игры s_teleport"
 
 msgid "s_Skills"
 msgstr "Навыки"
 
+#, fuzzy
 msgid "desc_s_Skills"
 msgstr "Описание s_skills"
 
@@ -371,6 +390,7 @@ msgstr "Увеличивает ущерб, нанесенный при влад�
 msgid "s_Combat Enhancements"
 msgstr "Улучшение боевых действий"
 
+#, fuzzy
 msgid "desc_s_Combat Enhancements"
 msgstr "Обсуждение s_combat Enhancements"
 
@@ -1389,6 +1409,7 @@ msgstr "Увеличивает диапазон идентификации."
 msgid "s_Stamina"
 msgstr "Выносливость"
 
+#, fuzzy
 msgid "desc_s_Stamina"
 msgstr "Описание s_stamina"
 
@@ -1907,6 +1928,7 @@ msgstr "Снижает стоимость заклинаний Stamina."
 msgid "s_Stealth Skills"
 msgstr "Навыки стелс"
 
+#, fuzzy
 msgid "desc_s_Stealth Skills"
 msgstr "Описание навыков движения s_stealth"
 
@@ -1944,6 +1966,7 @@ msgstr "Нападения и силы, используемые при осна
 msgid "s_Axe Skills"
 msgstr "Навыки топора"
 
+#, fuzzy
 msgid "desc_s_Axe Skills"
 msgstr "Описание навыков s_axe"
 
@@ -2064,6 +2087,7 @@ msgstr ""
 msgid "s_Club and Mace Skills"
 msgstr "Клубные и булавочные навыки"
 
+#, fuzzy
 msgid "desc_s_Club and Mace Skills"
 msgstr "Описание навыков s_club и mace"
 
@@ -2172,6 +2196,7 @@ msgstr ""
 msgid "s_Greataxe Skills"
 msgstr "Великие навыки"
 
+#, fuzzy
 msgid "desc_s_Greataxe Skills"
 msgstr "Описание навыков s_Greataxe"
 
@@ -2400,6 +2425,7 @@ msgstr ""
 msgid "s_Greatsword Skills"
 msgstr "Отличные навыки меча"
 
+#, fuzzy
 msgid "desc_s_Greatsword Skills"
 msgstr "Описание навыков s_Greatsword"
 
@@ -2508,6 +2534,7 @@ msgstr ""
 msgid "s_Knife Skills"
 msgstr "Навыки ножа"
 
+#, fuzzy
 msgid "desc_s_Knife Skills"
 msgstr "Обсуждение S_Knife Fighting"
 
@@ -2695,6 +2722,7 @@ msgstr ""
 msgid "s_Polearm Skills"
 msgstr "Навыки полармирования"
 
+#, fuzzy
 msgid "desc_s_Polearm Skills"
 msgstr "Описание s_polearms"
 
@@ -2938,6 +2966,7 @@ msgstr ""
 msgid "s_Sword Skills"
 msgstr "Навыки меча"
 
+#, fuzzy
 msgid "desc_s_Sword Skills"
 msgstr "Описание навыков s_sword"
 
@@ -3430,6 +3459,7 @@ msgstr ""
 msgid "s_Ranged Skills"
 msgstr "Диапазон навыков"
 
+#, fuzzy
 msgid "desc_s_Ranged Skills"
 msgstr "Описание s_ranged навыков"
 
@@ -3515,6 +3545,7 @@ msgstr "Обсуждение s_precise shot"
 msgid "s_Thrown Weapons"
 msgstr "Брошенное оружие"
 
+#, fuzzy
 msgid "desc_s_Thrown Weapons"
 msgstr "Описание оружия s_thrown"
 
@@ -3593,6 +3624,7 @@ msgstr ""
 msgid "s_Spells"
 msgstr "Заклинания"
 
+#, fuzzy
 msgid "desc_s_Spells"
 msgstr "Описание s_spells"
 
