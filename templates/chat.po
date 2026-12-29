@@ -8848,7 +8848,13 @@ msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_ATTACHED"
 msgstr "Item %1 can not be attached while performing this operation."
 
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_MOUNTED"
-msgstr "Only single handed weapons can be unsheathed while on a mount."
+msgstr "You can't equip that weapon while mounted."
+
+msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_MOUNTED_BOW"
+msgstr "You need the Mounted Archery skill to use a bow while mounted."
+
+msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_MOUNTED_WEAPON"
+msgstr "You can't equip %1 while mounted."
 
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_SESSION_STARTED"
 msgstr ""
@@ -15243,11 +15249,22 @@ msgstr ""
 msgid "holiday_krampus_slain"
 msgstr "[Yule] Krampus has been brought down. The bells fall silent, for now."
 
+msgid "holiday_lesser_krampus_escaped"
+msgstr ""
+"[Yule] Lesser Krampus has slipped back into the dark with his sack. He will "
+"return."
+
 msgid "holiday_marker_krampus_live"
 msgstr "Krampus Departing in"
 
 msgid "holiday_marker_krampus_soon"
 msgstr "Krampus Arriving in"
+
+msgid "holiday_marker_lesser_krampus_live"
+msgstr "Lesser Krampus Departing in"
+
+msgid "holiday_marker_lesser_krampus_soon"
+msgstr "Lesser Krampus Arriving in"
 
 msgid "holiday_marker_sleigh_live"
 msgstr "Sleigh Departing in"

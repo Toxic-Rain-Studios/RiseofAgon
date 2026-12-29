@@ -8,6 +8,9 @@ msgstr ""
 msgid "Action"
 msgstr "Action"
 
+msgid "Continuous_Action"
+msgstr "Continuous Action"
+
 msgid "a_Add_fixed_modifier"
 msgstr "Add_fixed_modifier"
 
@@ -259,6 +262,13 @@ msgstr "Root of the actiontree"
 
 msgid "desc_Bug_Report_Toggle"
 msgstr "Opens the window for reporting a bug."
+
+msgid "desc_Continuous_Action"
+msgstr ""
+"Toggle Continuous Action on or off. While enabled, holding the primary "
+"attack/use button continuously repeats your selected action (casting bolts, "
+"shooting arrows, repairing, harvesting, etc.) as soon as each action "
+"finishes."
 
 msgid "desc_Instrument_Note_0"
 msgstr "Play note 1 on your drawn instrument."

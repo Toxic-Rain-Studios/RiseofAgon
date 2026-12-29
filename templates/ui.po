@@ -2068,10 +2068,12 @@ msgstr "Mounted Archery"
 
 msgid "buff_mounted_archery_desc"
 msgstr ""
-"Shooting arrows from the saddle of the mount. With your Mounted Archery "
-"skill from level 1 to 100, it takes you 75% to 50% longer to nock arrows, "
-"arrows deal 35% to 20% less damage and your character takes 20% to 15% more "
-"health damage from all sources."
+"Using a bow from horseback slows your mount by 15% (continuously refreshed "
+"for 30s while your bow is drawn). Arrows deal 30% less damage at level 1 "
+"scaling linearly to 20% less at level 100, aim wobble scales with mount "
+"speed (settling 1.5s after stopping), you take 10% increased damage while "
+"your bow is drawn, and attacking removes your road speed bonus and flags you "
+"for PvP combat."
 
 msgid "buff_rested"
 msgstr "Rested"
@@ -7338,6 +7340,12 @@ msgstr "Become a Fighter"
 msgid "context_menu_ymir_become_runner"
 msgstr "Become a Runner"
 
+msgid "continuous_action_disabled"
+msgstr "Continuous Action disabled."
+
+msgid "continuous_action_enabled"
+msgstr "Continuous Action enabled. Hold LMB to continuously repeat actions."
+
 msgid "coordinates"
 msgstr "coordinates"
 
@@ -7379,6 +7387,12 @@ msgstr "Cosmetics could not be updated. Please try again."
 
 msgid "cosmetic_error_scroll"
 msgstr "This scroll does not contain an available cosmetic."
+
+msgid "cosmetic_glider_preview"
+msgstr "Preview Glider"
+
+msgid "cosmetic_glider_preview_stop"
+msgstr "Fold Glider"
 
 msgid "cosmetic_loading"
 msgstr "Loading cosmetics..."
@@ -9157,7 +9171,7 @@ msgid "desc_Holiday Cold"
 msgstr "Hit by a snowball. Brrr!"
 
 msgid "desc_Yule Damage"
-msgstr "Festive Yule snowball damage. Deals 15 flat damage to players only."
+msgstr "Festive Yule snowball damage. Deals 10 flat damage to players only."
 
 msgid "desc_skin_black_sun_of_nagast"
 msgstr ""
@@ -14527,8 +14541,8 @@ msgstr "KRAMPUS GATHERS A GLACIAL SNOWSTORM!"
 
 msgid "holiday_krampus_arena_mist_text"
 msgstr ""
-"Freezing frost is rising! Climb an ice pillar - each pillar holds only one, "
-"and sinks if two climb it."
+"Freezing frost is rising! Climb one of the four ice pillars (N/E/S/W) - each "
+"pillar can hold any number of players!"
 
 msgid "holiday_krampus_arena_mist_title"
 msgstr "KRAMPUS SUMMONS THE KRAMPUS MIST!"
@@ -14624,6 +14638,9 @@ msgstr "Grapple Slam"
 msgid "holiday_krampus_cast_hailstorm"
 msgstr "Hailstorm"
 
+msgid "holiday_krampus_cast_homing_shards"
+msgstr "Homing Ice Shards"
+
 msgid "holiday_krampus_cast_hoof_quake"
 msgstr "Hoof Quake"
 
@@ -14640,7 +14657,7 @@ msgid "holiday_krampus_cast_rolling_snowballs"
 msgstr "Rolling Snowballs"
 
 msgid "holiday_krampus_cast_soot_rain"
-msgstr "Soot Rain"
+msgstr "Snow Icicles"
 
 msgid "holiday_krampus_cast_thrown_cleaver"
 msgstr "Thrown Cleaver"
@@ -14652,6 +14669,15 @@ msgid "holiday_krampus_defeated"
 msgstr ""
 "Krampus has been defeated and has returned to the underworld to regain his "
 "power."
+
+msgid "holiday_krampus_phase_campfire_screen"
+msgstr ""
+"Krampus raises a deadly frost within his ward! Get to the Yule Campfire "
+"before you freeze to death!"
+
+msgid "holiday_krampus_phase_pillar_screen"
+msgstr ""
+"Krampus freezes the ground with deadly frost! Climb an Ice Pillar to escape!"
 
 msgid "holiday_krampus_reward"
 msgstr ""
@@ -14676,7 +14702,7 @@ msgid "holiday_krampus_risen_in"
 msgstr "Krampus has risen in %1!"
 
 msgid "holiday_krampus_shielded"
-msgstr "Krampus is shielded by winter magic!"
+msgstr "The ancient ice temporarily shields Krampus from incoming damage!"
 
 msgid "holiday_krampus_ward_already_inside"
 msgstr ""
@@ -14717,6 +14743,11 @@ msgstr ""
 "Krampus's Rime Ward in %1 can now be breached! Krampus awaits inside (1 "
 "minute remaining)."
 
+msgid "holiday_krampus_ward_phase_locked"
+msgstr ""
+"Krampus's Rime Ward is sealed from within during this phase - you cannot "
+"leave until it ends!"
+
 msgid "holiday_krampus_ward_repels"
 msgstr ""
 "Krampus's Rime Ward repels you! Press [F] at the barrier to tear your way "
@@ -14747,6 +14778,30 @@ msgid "holiday_krampus_ward_walk_out"
 msgstr ""
 "You have left Krampus's Rime Ward. You must tear through the barrier (15s) "
 "to re-enter."
+
+msgid "holiday_lesser_krampus_awakens"
+msgstr "Lesser Krampus will soon awaken in %1 in %2 minutes!"
+
+msgid "holiday_lesser_krampus_awakens_one"
+msgstr "Lesser Krampus will soon awaken in %1 in 1 minute!"
+
+msgid "holiday_lesser_krampus_defeated"
+msgstr ""
+"Lesser Krampus has been defeated and has returned to the underworld to "
+"regain his power."
+
+msgid "holiday_lesser_krampus_risen_in"
+msgstr "Lesser Krampus has risen in %1!"
+
+msgid "holiday_lesser_krampus_ward_open"
+msgstr ""
+"Lesser Krampus's Rime Ward in %1 can now be breached! Lesser Krampus awaits "
+"inside (%2 minutes remaining)."
+
+msgid "holiday_lesser_krampus_ward_open_one"
+msgstr ""
+"Lesser Krampus's Rime Ward in %1 can now be breached! Lesser Krampus awaits "
+"inside (1 minute remaining)."
 
 msgid "holiday_marker_krampus_campfire"
 msgstr "Campfire"
@@ -23800,6 +23855,33 @@ msgstr "%1 Gold"
 msgid "money_empty"
 msgstr ""
 
+msgid "mounted_weapon_label_dagger"
+msgstr "daggers"
+
+msgid "mounted_weapon_label_greataxe"
+msgstr "a greataxe"
+
+msgid "mounted_weapon_label_greatclub"
+msgstr "a greatclub"
+
+msgid "mounted_weapon_label_greatsword"
+msgstr "a greatsword"
+
+msgid "mounted_weapon_label_polearm"
+msgstr "a polearm"
+
+msgid "mounted_weapon_label_siege"
+msgstr "a siege weapon"
+
+msgid "mounted_weapon_label_staff"
+msgstr "a staff"
+
+msgid "mounted_weapon_label_throwable"
+msgstr "a throwing weapon"
+
+msgid "mounted_weapon_label_tool"
+msgstr "a tool"
+
 msgid "name_ok"
 msgstr "Character name accepted!"
 
@@ -24442,6 +24524,15 @@ msgstr "Weapon bar"
 msgid "options_hotbar_entry_auto_cast"
 msgstr "Auto Cast"
 
+msgid "options_hotbar_entry_auto_cycle"
+msgstr "Auto-cycle"
+
+msgid "options_hotbar_entry_auto_cycle_tooltip"
+msgstr ""
+"Hold the key to cast the items in this slot one after another, each once, as "
+"soon as the last cast is done. Stops when all have been cast or when you let "
+"go."
+
 msgid "options_hotbar_entry_charge_press"
 msgstr "Charge on Press"
 
@@ -24674,6 +24765,14 @@ msgstr "4x"
 msgid "options_video_antialiasing_tier_off"
 msgstr "Off"
 
+msgid "options_video_aspect_ratio"
+msgstr "Aspect Ratio"
+
+msgid "options_video_aspect_ratio_tooltip"
+msgstr ""
+"Locks custom resolutions to a supported display aspect ratio (4:3, 5:4, "
+"16:10, 16:9, 21:9, or 32:9)."
+
 msgid "options_video_auto_optimize"
 msgstr "Enable Auto Optimization."
 
@@ -24709,6 +24808,15 @@ msgstr ""
 
 msgid "options_video_background_frame_cap_tooltip_perf"
 msgstr "Performance: a saving while in the background"
+
+msgid "options_video_custom_resolution"
+msgstr "Custom Resolution (W x H)"
+
+msgid "options_video_custom_resolution_tooltip"
+msgstr ""
+"Enter a custom width and height (800x600 minimum). Non-standard ratios "
+"automatically snap to the selected aspect ratio. In Borderless mode, "
+"applying a custom resolution switches to Full screen scaling."
 
 msgid "options_video_defaults_confirmation"
 msgstr "Are you sure you want to reset all Video settings to their defaults?"
@@ -25137,6 +25245,13 @@ msgstr ""
 
 msgid "options_video_texture_quality_tooltip_perf"
 msgstr "Performance: none"
+
+msgid "options_video_use_custom_resolution"
+msgstr "Custom Resolution"
+
+msgid "options_video_use_custom_resolution_tooltip"
+msgstr ""
+"Toggle to reveal and set a custom width, height, and supported aspect ratio."
 
 msgid "options_video_vegetation_area_size"
 msgstr "Vegetation Area Size: %1"
@@ -31720,6 +31835,15 @@ msgstr "show in tracker"
 
 msgid "tasks_show_tracker"
 msgstr "show tracker"
+
+msgid "teleportation_portal_window_title"
+msgstr "Teleportation Cost - %1 Portal Shards"
+
+msgid "teleportation_portal_window_title_fallback"
+msgstr "Portal Chamber"
+
+msgid "teleportation_portal_window_title_singular"
+msgstr "Teleportation Cost - %1 Portal Shard"
 
 msgid "teleportation_window_title"
 msgstr "Teleportation Cost %1 Gold"
