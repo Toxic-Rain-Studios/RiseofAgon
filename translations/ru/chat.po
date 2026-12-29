@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Darkfall Reforged\n"
-"PO-Revision-Date: 2026-11-25 20:41+0000\n"
+"PO-Revision-Date: 2026-12-29 08:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Russian <https://weblate.riseofagon.com/projects/darkfall/"
 "chat/ru/>\n"
@@ -7427,6 +7427,7 @@ msgstr "Вы не можете выполнить это действие с о�
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_ATTACHED"
 msgstr "Пункт %1 не может быть присоединен при выполнении этой операции."
 
+#, fuzzy
 msgid "NOTIFICATION_CONSTRAINT_INVENTORY_ITEM_MOUNTED"
 msgstr "Только одноручное оружие может быть разоблачено, находясь на горе."
 
