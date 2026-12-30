@@ -21689,6 +21689,10 @@ msgstr "Bonus: Slayer & Mastery XP +%1%, rare finds +%2%"
 msgid "map_tt_territory_pulse"
 msgstr "A pulsing territory has a glyph under challenge."
 
+#. World map territory tooltip and the minimap's territory panel. %1 is the vault's name, as in map_marker_city_vault.
+msgid "map_tt_territory_vault"
+msgstr "Connected to %1"
+
 msgid "map_world_events"
 msgstr "World Events"
 
