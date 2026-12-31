@@ -10428,6 +10428,30 @@ msgstr ""
 "There is no room for your mount where you are looking. Look at open ground "
 "nearby and try again."
 
+#. Offering Well, refused: the monster is up. %1 = the monster.
+msgid "NOTIFICATION_NAMED_SUMMON_ALIVE"
+msgstr "%1 is already here."
+
+#. Offering Well, refused: the camp has no monsters up right now.
+msgid "NOTIFICATION_NAMED_SUMMON_ASLEEP"
+msgstr "Nothing answers. Try again in a moment."
+
+#. Offering Well, refused: a champion event runs in the camp.
+msgid "NOTIFICATION_NAMED_SUMMON_CHAMPION"
+msgstr "Not while a champion holds the camp."
+
+#. Offering Well, refused: used too recently. %1 = minutes left.
+msgid "NOTIFICATION_NAMED_SUMMON_COOLDOWN"
+msgstr "The well was used recently. Try again in %1 min."
+
+#. Offering Well, the monster comes. %1 = the monster.
+msgid "NOTIFICATION_NAMED_SUMMON_DONE"
+msgstr "%1 answers the call."
+
+#. Offering Well, too little essence. %1 = the monster, %2 = the price, %3 = Mysterious Essence, %4 = how many the player has.
+msgid "NOTIFICATION_NAMED_SUMMON_NEED_ESSENCE"
+msgstr "%1 comes for %2 %3. You have %4."
+
 msgid "NOTIFICATION_NEWBIE_PROTECTION_DISABLED_SYSTEM"
 msgstr "Your newbie protection has explicitly been stopped by the system."
 

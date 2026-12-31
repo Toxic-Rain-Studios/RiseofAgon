@@ -24961,6 +24961,18 @@ msgstr "a tool"
 msgid "name_ok"
 msgstr "Character name accepted!"
 
+#. Offering Well, the question before the offer. %1 = the price, %2 = Mysterious Essence, %3 = the monster.
+msgid "named_summon_offer_body"
+msgstr "Offer %1 %2 to call %3?"
+
+#. Offering Well, the button that closes the question.
+msgid "named_summon_offer_no"
+msgstr "Not now"
+
+#. Offering Well, the button that offers the essence.
+msgid "named_summon_offer_yes"
+msgstr "Offer"
+
 msgid "naval_ammo_strip_fell_back"
 msgstr "Out of %1 - %2 loaded."
 
