@@ -34543,6 +34543,25 @@ msgstr "You need faction rank %1."
 msgid "vendor_needs_slayer_level"
 msgstr "You need Slayer level %1."
 
+#. New Year's 2027 Revelmaster shop tile corner badge for items with no per-character limit.
+msgid "vendor_nybrawl_badge_unlimited"
+msgstr "Inf"
+
+msgid "vendor_nybrawl_limit_exhausted"
+msgstr "Character Limit: 0 / %1 (Limit Reached)"
+
+msgid "vendor_nybrawl_limit_reached_verdict"
+msgstr "Character purchase limit reached."
+
+msgid "vendor_nybrawl_limit_remaining"
+msgstr "Character Limit: %1 / %2 remaining"
+
+msgid "vendor_nybrawl_limit_unlimited"
+msgstr "Character Limit: Unlimited"
+
+msgid "vendor_nybrawl_sold_out_status"
+msgstr "Limit Reached"
+
 msgid "vendor_quest_difficulty"
 msgstr "Difficulty:"
 
