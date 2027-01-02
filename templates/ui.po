@@ -6399,6 +6399,12 @@ msgstr ""
 "within a week, your tips and materials come back by mail; the handling fee "
 "is not refunded."
 
+# Only at a clan station with a crafting tax: %1 = the tax in gold, %2 = the rate, %3 = the clan.
+msgid "co_confirm_tax"
+msgstr ""
+"The total includes %1 gold for the %2% crafting tax of %3, on top of the "
+"recipe's gold. You get it back if the order is cancelled or expires."
+
 msgid "co_confirm_text"
 msgstr "Order %1 x %2 from the crafters at this station?"
 
@@ -6435,6 +6441,13 @@ msgstr ""
 
 msgid "co_mail_cancelled_title"
 msgstr "Order cancelled"
+
+# Used instead of co_mail_done_text when no clan holds the station any more: %3 = the tax in gold, attached.
+msgid "co_mail_done_tax_text"
+msgstr ""
+"Your order of %1 x %2 has been crafted. The items are attached. No clan "
+"holds the station any more, so the %3 gold crafting tax you paid is attached "
+"too."
 
 msgid "co_mail_done_text"
 msgstr "Your order of %1 x %2 has been crafted. The items are attached."
@@ -6493,6 +6506,12 @@ msgstr ""
 "You need %1 gold to place this order (tip, recipe gold and the 20 gold "
 "handling fee per item)."
 
+# The same at a clan station with a crafting tax: %2 = the tax in it.
+msgid "co_place_no_gold_tax"
+msgstr ""
+"You need %1 gold to place this order (tip, recipe gold, the 20 gold handling "
+"fee per item and %2 gold clan crafting tax)."
+
 msgid "co_place_no_mastery_here"
 msgstr "Mastery items can't be ordered at this station."
 
@@ -6510,6 +6529,12 @@ msgstr "One of the materials can't be stored with an order right now."
 
 msgid "co_placed"
 msgstr "Order placed: %1 x %2. You paid %3 gold."
+
+# A second line after co_placed at a clan station with a crafting tax: %1 = the tax in gold, %2 = the rate, %3 = the clan.
+msgid "co_placed_tax"
+msgstr ""
+"%1 gold of that is the %2% crafting tax of %3. You get it back if the order "
+"is cancelled or expires."
 
 msgid "co_refresh"
 msgstr "Refresh"
@@ -34064,6 +34089,10 @@ msgstr "Prefix Title"
 msgid "titles_suffix"
 msgstr "Suffix Title"
 
+#. Crafting window: this specialisation gives its bonus now.
+msgid "tool_bag_active"
+msgstr "Active"
+
 #. Tool bag tooltip over an empty slot.
 msgid "tool_bag_empty_tooltip"
 msgstr ""
@@ -34087,6 +34116,33 @@ msgstr "Supplies"
 msgid "tool_bag_group_weapons"
 msgstr "Weapons"
 
+#. Tool bag tooltip and Crafting window: how to get and practise a specialisation. %1 = the tool's uses.
+msgid "tool_bag_how_to"
+msgstr ""
+"Buy this specialisation from the Crafters' Union to get its tool. Craft with "
+"the tool to practise the specialisation and raise its level. Only the items "
+"you craft with the tool get the bonus. A tool lasts %1 uses; buy it again "
+"when it wears out."
+
+#. Same, for a specialisation without levels (Apothecary, Chef). %1 = the tool's uses.
+msgid "tool_bag_how_to_no_levels"
+msgstr ""
+"Buy this specialisation from the Crafters' Union to get its tool. Only what "
+"you make with the tool gets the bonus. It has no levels: it works at full "
+"strength from the start. A tool lasts %1 uses; buy it again when it wears "
+"out."
+
+#. Crafting window: a specialisation whose tool has no uses left.
+msgid "tool_bag_inactive_broken"
+msgstr ""
+"Not active: its tool is worn out. Buy it again to use this specialisation."
+
+#. Crafting window: a specialisation the player has, but another one of the same craft is in use.
+msgid "tool_bag_inactive_replaced"
+msgstr ""
+"Not active: you use another specialisation in this craft. Buy this one again "
+"to switch back."
+
 #. Tool Bag tab: a slot's level, on its own line under the specialisation title. %1 = level.
 msgid "tool_bag_level"
 msgstr "Level %1"
@@ -34100,6 +34156,10 @@ msgstr ""
 #. Tool bag tooltip: the next bonus step. %1 = the level, %2 = the bonus then.
 msgid "tool_bag_next_step"
 msgstr "Next step at level %1: %2"
+
+#. Tool bag tooltip and Crafting window: the next bonus step. %1 = the level, %2 = the bonus now, %3 = the bonus then.
+msgid "tool_bag_next_step_from_to"
+msgstr "Next step at level %1: %2 to %3"
 
 #. Tool bag window: under a crafting skill that has no specialisation.
 msgid "tool_bag_no_specialisation"
