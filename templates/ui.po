@@ -6472,6 +6472,7 @@ msgstr "That effect cannot be asked for on this item."
 msgid "co_place_can_craft"
 msgstr "You can make this yourself, so you can't order it."
 
+# No longer used: the limit per station was removed (2026-12-31).
 msgid "co_place_cap"
 msgstr "You already have 10 orders at this station."
 
@@ -9129,6 +9130,15 @@ msgstr "Open"
 
 msgid "crafting_order_working"
 msgstr "Being crafted"
+
+# Under the My orders list: %1 = open orders plus order parcels in the mail, %2 = the account's limit.
+msgid "crafting_orders_limit"
+msgstr "Order limit: %1 / %2"
+
+msgid "crafting_orders_limit_tooltip"
+msgstr ""
+"Your open orders and the order parcels in your mail count toward your limit. "
+"A parcel counts until it is deleted from your mail."
 
 msgid "crafting_orders_none"
 msgstr "You have no crafting orders."
